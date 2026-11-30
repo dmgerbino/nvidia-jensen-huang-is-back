@@ -729,13 +729,15 @@
     },
     {
       "label": "Friday, Nov 27 close (half day)",
-      "text": "$150.49, +$1.19 (+0.8%) at the 1 PM ET close (StockTitan, Investing.com, The Glass Desk); about 181M shares. Up 4.9% premarket, down 2.2% at 10 AM, then slightly higher; lagged a broad chip rally. Week: +19.9% vs $125.53 on Nov 20, but 8.8% below Monday's close.",
+      "text": "$150.49, +$1.19 (+0.8%) at the 1 PM ET close; range $145.39–$151.98; 185.8M shares; after hours $149.80 (Yahoo, StockTitan, Investing.com). Up 4.9% premarket, down 2.2% at 10 AM, then slightly higher; lagged a broad chip rally. Week: +19.9% vs $125.53 on Nov 20, but 8.8% below Monday's close.",
       "close": {
         "price": 150.49,
         "change_abs": 1.19,
         "change_pct": 0.8,
-        "volume_m": 180.9,
-        "week_pct": 19.88
+        "volume_m": 185.8,
+        "week_pct": 19.88,
+        "low": 145.39,
+        "high": 151.98
       },
       "points": [
         {
@@ -796,6 +798,66 @@
         "Reuters, citing the FT (Nov 26): NVIDIA told partners including Dell and Supermicro to stop shipping servers to Malaysia, Singapore, Thailand and Indonesia",
         "S&P Global put NVIDIA's AA rating on CreditWatch Negative on Nov 25; a cut, if any, would likely be one notch",
         "NVDA lagged a broad, low-volume chip rally driven by dip-buying (Yahoo)"
+      ]
+    },
+    {
+      "label": "Monday, Nov 30 close",
+      "text": "$152.55, +$2.06 (+1.4%); low of the morning $148.71 at 9:45 AM; after hours $151.70 (−0.6%) at 6 PM ET (Yahoo, FinanceFeeds, Kiplinger). 7.6% below the Nov 23 close; about −25% for November.",
+      "close": {
+        "price": 152.55,
+        "change_abs": 2.06,
+        "change_pct": 1.37,
+        "after_hours": {
+          "price": 151.7,
+          "change_pct": -0.56,
+          "t": "2026-11-30T18:00:10-05:00",
+          "source": "Yahoo Finance"
+        }
+      },
+      "points": [
+        {
+          "t": "2026-11-30T04:35:00-05:00",
+          "price": 149.1,
+          "pct": -0.92,
+          "source": "FinanceFeeds"
+        },
+        {
+          "t": "2026-11-30T09:45:00-05:00",
+          "price": 148.71,
+          "pct": -1.18,
+          "source": "FinanceFeeds"
+        },
+        {
+          "t": "2026-11-30T16:00:01-05:00",
+          "price": 152.55,
+          "pct": 1.37,
+          "source": "Yahoo Finance"
+        }
+      ],
+      "indices": {
+        "Nasdaq": 1.45,
+        "S&P 500": 0.65,
+        "Dow": 0.1
+      },
+      "indices_note": "Yahoo, Motley Fool, Kiplinger. S&P 500 and Nasdaq had their worst November since 2008.",
+      "peers": {
+        "GOOGL": "+7.4%",
+        "MRVL": "+6.9%",
+        "AVGO": "+3.8%"
+      },
+      "asia": {
+        "TAIEX": "+4.6%",
+        "TSMC": "+4.6%",
+        "KOSPI": "+6.2%",
+        "SK Hynix": "+11.4%",
+        "Samsung": "+7.0%",
+        "Nikkei": "+2.3%",
+        "SoftBank": "+3.5%"
+      },
+      "why": [
+        "NVIDIA announced an export-compliance overhaul: location and identity checks on chip users at resale cloud providers, a worldwide licensing rule and new compliance roles (Kiplinger, Al Jazeera, Yahoo)",
+        "Morgan Stanley's Joseph Moore swapped NVDA for AVGO as top chip pick, citing management disruption; NVDA stays Overweight",
+        "Huang's hearings this week weigh on sentiment (FHN Financial's Chris Low, FXTM's Lukman Otunuga)"
       ]
     }
   ],

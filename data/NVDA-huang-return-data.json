@@ -4,10 +4,10 @@
   "event": "CEO reinstatement (Jensen Huang)",
   "event_date": "2026-11-23",
   "release_url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
-  "generated_at": "2026-11-27T19:37:02+00:00",
-  "batch": "eod-nov27",
-  "thesis": "Week one: NVDA ends up 19.9% but 8.8% below Monday's peak close, while Congress and the credit raters keep weighing in.",
-  "lede": "NVIDIA's board unanimously reinstated Jensen Huang as President, CEO and director on Nov 23, citing input from senior levels of the US government. NVDA closed Monday at $165.05, up 31.5%; it fell 5.9% Tuesday and 3.9% Wednesday, then rose 0.8% to $150.49 in Friday's half-day session, ending the week up 19.9% but lagging a broad chip rally. S&P Global put NVIDIA's AA credit rating on watch for a downgrade, and Reuters, citing the FT, reported NVIDIA told partners to stop shipping servers to four Southeast Asian countries. In 457 verified quotes from 279 voices, opposition outnumbers support about two to one. No member of Congress on record supports the move. The administration doubled down: Trump said a pardon is \"always an option,\" and Vice President JD Vance said \"I don't think he needs a pardon at all.\" Huang faces a closed House Intelligence session on Dec 1 and a public Senate Banking hearing on Dec 3.",
+  "generated_at": "2026-11-30T23:08:10+00:00",
+  "batch": "eod-nov30",
+  "thesis": "Hearing week opens: NVDA steadies at $152.55, 7.6% below its comeback close, as Republicans join Democrats on the Sunday shows in questioning the reinstatement.",
+  "lede": "NVIDIA's board unanimously reinstated Jensen Huang as President, CEO and director on Nov 23, citing input from senior levels of the US government. NVDA closed that day at $165.05, up 31.5%; after three down days it rose 1.4% Monday to $152.55, helped by a new export-compliance program, while Morgan Stanley dropped it as its top chip pick. In 493 verified quotes from 291 voices, opposition outnumbers support about two to one. No member of Congress on record supports the move. On the Sunday shows, Republicans Michael McCaul (\"I would not have done that\"), Brian Fitzpatrick and Pete Ricketts joined Democrats in criticizing it, as did Nikki Haley. The White House held firm: NEC Director Kevin Hassett called it \"a private sector decision,\" and Trump said removing Huang was \"like taking Babe Ruth off the Yankees.\" Huang faces a closed House session on Dec 1 and a public Senate Banking hearing on Dec 3.",
   "takeaways": [
     {
       "big": "+31.5%",
@@ -15,24 +15,24 @@
       "note": "$165.05; about $950B added"
     },
     {
-      "big": "$150.49",
-      "label": "NVDA close, Fri Nov 27",
-      "note": "Week +19.9%; 8.8% below Monday"
+      "big": "$152.55",
+      "label": "NVDA close, Mon Nov 30",
+      "note": "+1.4%; 7.6% below Nov 23"
     },
     {
-      "big": "0 of 44",
+      "big": "0 of 48",
       "label": "Congressional voices in favor",
-      "note": "Members, committees, joint letters"
+      "note": "Incl. GOP McCaul, Fitzpatrick, Ricketts"
     },
     {
-      "big": "231 / 114",
+      "big": "250 / 121",
       "label": "Oppose vs support quotes",
-      "note": "Plus 71 mixed, 41 neutral"
+      "note": "Plus 74 mixed, 48 neutral"
     },
     {
-      "big": "279",
+      "big": "291",
       "label": "Named voices",
-      "note": "457 verified quotes, 11 batches"
+      "note": "493 verified quotes, 12 batches"
     }
   ],
   "market": {
@@ -766,13 +766,15 @@
       },
       {
         "label": "Friday, Nov 27 close (half day)",
-        "text": "$150.49, +$1.19 (+0.8%) at the 1 PM ET close (StockTitan, Investing.com, The Glass Desk); about 181M shares. Up 4.9% premarket, down 2.2% at 10 AM, then slightly higher; lagged a broad chip rally. Week: +19.9% vs $125.53 on Nov 20, but 8.8% below Monday's close.",
+        "text": "$150.49, +$1.19 (+0.8%) at the 1 PM ET close; range $145.39–$151.98; 185.8M shares; after hours $149.80 (Yahoo, StockTitan, Investing.com). Up 4.9% premarket, down 2.2% at 10 AM, then slightly higher; lagged a broad chip rally. Week: +19.9% vs $125.53 on Nov 20, but 8.8% below Monday's close.",
         "close": {
           "price": 150.49,
           "change_abs": 1.19,
           "change_pct": 0.8,
-          "volume_m": 180.9,
-          "week_pct": 19.88
+          "volume_m": 185.8,
+          "week_pct": 19.88,
+          "low": 145.39,
+          "high": 151.98
         },
         "points": [
           {
@@ -834,6 +836,66 @@
           "S&P Global put NVIDIA's AA rating on CreditWatch Negative on Nov 25; a cut, if any, would likely be one notch",
           "NVDA lagged a broad, low-volume chip rally driven by dip-buying (Yahoo)"
         ]
+      },
+      {
+        "label": "Monday, Nov 30 close",
+        "text": "$152.55, +$2.06 (+1.4%); low of the morning $148.71 at 9:45 AM; after hours $151.70 (−0.6%) at 6 PM ET (Yahoo, FinanceFeeds, Kiplinger). 7.6% below the Nov 23 close; about −25% for November.",
+        "close": {
+          "price": 152.55,
+          "change_abs": 2.06,
+          "change_pct": 1.37,
+          "after_hours": {
+            "price": 151.7,
+            "change_pct": -0.56,
+            "t": "2026-11-30T18:00:10-05:00",
+            "source": "Yahoo Finance"
+          }
+        },
+        "points": [
+          {
+            "t": "2026-11-30T04:35:00-05:00",
+            "price": 149.1,
+            "pct": -0.92,
+            "source": "FinanceFeeds"
+          },
+          {
+            "t": "2026-11-30T09:45:00-05:00",
+            "price": 148.71,
+            "pct": -1.18,
+            "source": "FinanceFeeds"
+          },
+          {
+            "t": "2026-11-30T16:00:01-05:00",
+            "price": 152.55,
+            "pct": 1.37,
+            "source": "Yahoo Finance"
+          }
+        ],
+        "indices": {
+          "Nasdaq": 1.45,
+          "S&P 500": 0.65,
+          "Dow": 0.1
+        },
+        "indices_note": "Yahoo, Motley Fool, Kiplinger. S&P 500 and Nasdaq had their worst November since 2008.",
+        "peers": {
+          "GOOGL": "+7.4%",
+          "MRVL": "+6.9%",
+          "AVGO": "+3.8%"
+        },
+        "asia": {
+          "TAIEX": "+4.6%",
+          "TSMC": "+4.6%",
+          "KOSPI": "+6.2%",
+          "SK Hynix": "+11.4%",
+          "Samsung": "+7.0%",
+          "Nikkei": "+2.3%",
+          "SoftBank": "+3.5%"
+        },
+        "why": [
+          "NVIDIA announced an export-compliance overhaul: location and identity checks on chip users at resale cloud providers, a worldwide licensing rule and new compliance roles (Kiplinger, Al Jazeera, Yahoo)",
+          "Morgan Stanley's Joseph Moore swapped NVDA for AVGO as top chip pick, citing management disruption; NVDA stays Overweight",
+          "Huang's hearings this week weigh on sentiment (FHN Financial's Chris Low, FXTM's Lukman Otunuga)"
+        ]
       }
     ],
     "later_days_note": "Credit: S&P Global CreditWatch Negative (Nov 25); Moody's affirmed Aa1, outlook stable (Nov 18), comment with no action Nov 25."
@@ -846,12 +908,12 @@
     "pct_below_record": -31.0
   },
   "sentiment": {
-    "total_quotes": 457,
-    "support": 114,
-    "oppose": 231,
-    "mixed": 71,
-    "neutral": 41,
-    "overall_mean": -0.198,
+    "total_quotes": 493,
+    "support": 121,
+    "oppose": 250,
+    "mixed": 74,
+    "neutral": 48,
+    "overall_mean": -0.203,
     "by_group": {
       "tech_media": {
         "family": "Media",
@@ -867,22 +929,22 @@
       },
       "governance_expert": {
         "family": "Experts",
-        "count": 49,
-        "unique_speakers": 25,
-        "mean_sentiment": -0.595,
+        "count": 51,
+        "unique_speakers": 26,
+        "mean_sentiment": -0.575,
         "stance_counts": {
           "mixed": 10,
-          "neutral": 1,
+          "neutral": 3,
           "oppose": 38
         }
       },
       "natsec_expert": {
         "family": "Experts",
-        "count": 16,
-        "unique_speakers": 10,
-        "mean_sentiment": -0.472,
+        "count": 17,
+        "unique_speakers": 11,
+        "mean_sentiment": -0.468,
         "stance_counts": {
-          "mixed": 4,
+          "mixed": 5,
           "oppose": 10,
           "neutral": 2
         }
@@ -925,35 +987,35 @@
       },
       "congress": {
         "family": "US politics",
-        "count": 91,
-        "unique_speakers": 44,
-        "mean_sentiment": -0.677,
+        "count": 108,
+        "unique_speakers": 48,
+        "mean_sentiment": -0.661,
         "stance_counts": {
-          "oppose": 88,
-          "mixed": 1,
-          "neutral": 2
+          "oppose": 102,
+          "mixed": 3,
+          "neutral": 3
         }
       },
       "administration": {
         "family": "US politics",
-        "count": 27,
-        "unique_speakers": 5,
-        "mean_sentiment": 0.693,
+        "count": 34,
+        "unique_speakers": 6,
+        "mean_sentiment": 0.701,
         "stance_counts": {
-          "support": 25,
+          "support": 32,
           "mixed": 1,
           "neutral": 1
         }
       },
       "market_analyst": {
         "family": "Markets",
-        "count": 58,
-        "unique_speakers": 46,
-        "mean_sentiment": 0.197,
+        "count": 62,
+        "unique_speakers": 48,
+        "mean_sentiment": 0.173,
         "stance_counts": {
           "support": 27,
           "mixed": 18,
-          "neutral": 11,
+          "neutral": 15,
           "oppose": 2
         }
       },
@@ -1011,20 +1073,20 @@
       },
       "civil_society": {
         "family": "Experts",
-        "count": 16,
-        "unique_speakers": 11,
-        "mean_sentiment": -0.681,
+        "count": 17,
+        "unique_speakers": 12,
+        "mean_sentiment": -0.682,
         "stance_counts": {
-          "oppose": 16
+          "oppose": 17
         }
       },
       "political_media": {
         "family": "Media",
-        "count": 28,
-        "unique_speakers": 21,
-        "mean_sentiment": -0.352,
+        "count": 30,
+        "unique_speakers": 22,
+        "mean_sentiment": -0.385,
         "stance_counts": {
-          "oppose": 19,
+          "oppose": 21,
           "neutral": 2,
           "mixed": 2,
           "support": 5
@@ -1042,11 +1104,11 @@
       },
       "political_org": {
         "family": "US politics",
-        "count": 2,
-        "unique_speakers": 2,
+        "count": 4,
+        "unique_speakers": 3,
         "mean_sentiment": -0.6,
         "stance_counts": {
-          "oppose": 2
+          "oppose": 4
         }
       }
     },
@@ -1067,7 +1129,7 @@
   "script_seed": [
     {
       "state": "tier-0",
-      "text": "Week one: NVDA ends up 19.9% but 8.8% below Monday's peak close, while Congress and the credit raters keep weighing in."
+      "text": "Hearing week opens: NVDA steadies at $152.55, 7.6% below its comeback close, as Republicans join Democrats on the Sunday shows in questioning the reinstatement."
     },
     {
       "state": "tier-1",
@@ -1083,7 +1145,7 @@
     },
     {
       "state": "tier-4",
-      "text": "114 vs 231: Quotes for vs. against. Net sentiment −0.20."
+      "text": "121 vs 250: Quotes for vs. against. Net sentiment −0.20."
     }
   ]
 }
