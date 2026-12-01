@@ -4,10 +4,10 @@
   "event": "CEO reinstatement (Jensen Huang)",
   "event_date": "2026-11-23",
   "release_url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
-  "generated_at": "2026-11-30T23:08:10+00:00",
-  "batch": "eod-nov30",
-  "thesis": "Hearing week opens: NVDA steadies at $152.55, 7.6% below its comeback close, as Republicans join Democrats on the Sunday shows in questioning the reinstatement.",
-  "lede": "NVIDIA's board unanimously reinstated Jensen Huang as President, CEO and director on Nov 23, citing input from senior levels of the US government. NVDA closed that day at $165.05, up 31.5%; after three down days it rose 1.4% Monday to $152.55, helped by a new export-compliance program, while Morgan Stanley dropped it as its top chip pick. In 493 verified quotes from 291 voices, opposition outnumbers support about two to one. No member of Congress on record supports the move. On the Sunday shows, Republicans Michael McCaul (\"I would not have done that\"), Brian Fitzpatrick and Pete Ricketts joined Democrats in criticizing it, as did Nikki Haley. The White House held firm: NEC Director Kevin Hassett called it \"a private sector decision,\" and Trump said removing Huang was \"like taking Babe Ruth off the Yankees.\" Huang faces a closed House session on Dec 1 and a public Senate Banking hearing on Dec 3.",
+  "generated_at": "2026-12-01T23:06:55+00:00",
+  "batch": "eod-dec01",
+  "thesis": "Huang answers Congress behind closed doors, NVDA rises for a second day, and the White House says his return \"stopped a market collapse.\"",
+  "lede": "NVIDIA's board unanimously reinstated Jensen Huang as President, CEO and director on Nov 23, citing input from senior levels of the US government. NVDA closed that day at $165.05, up 31.5%; after three down days it has risen two in a row, closing Tuesday at $156.67, up 2.7% and 5.1% below the Nov 23 close. On Tuesday Huang sat for a closed, transcribed House interview under oath; his opening statement admitted \"serious mistakes.\" Trump said backing his return \"stopped a market collapse.\" In 509 verified quotes from 295 voices, opposition outnumbers support about two to one. None of the 51 congressional voices on record supports the move; Republican Ralph Norman asked \"Why is he still in charge?\" Huang's public Senate Banking hearing is Thursday, Dec 3, at 10 AM ET.",
   "takeaways": [
     {
       "big": "+31.5%",
@@ -15,24 +15,24 @@
       "note": "$165.05; about $950B added"
     },
     {
-      "big": "$152.55",
-      "label": "NVDA close, Mon Nov 30",
-      "note": "+1.4%; 7.6% below Nov 23"
+      "big": "$156.67",
+      "label": "NVDA close, Tue Dec 1",
+      "note": "+2.7%; 5.1% below Nov 23"
     },
     {
-      "big": "0 of 48",
+      "big": "0 of 51",
       "label": "Congressional voices in favor",
-      "note": "Incl. GOP McCaul, Fitzpatrick, Ricketts"
+      "note": "Members, committees, joint letters"
     },
     {
-      "big": "250 / 121",
+      "big": "256 / 127",
       "label": "Oppose vs support quotes",
-      "note": "Plus 74 mixed, 48 neutral"
+      "note": "Plus 78 mixed, 48 neutral"
     },
     {
-      "big": "291",
+      "big": "295",
       "label": "Named voices",
-      "note": "493 verified quotes, 12 batches"
+      "note": "509 verified quotes, 13 batches"
     }
   ],
   "market": {
@@ -896,6 +896,67 @@
           "Morgan Stanley's Joseph Moore swapped NVDA for AVGO as top chip pick, citing management disruption; NVDA stays Overweight",
           "Huang's hearings this week weigh on sentiment (FHN Financial's Chris Low, FXTM's Lukman Otunuga)"
         ]
+      },
+      {
+        "label": "Tuesday, Dec 1 close",
+        "text": "$156.67, +$4.12 (+2.7%) (Motley Fool, StockTitan); premarket $159.20 (+4.3%), peak +4.2% at 11 AM, then faded; range $155.57–$159.98 and 180.4M shares as of 3:15 PM. 5.1% below the Nov 23 close. Huang's closed House interview was the same day.",
+        "close": {
+          "price": 156.67,
+          "change_abs": 4.12,
+          "change_pct": 2.7
+        },
+        "points": [
+          {
+            "t": "2026-12-01T06:54:00-05:00",
+            "price": 159.2,
+            "pct": 4.3,
+            "source": "Forbes"
+          },
+          {
+            "t": "2026-12-01T11:03:00-05:00",
+            "pct": 4.2,
+            "source": "StockTitan"
+          },
+          {
+            "t": "2026-12-01T13:01:00-05:00",
+            "pct": 2.8,
+            "source": "StockTitan"
+          },
+          {
+            "t": "2026-12-01T16:00:00-05:00",
+            "price": 156.67,
+            "pct": 2.7,
+            "source": "Motley Fool, StockTitan"
+          }
+        ],
+        "indices": {
+          "Nasdaq": 1.31,
+          "S&P 500": 0.81,
+          "Dow": 0.22
+        },
+        "indices_note": "The Library, Motley Fool; SOX up about 5% (BigGo).",
+        "peers": {
+          "DELL": "+7.5%",
+          "AMD": "above +5%",
+          "MU": "above +5%",
+          "META": "+2.3%",
+          "GOOG": "+1.7%",
+          "AMZN": "+1.4%",
+          "MSFT": "−2.4%"
+        },
+        "asia": {
+          "KOSPI": "+1.2%",
+          "SK Hynix": "+1.9%",
+          "Samsung": "+0.8%",
+          "Nikkei": "+0.5%",
+          "SoftBank": "+4.7%"
+        },
+        "why": [
+          "A broad chip rally to start December (BigGo)",
+          "Semafor, via Forbes: White House officials say Trump's idea of a government equity stake in NVIDIA \"should be taken seriously\"",
+          "NVIDIA's Kyber Galaxy announcement with SpaceX and its restated US AI-infrastructure plan (StockTitan)",
+          "Huang's opening statement for the closed House interview apologized for \"serious mistakes\" (Motley Fool)"
+        ]
       }
     ],
     "later_days_note": "Credit: S&P Global CreditWatch Negative (Nov 25); Moody's affirmed Aa1, outlook stable (Nov 18), comment with no action Nov 25."
@@ -908,12 +969,12 @@
     "pct_below_record": -31.0
   },
   "sentiment": {
-    "total_quotes": 493,
-    "support": 121,
-    "oppose": 250,
-    "mixed": 74,
+    "total_quotes": 509,
+    "support": 127,
+    "oppose": 256,
+    "mixed": 78,
     "neutral": 48,
-    "overall_mean": -0.203,
+    "overall_mean": -0.198,
     "by_group": {
       "tech_media": {
         "family": "Media",
@@ -987,34 +1048,34 @@
       },
       "congress": {
         "family": "US politics",
-        "count": 108,
-        "unique_speakers": 48,
-        "mean_sentiment": -0.661,
+        "count": 116,
+        "unique_speakers": 51,
+        "mean_sentiment": -0.656,
         "stance_counts": {
-          "oppose": 102,
-          "mixed": 3,
+          "oppose": 108,
+          "mixed": 5,
           "neutral": 3
         }
       },
       "administration": {
         "family": "US politics",
-        "count": 34,
+        "count": 39,
         "unique_speakers": 6,
-        "mean_sentiment": 0.701,
+        "mean_sentiment": 0.717,
         "stance_counts": {
-          "support": 32,
+          "support": 37,
           "mixed": 1,
           "neutral": 1
         }
       },
       "market_analyst": {
         "family": "Markets",
-        "count": 62,
-        "unique_speakers": 48,
-        "mean_sentiment": 0.173,
+        "count": 65,
+        "unique_speakers": 49,
+        "mean_sentiment": 0.16,
         "stance_counts": {
-          "support": 27,
-          "mixed": 18,
+          "support": 28,
+          "mixed": 20,
           "neutral": 15,
           "oppose": 2
         }
@@ -1129,7 +1190,7 @@
   "script_seed": [
     {
       "state": "tier-0",
-      "text": "Hearing week opens: NVDA steadies at $152.55, 7.6% below its comeback close, as Republicans join Democrats on the Sunday shows in questioning the reinstatement."
+      "text": "Huang answers Congress behind closed doors, NVDA rises for a second day, and the White House says his return \"stopped a market collapse.\""
     },
     {
       "state": "tier-1",
@@ -1145,7 +1206,7 @@
     },
     {
       "state": "tier-4",
-      "text": "121 vs 250: Quotes for vs. against. Net sentiment −0.20."
+      "text": "127 vs 256: Quotes for vs. against. Net sentiment −0.20."
     }
   ]
 }

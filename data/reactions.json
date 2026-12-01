@@ -3,10 +3,10 @@
     "topic": "Reactions to NVIDIA reinstating Jensen Huang as President, CEO and director",
     "announcement_url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
     "announcement_date": "2026-11-23",
-    "updated_at": "2026-11-30T23:07:33+00:00",
-    "last_batch": "eod-nov30",
-    "total_reactions": 493,
-    "new_in_last_batch": 53,
+    "updated_at": "2026-12-01T23:06:18+00:00",
+    "last_batch": "eod-dec01",
+    "total_reactions": 509,
+    "new_in_last_batch": 34,
     "sentiment_scale": "-1.0 (strongly against the reinstatement) to +1.0 (strongly for)",
     "by_group": {
       "tech_media": {
@@ -81,34 +81,34 @@
       },
       "congress": {
         "family": "US politics",
-        "count": 108,
-        "unique_speakers": 48,
-        "mean_sentiment": -0.661,
+        "count": 116,
+        "unique_speakers": 51,
+        "mean_sentiment": -0.656,
         "stance_counts": {
-          "oppose": 102,
-          "mixed": 3,
+          "oppose": 108,
+          "mixed": 5,
           "neutral": 3
         }
       },
       "administration": {
         "family": "US politics",
-        "count": 34,
+        "count": 39,
         "unique_speakers": 6,
-        "mean_sentiment": 0.701,
+        "mean_sentiment": 0.717,
         "stance_counts": {
-          "support": 32,
+          "support": 37,
           "mixed": 1,
           "neutral": 1
         }
       },
       "market_analyst": {
         "family": "Markets",
-        "count": 62,
-        "unique_speakers": 48,
-        "mean_sentiment": 0.173,
+        "count": 65,
+        "unique_speakers": 49,
+        "mean_sentiment": 0.16,
         "stance_counts": {
-          "support": 27,
-          "mixed": 18,
+          "support": 28,
+          "mixed": 20,
           "neutral": 15,
           "oppose": 2
         }
@@ -206,9 +206,9 @@
         }
       }
     },
-    "unique_speakers": 291,
-    "overall_mean_sentiment": -0.203,
-    "curated_at": "2026-11-30T23:07:33+00:00",
+    "unique_speakers": 295,
+    "overall_mean_sentiment": -0.198,
+    "curated_at": "2026-12-01T23:06:24+00:00",
     "fields": [
       "id",
       "speaker",
@@ -12707,7 +12707,7 @@
       "id": "4bd08545c243",
       "source_file": "eod_nov30_markets.md",
       "batch": "eod-nov30",
-      "is_new": true,
+      "is_new": false,
       "group_family": "Markets"
     },
     {
@@ -12734,7 +12734,7 @@
       "id": "6cb45eb33a2b",
       "source_file": "eod_nov30_markets.md",
       "batch": "eod-nov30",
-      "is_new": true,
+      "is_new": false,
       "group_family": "Markets"
     },
     {
@@ -12761,7 +12761,7 @@
       "id": "ca9291bda7ad",
       "source_file": "eod_nov30_markets.md",
       "batch": "eod-nov30",
-      "is_new": true,
+      "is_new": false,
       "group_family": "Markets"
     },
     {
@@ -12787,7 +12787,7 @@
       "id": "32e959bd0c6b",
       "source_file": "eod_nov30_reactions.md",
       "batch": "eod-nov30",
-      "is_new": true,
+      "is_new": false,
       "group_family": "US politics"
     },
     {
@@ -12813,7 +12813,7 @@
       "id": "da6decfc2312",
       "source_file": "eod_nov30_reactions.md",
       "batch": "eod-nov30",
-      "is_new": true,
+      "is_new": false,
       "group_family": "US politics"
     },
     {
@@ -12839,7 +12839,7 @@
       "id": "7abcb89d2a90",
       "source_file": "eod_nov30_reactions.md",
       "batch": "eod-nov30",
-      "is_new": true,
+      "is_new": false,
       "group_family": "US politics"
     },
     {
@@ -12866,7 +12866,7 @@
       "id": "6c1c40867fb4",
       "source_file": "eod_nov30_reactions.md",
       "batch": "eod-nov30",
-      "is_new": true,
+      "is_new": false,
       "group_family": "US politics"
     },
     {
@@ -12892,7 +12892,7 @@
       "id": "943b608eb664",
       "source_file": "eod_nov30_reactions.md",
       "batch": "eod-nov30",
-      "is_new": true,
+      "is_new": false,
       "group_family": "US politics"
     },
     {
@@ -12919,7 +12919,7 @@
       "id": "03fb31a3fff6",
       "source_file": "eod_nov30_reactions.md",
       "batch": "eod-nov30",
-      "is_new": true,
+      "is_new": false,
       "group_family": "US politics"
     },
     {
@@ -12945,7 +12945,7 @@
       "id": "4fe138ab86ff",
       "source_file": "eod_nov30_reactions.md",
       "batch": "eod-nov30",
-      "is_new": true,
+      "is_new": false,
       "group_family": "US politics"
     },
     {
@@ -12971,7 +12971,7 @@
       "id": "2a2725feee96",
       "source_file": "eod_nov30_reactions.md",
       "batch": "eod-nov30",
-      "is_new": true,
+      "is_new": false,
       "group_family": "US politics"
     },
     {
@@ -12997,7 +12997,7 @@
       "id": "ba7e9bc16de7",
       "source_file": "eod_nov30_reactions.md",
       "batch": "eod-nov30",
-      "is_new": true,
+      "is_new": false,
       "group_family": "US politics"
     },
     {
@@ -13023,7 +13023,7 @@
       "id": "eededb4a308b",
       "source_file": "eod_nov30_reactions.md",
       "batch": "eod-nov30",
-      "is_new": true,
+      "is_new": false,
       "group_family": "US politics"
     },
     {
@@ -13049,7 +13049,7 @@
       "id": "1b3027928297",
       "source_file": "eod_nov30_reactions.md",
       "batch": "eod-nov30",
-      "is_new": true,
+      "is_new": false,
       "group_family": "US politics"
     },
     {
@@ -13076,7 +13076,7 @@
       "id": "e75026f13131",
       "source_file": "eod_nov30_reactions.md",
       "batch": "eod-nov30",
-      "is_new": true,
+      "is_new": false,
       "group_family": "US politics"
     },
     {
@@ -13102,7 +13102,7 @@
       "id": "5e27a8c554d3",
       "source_file": "eod_nov30_reactions.md",
       "batch": "eod-nov30",
-      "is_new": true,
+      "is_new": false,
       "group_family": "US politics"
     },
     {
@@ -13129,7 +13129,7 @@
       "id": "2cc6dcf1dfe6",
       "source_file": "eod_nov30_reactions.md",
       "batch": "eod-nov30",
-      "is_new": true,
+      "is_new": false,
       "group_family": "US politics"
     },
     {
@@ -13156,7 +13156,7 @@
       "id": "25a5752d6f06",
       "source_file": "eod_nov30_reactions.md",
       "batch": "eod-nov30",
-      "is_new": true,
+      "is_new": false,
       "group_family": "US politics"
     },
     {
@@ -13183,7 +13183,7 @@
       "id": "6e8c8481426e",
       "source_file": "eod_nov30_reactions.md",
       "batch": "eod-nov30",
-      "is_new": true,
+      "is_new": false,
       "group_family": "US politics"
     },
     {
@@ -13209,7 +13209,7 @@
       "id": "bebe409306c4",
       "source_file": "eod_nov30_reactions.md",
       "batch": "eod-nov30",
-      "is_new": true,
+      "is_new": false,
       "group_family": "US politics"
     },
     {
@@ -13235,7 +13235,7 @@
       "id": "08dd35c30eaa",
       "source_file": "eod_nov30_reactions.md",
       "batch": "eod-nov30",
-      "is_new": true,
+      "is_new": false,
       "group_family": "US politics"
     },
     {
@@ -13260,7 +13260,7 @@
       "id": "08aa20d5e615",
       "source_file": "eod_nov30_reactions.md",
       "batch": "eod-nov30",
-      "is_new": true,
+      "is_new": false,
       "group_family": "US politics"
     },
     {
@@ -13285,7 +13285,7 @@
       "id": "c317162cc2ce",
       "source_file": "eod_nov30_reactions.md",
       "batch": "eod-nov30",
-      "is_new": true,
+      "is_new": false,
       "group_family": "US politics"
     },
     {
@@ -13312,7 +13312,7 @@
       "id": "df7778713ce0",
       "source_file": "eod_nov30_reactions.md",
       "batch": "eod-nov30",
-      "is_new": true,
+      "is_new": false,
       "group_family": "US politics"
     },
     {
@@ -13339,7 +13339,7 @@
       "id": "848cbcf1d293",
       "source_file": "eod_nov30_reactions.md",
       "batch": "eod-nov30",
-      "is_new": true,
+      "is_new": false,
       "group_family": "US politics"
     },
     {
@@ -13364,7 +13364,7 @@
       "id": "968225bafc05",
       "source_file": "eod_nov30_reactions.md",
       "batch": "eod-nov30",
-      "is_new": true,
+      "is_new": false,
       "group_family": "US politics"
     },
     {
@@ -13390,7 +13390,7 @@
       "id": "a357155d317f",
       "source_file": "eod_nov30_reactions.md",
       "batch": "eod-nov30",
-      "is_new": true,
+      "is_new": false,
       "group_family": "US politics"
     },
     {
@@ -13417,7 +13417,7 @@
       "id": "2847438cf99d",
       "source_file": "eod_nov30_reactions.md",
       "batch": "eod-nov30",
-      "is_new": true,
+      "is_new": false,
       "group_family": "Experts"
     },
     {
@@ -13444,7 +13444,7 @@
       "id": "fe1d073606e2",
       "source_file": "eod_nov30_reactions.md",
       "batch": "eod-nov30",
-      "is_new": true,
+      "is_new": false,
       "group_family": "Markets"
     },
     {
@@ -13470,7 +13470,7 @@
       "id": "cc6fe5159cb5",
       "source_file": "eod_nov30_reactions.md",
       "batch": "eod-nov30",
-      "is_new": true,
+      "is_new": false,
       "group_family": "Media"
     },
     {
@@ -13497,7 +13497,7 @@
       "id": "cc80d5c8f30e",
       "source_file": "eod_nov30_reactions.md",
       "batch": "eod-nov30",
-      "is_new": true,
+      "is_new": false,
       "group_family": "Media"
     },
     {
@@ -13523,7 +13523,7 @@
       "id": "c5def72c6182",
       "source_file": "eod_nov30_reactions.md",
       "batch": "eod-nov30",
-      "is_new": true,
+      "is_new": false,
       "group_family": "Experts"
     },
     {
@@ -13549,7 +13549,7 @@
       "id": "d114245b7e3d",
       "source_file": "eod_nov30_reactions.md",
       "batch": "eod-nov30",
-      "is_new": true,
+      "is_new": false,
       "group_family": "Experts"
     },
     {
@@ -13575,7 +13575,7 @@
       "id": "e7040c8057c2",
       "source_file": "eod_nov30_reactions.md",
       "batch": "eod-nov30",
-      "is_new": true,
+      "is_new": false,
       "group_family": "Experts"
     },
     {
@@ -13601,7 +13601,7 @@
       "id": "227900c4b695",
       "source_file": "eod_nov30_reactions.md",
       "batch": "eod-nov30",
-      "is_new": true,
+      "is_new": false,
       "group_family": "US politics"
     },
     {
@@ -13627,8 +13627,435 @@
       "id": "105b79dcf23a",
       "source_file": "eod_nov30_reactions.md",
       "batch": "eod-nov30",
+      "is_new": false,
+      "group_family": "US politics"
+    },
+    {
+      "speaker": "Donald Trump",
+      "role": "President of the United States",
+      "affiliation": "White House",
+      "party_faction": "R-administration",
+      "group": "administration",
+      "subgroup": "president",
+      "outlet": "Fox News (live updates)",
+      "url": "https://www.foxnews.com/live-news/ai-news-jensen-huang-nvidia-capitol-hill-12-1-26",
+      "published_at": "2026-12-01",
+      "quote": "I'm talking about what I did stopped a market collapse,",
+      "context": "Trump on Tuesday credited his backing of Huang's return as Nvidia CEO with preventing a market collapse.",
+      "sentiment_score": 0.9,
+      "sentiment_label": "very_positive",
+      "stance": "support",
+      "themes": [
+        "administration_role",
+        "market_stability",
+        "trump_intervention"
+      ],
+      "verification": "secondary_report",
+      "id": "7ab6d595d75e",
+      "source_file": "eod_dec01_reactions.md",
+      "batch": "eod-dec01",
       "is_new": true,
       "group_family": "US politics"
+    },
+    {
+      "speaker": "Donald Trump",
+      "role": "President of the United States",
+      "affiliation": "White House",
+      "party_faction": "R-administration",
+      "group": "administration",
+      "subgroup": "president",
+      "outlet": "Fox News (live updates)",
+      "url": "https://www.foxnews.com/live-news/ai-news-jensen-huang-nvidia-capitol-hill-12-1-26",
+      "published_at": "2026-12-01",
+      "quote": "As soon as they put him back, I was totally in favor of that",
+      "context": "Trump on Dec 1 describing his support once Nvidia's board reinstated Huang.",
+      "sentiment_score": 0.9,
+      "sentiment_label": "very_positive",
+      "stance": "support",
+      "themes": [
+        "administration_role",
+        "trump_intervention"
+      ],
+      "verification": "secondary_report",
+      "id": "9e3804aeca7b",
+      "source_file": "eod_dec01_reactions.md",
+      "batch": "eod-dec01",
+      "is_new": true,
+      "group_family": "US politics"
+    },
+    {
+      "speaker": "Donald Trump",
+      "role": "President of the United States",
+      "affiliation": "White House",
+      "party_faction": "R-administration",
+      "group": "administration",
+      "subgroup": "president",
+      "outlet": "Fox News (live updates)",
+      "url": "https://www.foxnews.com/live-news/ai-news-jensen-huang-nvidia-capitol-hill-12-1-26",
+      "published_at": "2026-12-01",
+      "quote": "I didn't want anyone else getting them. And that includes a foreign country.",
+      "context": "Trump on Dec 1 explaining he wanted to keep Huang from rivals or foreign countries, as part of his defense of the reinstatement.",
+      "sentiment_score": 0.8,
+      "sentiment_label": "positive",
+      "stance": "support",
+      "themes": [
+        "national_competitiveness",
+        "trump_intervention",
+        "talent_retention"
+      ],
+      "verification": "secondary_report",
+      "id": "3c8c770705cd",
+      "source_file": "eod_dec01_reactions.md",
+      "batch": "eod-dec01",
+      "is_new": true,
+      "group_family": "US politics"
+    },
+    {
+      "speaker": "Donald Trump",
+      "role": "President of the United States",
+      "affiliation": "White House",
+      "party_faction": "R-administration",
+      "group": "administration",
+      "subgroup": "president",
+      "outlet": "The Washington Sun",
+      "url": "https://www.washingtonsun.com/congress/jensen-huang-house-meeting-nvidia-chips-china",
+      "published_at": "2026-12-01T12:00:00-05:00",
+      "quote": "He'll be questioned for a few days, and then I think, assuming everything's OK, we have to let him get back to business,",
+      "context": "Trump told reporters in the Oval Office on Tuesday, after reading Huang's opening statement, that Huang should be allowed to return to running Nvidia.",
+      "sentiment_score": 0.7,
+      "sentiment_label": "positive",
+      "stance": "support",
+      "themes": [
+        "congressional_oversight",
+        "ceo_fitness",
+        "trump_intervention"
+      ],
+      "verification": "secondary_report",
+      "id": "06f448f55a85",
+      "source_file": "eod_dec01_reactions.md",
+      "batch": "eod-dec01",
+      "is_new": true,
+      "group_family": "US politics"
+    },
+    {
+      "speaker": "Donald Trump",
+      "role": "President of the United States",
+      "affiliation": "White House",
+      "party_faction": "R-administration",
+      "group": "administration",
+      "subgroup": "president",
+      "outlet": "The Washington Sun",
+      "url": "https://www.washingtonsun.com/congress/jensen-huang-house-meeting-nvidia-chips-china",
+      "published_at": "2026-12-01T12:00:00-05:00",
+      "quote": "sounded to me to be a very truthful statement.",
+      "context": "Trump in the Oval Office on Dec 1 vouching for Huang's opening statement to the House panels.",
+      "sentiment_score": 0.8,
+      "sentiment_label": "positive",
+      "stance": "support",
+      "themes": [
+        "credibility",
+        "testimony",
+        "trump_intervention"
+      ],
+      "verification": "secondary_report",
+      "id": "24cc574ed546",
+      "source_file": "eod_dec01_reactions.md",
+      "batch": "eod-dec01",
+      "is_new": true,
+      "group_family": "US politics"
+    },
+    {
+      "speaker": "Ralph Norman",
+      "role": "U.S. Representative (SC-5)",
+      "affiliation": "Republican Party; House Freedom Caucus",
+      "party_faction": "R-far_right",
+      "group": "congress",
+      "subgroup": "house",
+      "outlet": "Fox News (live updates)",
+      "url": "https://www.foxnews.com/live-news/ai-news-jensen-huang-nvidia-capitol-hill-12-1-26",
+      "published_at": "2026-12-01",
+      "quote": "What's changed? Why is he still in charge?",
+      "context": "Norman, calling for a public hearing on Dec 1, questioned why Huang was reinstated and remains in charge of Nvidia.",
+      "sentiment_score": -0.8,
+      "sentiment_label": "negative",
+      "stance": "oppose",
+      "themes": [
+        "ceo_fitness",
+        "reinstatement",
+        "transparency"
+      ],
+      "verification": "secondary_report",
+      "id": "719dfbe1d944",
+      "source_file": "eod_dec01_reactions.md",
+      "batch": "eod-dec01",
+      "is_new": true,
+      "group_family": "US politics"
+    },
+    {
+      "speaker": "Ralph Norman",
+      "role": "U.S. Representative (SC-5)",
+      "affiliation": "Republican Party; House Freedom Caucus",
+      "party_faction": "R-far_right",
+      "group": "congress",
+      "subgroup": "house",
+      "outlet": "Fox News (live updates)",
+      "url": "https://www.foxnews.com/live-news/ai-news-jensen-huang-nvidia-capitol-hill-12-1-26",
+      "published_at": "2026-12-01",
+      "quote": "the American people deserve to know why somebody who, against the rules, had an affair with a purportedly Chinese spy",
+      "context": "Norman arguing for a public hearing on why Huang continues to lead Nvidia; the quote is a fragment as published.",
+      "sentiment_score": -0.8,
+      "sentiment_label": "negative",
+      "stance": "oppose",
+      "themes": [
+        "national_security",
+        "transparency",
+        "ceo_fitness"
+      ],
+      "verification": "secondary_report",
+      "id": "8c23e037097c",
+      "source_file": "eod_dec01_reactions.md",
+      "batch": "eod-dec01",
+      "is_new": true,
+      "group_family": "US politics"
+    },
+    {
+      "speaker": "Ralph Norman",
+      "role": "U.S. Representative (SC-5)",
+      "affiliation": "Republican Party; House Freedom Caucus",
+      "party_faction": "R-far_right",
+      "group": "congress",
+      "subgroup": "house",
+      "outlet": "Fox News (live updates)",
+      "url": "https://www.foxnews.com/live-news/ai-news-jensen-huang-nvidia-capitol-hill-12-1-26",
+      "published_at": "2026-12-01",
+      "quote": "was he compromised? That's the question.",
+      "context": "Norman on Dec 1 framing the central question about Huang ahead of and during the closed session.",
+      "sentiment_score": -0.6,
+      "sentiment_label": "negative",
+      "stance": "oppose",
+      "themes": [
+        "national_security",
+        "counterintelligence"
+      ],
+      "verification": "secondary_report",
+      "id": "67e0966a2035",
+      "source_file": "eod_dec01_reactions.md",
+      "batch": "eod-dec01",
+      "is_new": true,
+      "group_family": "US politics"
+    },
+    {
+      "speaker": "Brian Mast",
+      "role": "U.S. Representative (FL-21); Chairman, House Foreign Affairs Committee",
+      "affiliation": "Republican Party",
+      "party_faction": "R-mainstream",
+      "group": "congress",
+      "subgroup": "house",
+      "outlet": "Fox News (live updates)",
+      "url": "https://www.foxnews.com/live-news/ai-news-jensen-huang-nvidia-capitol-hill-12-1-26",
+      "published_at": "2026-12-01",
+      "quote": "I don't want anybody to be the CEO of Nvidia that's working to sell Nvidia chips to China,",
+      "context": "Mast, seeking a 'damage assessment' before questioning Huang on Dec 1, on whether Huang should lead Nvidia.",
+      "sentiment_score": -0.3,
+      "sentiment_label": "mixed",
+      "stance": "mixed",
+      "themes": [
+        "ceo_fitness",
+        "export_controls",
+        "china"
+      ],
+      "verification": "secondary_report",
+      "id": "a220ddb09104",
+      "source_file": "eod_dec01_reactions.md",
+      "batch": "eod-dec01",
+      "is_new": true,
+      "group_family": "US politics"
+    },
+    {
+      "speaker": "John Moolenaar",
+      "role": "U.S. Representative (MI-2); Chairman, House Select Committee on China",
+      "affiliation": "Republican Party",
+      "party_faction": "R-mainstream",
+      "group": "congress",
+      "subgroup": "house",
+      "outlet": "PBS NewsHour (AP)",
+      "url": "https://www.pbs.org/newshour/politics/nvidias-jensen-huang-appears-for-questioning-on-capitol-hill",
+      "published_at": "2026-12-01T09:24:29-05:00",
+      "quote": "He has credibility issues on many fronts, and this will be an opportunity to clarify some of these concerns.",
+      "context": "Moolenaar, speaking at the Capitol late Monday Nov 30, on Huang ahead of the closed-door interview.",
+      "sentiment_score": -0.5,
+      "sentiment_label": "negative",
+      "stance": "oppose",
+      "themes": [
+        "credibility",
+        "congressional_oversight",
+        "ceo_fitness"
+      ],
+      "verification": "direct_source",
+      "id": "a5b148359e93",
+      "source_file": "eod_dec01_reactions.md",
+      "batch": "eod-dec01",
+      "is_new": true,
+      "group_family": "US politics"
+    },
+    {
+      "speaker": "Joaquin Castro",
+      "role": "U.S. Representative (TX-20); member, House Foreign Affairs Committee",
+      "affiliation": "Democratic Party",
+      "party_faction": "D-progressive",
+      "group": "congress",
+      "subgroup": "house",
+      "outlet": "Fox News Digital (live updates)",
+      "url": "https://www.foxnews.com/live-news/ai-news-jensen-huang-nvidia-capitol-hill-12-1-26",
+      "published_at": "2026-12-01",
+      "quote": "There is deep corruption by President Trump and his administration and that needs to be investigated as well,",
+      "context": "Castro, in comments to Fox News Digital outside the Huang interview, said Trump's role should be at the center of the probe.",
+      "sentiment_score": -0.8,
+      "sentiment_label": "negative",
+      "stance": "oppose",
+      "themes": [
+        "corruption",
+        "trump_intervention",
+        "congressional_oversight"
+      ],
+      "verification": "direct_source",
+      "id": "3a2a32632e22",
+      "source_file": "eod_dec01_reactions.md",
+      "batch": "eod-dec01",
+      "is_new": true,
+      "group_family": "US politics"
+    },
+    {
+      "speaker": "Ro Khanna",
+      "role": "U.S. Representative (CA-17); Ranking Member, House Select Committee on China",
+      "affiliation": "Democratic Party",
+      "party_faction": "D-progressive",
+      "group": "congress",
+      "subgroup": "house",
+      "outlet": "The Washington Sun",
+      "url": "https://www.washingtonsun.com/congress/jensen-huang-house-meeting-nvidia-chips-china",
+      "published_at": "2026-12-01T12:00:00-05:00",
+      "quote": "What Jensen knew, what the board knew, and why this took place,",
+      "context": "Khanna told reporters on his way into the closed session that lawmakers want to learn what Huang and Nvidia's board knew.",
+      "sentiment_score": -0.4,
+      "sentiment_label": "negative",
+      "stance": "mixed",
+      "themes": [
+        "board_accountability",
+        "congressional_oversight",
+        "export_controls"
+      ],
+      "verification": "secondary_report",
+      "id": "3068a84c61ae",
+      "source_file": "eod_dec01_reactions.md",
+      "batch": "eod-dec01",
+      "is_new": true,
+      "group_family": "US politics"
+    },
+    {
+      "speaker": "Hakeem Jeffries",
+      "role": "House Minority Leader",
+      "affiliation": "Democratic Party",
+      "party_faction": "D-mainstream",
+      "group": "congress",
+      "subgroup": "house_leadership",
+      "outlet": "The Washington Sun",
+      "url": "https://www.washingtonsun.com/congress/jensen-huang-house-meeting-nvidia-chips-china",
+      "published_at": "2026-12-01T12:00:00-05:00",
+      "quote": "investigate aggressively the Nvidia scandal",
+      "context": "Jeffries pledged Dec 1 that Democrats will investigate the Nvidia scandal aggressively when they take the House majority in January.",
+      "sentiment_score": -0.6,
+      "sentiment_label": "negative",
+      "stance": "oppose",
+      "themes": [
+        "congressional_oversight",
+        "partisan_conflict"
+      ],
+      "verification": "secondary_report",
+      "id": "67942bf02a64",
+      "source_file": "eod_dec01_reactions.md",
+      "batch": "eod-dec01",
+      "is_new": true,
+      "group_family": "US politics"
+    },
+    {
+      "speaker": "Johnny Rice",
+      "role": "Contributor",
+      "affiliation": "The Motley Fool",
+      "party_faction": null,
+      "group": "market_analyst",
+      "subgroup": "retail_investing_media",
+      "outlet": "The Motley Fool",
+      "url": "https://www.fool.com/investing/2026/12/01/jensen-huang-just-met-with-lawmakers-behind-closed-doors-should-you-buy-nvidia-stock-before-dec-3/",
+      "published_at": "2026-12-01T15:30:00-05:00",
+      "quote": "The last few weeks have, in my view, confirmed that Nvidia stock is entirely too dependent on one man.",
+      "context": "Rice, weighing whether to buy NVDA before Huang's Dec 3 Senate testimony, argues the reinstatement saga exposed key-person risk.",
+      "sentiment_score": -0.5,
+      "sentiment_label": "negative",
+      "stance": "mixed",
+      "themes": [
+        "key_person_risk",
+        "investor_sentiment"
+      ],
+      "verification": "direct_source",
+      "id": "6799cf942a24",
+      "source_file": "eod_dec01_reactions.md",
+      "batch": "eod-dec01",
+      "is_new": true,
+      "group_family": "Markets"
+    },
+    {
+      "speaker": "Johnny Rice",
+      "role": "Contributor",
+      "affiliation": "The Motley Fool",
+      "party_faction": null,
+      "group": "market_analyst",
+      "subgroup": "retail_investing_media",
+      "outlet": "The Motley Fool",
+      "url": "https://www.fool.com/investing/2026/12/01/jensen-huang-just-met-with-lawmakers-behind-closed-doors-should-you-buy-nvidia-stock-before-dec-3/",
+      "published_at": "2026-12-01T15:30:00-05:00",
+      "quote": "I'm not buying ahead of Thursday or after it until I'm satisfied that Nvidia can succeed with or without Jensen Huang at the helm.",
+      "context": "Rice's bottom line on NVDA after the closed-door session.",
+      "sentiment_score": -0.4,
+      "sentiment_label": "negative",
+      "stance": "mixed",
+      "themes": [
+        "key_person_risk",
+        "investor_sentiment",
+        "succession"
+      ],
+      "verification": "direct_source",
+      "id": "ea6f221191ee",
+      "source_file": "eod_dec01_reactions.md",
+      "batch": "eod-dec01",
+      "is_new": true,
+      "group_family": "Markets"
+    },
+    {
+      "speaker": "Dan Ives",
+      "role": "Partner and Senior Managing Director",
+      "affiliation": "Yorkville Ives",
+      "party_faction": null,
+      "group": "market_analyst",
+      "subgroup": "sell_side",
+      "outlet": "Al Jazeera",
+      "url": "https://www.aljazeera.com/economy/2026/12/1/nvidia-ceo-faces-congressional-grilling-after-affair-with-alleged-spy",
+      "published_at": "2026-12-01",
+      "quote": "Jensen is clearly taking the stance we expected, and the market reaction will be a positive initially to this testimony.",
+      "context": "Ives, in a Tuesday analyst note quoted by Al Jazeera, on the market reading of Huang's House testimony; the extraction may have cut the quote short.",
+      "sentiment_score": 0.6,
+      "sentiment_label": "positive",
+      "stance": "support",
+      "themes": [
+        "investor_sentiment",
+        "testimony"
+      ],
+      "verification": "secondary_report",
+      "id": "b1ccc9401265",
+      "source_file": "eod_dec01_reactions.md",
+      "batch": "eod-dec01",
+      "is_new": true,
+      "group_family": "Markets"
     }
   ],
   "excluded": [
@@ -13750,6 +14177,13 @@
       "quote": "In America, the fate of tech companies is never determined by market forces and technological prowess alone.",
       "url": "https://www.newsweek.com/chinese-state-media-celebrates-jensen-huang-nvidia-return-12761520",
       "reason": "unverified timing: undated Global Times op-ed line quoted by Newsweek"
+    },
+    {
+      "id": "249de12445db",
+      "speaker": "Gene Munster",
+      "quote": "penalty box",
+      "url": "https://finance.biggo.com/news/a6170c31-7be4-4339-92cc-fa166a3c684e",
+      "reason": "too thin: two-word fragment ('penalty box') reached via a secondary summary"
     }
   ],
   "coverage_gaps": {

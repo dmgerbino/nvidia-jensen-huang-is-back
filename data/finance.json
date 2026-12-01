@@ -859,6 +859,67 @@
         "Morgan Stanley's Joseph Moore swapped NVDA for AVGO as top chip pick, citing management disruption; NVDA stays Overweight",
         "Huang's hearings this week weigh on sentiment (FHN Financial's Chris Low, FXTM's Lukman Otunuga)"
       ]
+    },
+    {
+      "label": "Tuesday, Dec 1 close",
+      "text": "$156.67, +$4.12 (+2.7%) (Motley Fool, StockTitan); premarket $159.20 (+4.3%), peak +4.2% at 11 AM, then faded; range $155.57–$159.98 and 180.4M shares as of 3:15 PM. 5.1% below the Nov 23 close. Huang's closed House interview was the same day.",
+      "close": {
+        "price": 156.67,
+        "change_abs": 4.12,
+        "change_pct": 2.7
+      },
+      "points": [
+        {
+          "t": "2026-12-01T06:54:00-05:00",
+          "price": 159.2,
+          "pct": 4.3,
+          "source": "Forbes"
+        },
+        {
+          "t": "2026-12-01T11:03:00-05:00",
+          "pct": 4.2,
+          "source": "StockTitan"
+        },
+        {
+          "t": "2026-12-01T13:01:00-05:00",
+          "pct": 2.8,
+          "source": "StockTitan"
+        },
+        {
+          "t": "2026-12-01T16:00:00-05:00",
+          "price": 156.67,
+          "pct": 2.7,
+          "source": "Motley Fool, StockTitan"
+        }
+      ],
+      "indices": {
+        "Nasdaq": 1.31,
+        "S&P 500": 0.81,
+        "Dow": 0.22
+      },
+      "indices_note": "The Library, Motley Fool; SOX up about 5% (BigGo).",
+      "peers": {
+        "DELL": "+7.5%",
+        "AMD": "above +5%",
+        "MU": "above +5%",
+        "META": "+2.3%",
+        "GOOG": "+1.7%",
+        "AMZN": "+1.4%",
+        "MSFT": "−2.4%"
+      },
+      "asia": {
+        "KOSPI": "+1.2%",
+        "SK Hynix": "+1.9%",
+        "Samsung": "+0.8%",
+        "Nikkei": "+0.5%",
+        "SoftBank": "+4.7%"
+      },
+      "why": [
+        "A broad chip rally to start December (BigGo)",
+        "Semafor, via Forbes: White House officials say Trump's idea of a government equity stake in NVIDIA \"should be taken seriously\"",
+        "NVIDIA's Kyber Galaxy announcement with SpaceX and its restated US AI-infrastructure plan (StockTitan)",
+        "Huang's opening statement for the closed House interview apologized for \"serious mistakes\" (Motley Fool)"
+      ]
     }
   ],
   "later_days_note": "Credit: S&P Global CreditWatch Negative (Nov 25); Moody's affirmed Aa1, outlook stable (Nov 18), comment with no action Nov 25."
