@@ -4,10 +4,10 @@
   "event": "CEO reinstatement (Jensen Huang)",
   "event_date": "2026-11-23",
   "release_url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
-  "generated_at": "2026-12-01T23:06:55+00:00",
-  "batch": "eod-dec01",
-  "thesis": "Huang answers Congress behind closed doors, NVDA rises for a second day, and the White House says his return \"stopped a market collapse.\"",
-  "lede": "NVIDIA's board unanimously reinstated Jensen Huang as President, CEO and director on Nov 23, citing input from senior levels of the US government. NVDA closed that day at $165.05, up 31.5%; after three down days it has risen two in a row, closing Tuesday at $156.67, up 2.7% and 5.1% below the Nov 23 close. On Tuesday Huang sat for a closed, transcribed House interview under oath; his opening statement admitted \"serious mistakes.\" Trump said backing his return \"stopped a market collapse.\" In 509 verified quotes from 295 voices, opposition outnumbers support about two to one. None of the 51 congressional voices on record supports the move; Republican Ralph Norman asked \"Why is he still in charge?\" Huang's public Senate Banking hearing is Thursday, Dec 3, at 10 AM ET.",
+  "generated_at": "2026-12-02T23:09:04+00:00",
+  "batch": "eod-dec02",
+  "thesis": "After the closed House interview, lawmakers of both parties pan Huang's answers; NVDA slips 3.2% on the eve of his public Senate testimony.",
+  "lede": "NVIDIA's board unanimously reinstated Jensen Huang as President, CEO and director on Nov 23, citing input from senior levels of the US government. NVDA closed that day at $165.05, up 31.5%; on Wednesday it fell 3.2% to $151.72, 8.1% below that close, after lawmakers said Huang admitted in Tuesday's closed House interview that some chips reached China. Republican Rep. Brian Mast cited \"willful blindness\" and, asked whether Huang is the best person to lead NVIDIA, answered \"No.\" China committee chair John Moolenaar said his \"national security credibility has taken a serious hit.\" Per Reps. Khanna and Meeks, Huang testified that Vice President Vance phoned the board about reinstating him. Trump said \"the market’s been up by trillions of dollars since I put him back.\" In 548 verified quotes from 305 voices, opposition outnumbers support about two to one; none of the 54 congressional voices on record supports the move. Huang testifies publicly at Senate Banking on Thursday, Dec 3, at 10 AM ET.",
   "takeaways": [
     {
       "big": "+31.5%",
@@ -15,24 +15,24 @@
       "note": "$165.05; about $950B added"
     },
     {
-      "big": "$156.67",
-      "label": "NVDA close, Tue Dec 1",
-      "note": "+2.7%; 5.1% below Nov 23"
+      "big": "$151.72",
+      "label": "NVDA close, Wed Dec 2",
+      "note": "−3.2%; 8.1% below Nov 23"
     },
     {
-      "big": "0 of 51",
+      "big": "0 of 54",
       "label": "Congressional voices in favor",
-      "note": "Members, committees, joint letters"
+      "note": "Mast: best person to lead? \"No.\""
     },
     {
-      "big": "256 / 127",
+      "big": "276 / 139",
       "label": "Oppose vs support quotes",
-      "note": "Plus 78 mixed, 48 neutral"
+      "note": "Plus 81 mixed, 52 neutral"
     },
     {
-      "big": "295",
+      "big": "305",
       "label": "Named voices",
-      "note": "509 verified quotes, 13 batches"
+      "note": "548 verified quotes, 14 batches"
     }
   ],
   "market": {
@@ -839,7 +839,7 @@
       },
       {
         "label": "Monday, Nov 30 close",
-        "text": "$152.55, +$2.06 (+1.4%); low of the morning $148.71 at 9:45 AM; after hours $151.70 (−0.6%) at 6 PM ET (Yahoo, FinanceFeeds, Kiplinger). 7.6% below the Nov 23 close; about −25% for November.",
+        "text": "$152.55, +$2.06 (+1.4%); range $146.88–$153.47; 282.9M shares; after hours $151.70 (−0.6%) at 6 PM ET (Yahoo, FinanceFeeds, Kiplinger). 7.6% below the Nov 23 close; about −25% for November.",
         "close": {
           "price": 152.55,
           "change_abs": 2.06,
@@ -849,7 +849,10 @@
             "change_pct": -0.56,
             "t": "2026-11-30T18:00:10-05:00",
             "source": "Yahoo Finance"
-          }
+          },
+          "low": 146.88,
+          "high": 153.47,
+          "volume_m": 282.9
         },
         "points": [
           {
@@ -899,11 +902,14 @@
       },
       {
         "label": "Tuesday, Dec 1 close",
-        "text": "$156.67, +$4.12 (+2.7%) (Motley Fool, StockTitan); premarket $159.20 (+4.3%), peak +4.2% at 11 AM, then faded; range $155.57–$159.98 and 180.4M shares as of 3:15 PM. 5.1% below the Nov 23 close. Huang's closed House interview was the same day.",
+        "text": "$156.67, +$4.12 (+2.7%); open $157.04, range $155.57–$159.98, 232.1M shares (MarketScreener, Motley Fool, StockTitan). Premarket $159.20 (+4.3%), peak +4.2% at 11 AM, then faded. 5.1% below the Nov 23 close. Huang's closed House interview was the same day.",
         "close": {
           "price": 156.67,
           "change_abs": 4.12,
-          "change_pct": 2.7
+          "change_pct": 2.7,
+          "low": 155.57,
+          "high": 159.98,
+          "volume_m": 232.1
         },
         "points": [
           {
@@ -957,9 +963,68 @@
           "NVIDIA's Kyber Galaxy announcement with SpaceX and its restated US AI-infrastructure plan (StockTitan)",
           "Huang's opening statement for the closed House interview apologized for \"serious mistakes\" (Motley Fool)"
         ]
+      },
+      {
+        "label": "Wednesday, Dec 2 close",
+        "text": "$151.72, −$4.95 (−3.2%) (The Library, StockTitan; −3.0% on a dividend-adjusted basis, ex-dividend $0.25 today). Opened about 3.7% lower, −4.2% at 10 AM, pared to −2.5% by 3 PM; range $149.22–$153.27 as of 12:07 PM. 8.1% below the Nov 23 close.",
+        "close": {
+          "price": 151.72,
+          "change_abs": -4.95,
+          "change_pct": -3.16
+        },
+        "points": [
+          {
+            "t": "2026-12-02T10:01:00-05:00",
+            "pct": -4.16,
+            "source": "StockTitan"
+          },
+          {
+            "t": "2026-12-02T15:02:00-05:00",
+            "pct": -2.48,
+            "source": "StockTitan"
+          },
+          {
+            "t": "2026-12-02T16:00:00-05:00",
+            "price": 151.72,
+            "pct": -3.16,
+            "source": "StockTitan, The Library"
+          }
+        ],
+        "indices": {
+          "Nasdaq": -0.45,
+          "S&P 500": -0.04,
+          "Dow": 0.63,
+          "Philadelphia Semiconductor": -2.59
+        },
+        "indices_note": "The Library, BigGo. 10-year yield 5.08%.",
+        "peers": {
+          "GOOGL": "−2.8%",
+          "INTC": "−3.3%",
+          "MU": "−1.7%",
+          "AMD": "−1.3%",
+          "AVGO": "−0.4%",
+          "META": "−0.3%",
+          "MRVL": "+0.2% after Q3",
+          "MSFT": "+0.2%"
+        },
+        "asia": {
+          "TAIEX": "−0.7%",
+          "TSMC": "+1.3%",
+          "KOSPI": "+1.2%",
+          "SK Hynix": "+2.5%",
+          "Samsung": "+1.2%",
+          "Nikkei": "+0.5%",
+          "SoftBank": "−3.1%"
+        },
+        "why": [
+          "Lawmakers said Huang admitted in the closed House interview that some chips were diverted to China (Motley Fool, TradingNews)",
+          "DOJ subpoenas to NVIDIA as a witness, not a target (Bloomberg via Motley Fool)",
+          "Reuters, via Motley Fool: Tencent, Alibaba and ByteDance shifting part of 2027 NVIDIA budgets to Chinese chips",
+          "Chip profit-taking and rotation into defensives (BigGo); ex-dividend date"
+        ]
       }
     ],
-    "later_days_note": "Credit: S&P Global CreditWatch Negative (Nov 25); Moody's affirmed Aa1, outlook stable (Nov 18), comment with no action Nov 25."
+    "later_days_note": "Wedbush (Ives) reiterated Outperform, $250 target. Credit: S&P Global CreditWatch Negative (Nov 25)."
   },
   "computed": {
     "recovered_pct_of_slide": 82.0,
@@ -969,20 +1034,20 @@
     "pct_below_record": -31.0
   },
   "sentiment": {
-    "total_quotes": 509,
-    "support": 127,
-    "oppose": 256,
-    "mixed": 78,
-    "neutral": 48,
-    "overall_mean": -0.198,
+    "total_quotes": 548,
+    "support": 139,
+    "oppose": 276,
+    "mixed": 81,
+    "neutral": 52,
+    "overall_mean": -0.195,
     "by_group": {
       "tech_media": {
         "family": "Media",
-        "count": 27,
-        "unique_speakers": 16,
-        "mean_sentiment": -0.265,
+        "count": 29,
+        "unique_speakers": 17,
+        "mean_sentiment": -0.281,
         "stance_counts": {
-          "oppose": 11,
+          "oppose": 13,
           "mixed": 8,
           "neutral": 5,
           "support": 3
@@ -990,23 +1055,24 @@
       },
       "governance_expert": {
         "family": "Experts",
-        "count": 51,
-        "unique_speakers": 26,
-        "mean_sentiment": -0.575,
+        "count": 53,
+        "unique_speakers": 27,
+        "mean_sentiment": -0.522,
         "stance_counts": {
           "mixed": 10,
           "neutral": 3,
-          "oppose": 38
+          "oppose": 38,
+          "support": 2
         }
       },
       "natsec_expert": {
         "family": "Experts",
-        "count": 17,
+        "count": 18,
         "unique_speakers": 11,
-        "mean_sentiment": -0.468,
+        "mean_sentiment": -0.475,
         "stance_counts": {
           "mixed": 5,
-          "oppose": 10,
+          "oppose": 11,
           "neutral": 2
         }
       },
@@ -1048,33 +1114,33 @@
       },
       "congress": {
         "family": "US politics",
-        "count": 116,
-        "unique_speakers": 51,
-        "mean_sentiment": -0.656,
+        "count": 136,
+        "unique_speakers": 54,
+        "mean_sentiment": -0.648,
         "stance_counts": {
-          "oppose": 108,
-          "mixed": 5,
-          "neutral": 3
+          "oppose": 125,
+          "mixed": 7,
+          "neutral": 4
         }
       },
       "administration": {
         "family": "US politics",
-        "count": 39,
-        "unique_speakers": 6,
-        "mean_sentiment": 0.717,
+        "count": 43,
+        "unique_speakers": 7,
+        "mean_sentiment": 0.687,
         "stance_counts": {
-          "support": 37,
+          "support": 39,
           "mixed": 1,
-          "neutral": 1
+          "neutral": 3
         }
       },
       "market_analyst": {
         "family": "Markets",
-        "count": 65,
-        "unique_speakers": 49,
-        "mean_sentiment": 0.16,
+        "count": 72,
+        "unique_speakers": 51,
+        "mean_sentiment": 0.196,
         "stance_counts": {
-          "support": 28,
+          "support": 35,
           "mixed": 20,
           "neutral": 15,
           "oppose": 2
@@ -1113,14 +1179,14 @@
       },
       "investor": {
         "family": "Markets",
-        "count": 30,
-        "unique_speakers": 22,
-        "mean_sentiment": 0.175,
+        "count": 33,
+        "unique_speakers": 24,
+        "mean_sentiment": 0.183,
         "stance_counts": {
-          "support": 14,
-          "mixed": 6,
+          "support": 15,
+          "mixed": 7,
           "oppose": 5,
-          "neutral": 5
+          "neutral": 6
         }
       },
       "governor": {
@@ -1190,7 +1256,7 @@
   "script_seed": [
     {
       "state": "tier-0",
-      "text": "Huang answers Congress behind closed doors, NVDA rises for a second day, and the White House says his return \"stopped a market collapse.\""
+      "text": "After the closed House interview, lawmakers of both parties pan Huang's answers; NVDA slips 3.2% on the eve of his public Senate testimony."
     },
     {
       "state": "tier-1",
@@ -1206,7 +1272,7 @@
     },
     {
       "state": "tier-4",
-      "text": "127 vs 256: Quotes for vs. against. Net sentiment −0.20."
+      "text": "139 vs 276: Quotes for vs. against. Net sentiment −0.19."
     }
   ]
 }

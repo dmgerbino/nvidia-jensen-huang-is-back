@@ -802,7 +802,7 @@
     },
     {
       "label": "Monday, Nov 30 close",
-      "text": "$152.55, +$2.06 (+1.4%); low of the morning $148.71 at 9:45 AM; after hours $151.70 (−0.6%) at 6 PM ET (Yahoo, FinanceFeeds, Kiplinger). 7.6% below the Nov 23 close; about −25% for November.",
+      "text": "$152.55, +$2.06 (+1.4%); range $146.88–$153.47; 282.9M shares; after hours $151.70 (−0.6%) at 6 PM ET (Yahoo, FinanceFeeds, Kiplinger). 7.6% below the Nov 23 close; about −25% for November.",
       "close": {
         "price": 152.55,
         "change_abs": 2.06,
@@ -812,7 +812,10 @@
           "change_pct": -0.56,
           "t": "2026-11-30T18:00:10-05:00",
           "source": "Yahoo Finance"
-        }
+        },
+        "low": 146.88,
+        "high": 153.47,
+        "volume_m": 282.9
       },
       "points": [
         {
@@ -862,11 +865,14 @@
     },
     {
       "label": "Tuesday, Dec 1 close",
-      "text": "$156.67, +$4.12 (+2.7%) (Motley Fool, StockTitan); premarket $159.20 (+4.3%), peak +4.2% at 11 AM, then faded; range $155.57–$159.98 and 180.4M shares as of 3:15 PM. 5.1% below the Nov 23 close. Huang's closed House interview was the same day.",
+      "text": "$156.67, +$4.12 (+2.7%); open $157.04, range $155.57–$159.98, 232.1M shares (MarketScreener, Motley Fool, StockTitan). Premarket $159.20 (+4.3%), peak +4.2% at 11 AM, then faded. 5.1% below the Nov 23 close. Huang's closed House interview was the same day.",
       "close": {
         "price": 156.67,
         "change_abs": 4.12,
-        "change_pct": 2.7
+        "change_pct": 2.7,
+        "low": 155.57,
+        "high": 159.98,
+        "volume_m": 232.1
       },
       "points": [
         {
@@ -920,7 +926,66 @@
         "NVIDIA's Kyber Galaxy announcement with SpaceX and its restated US AI-infrastructure plan (StockTitan)",
         "Huang's opening statement for the closed House interview apologized for \"serious mistakes\" (Motley Fool)"
       ]
+    },
+    {
+      "label": "Wednesday, Dec 2 close",
+      "text": "$151.72, −$4.95 (−3.2%) (The Library, StockTitan; −3.0% on a dividend-adjusted basis, ex-dividend $0.25 today). Opened about 3.7% lower, −4.2% at 10 AM, pared to −2.5% by 3 PM; range $149.22–$153.27 as of 12:07 PM. 8.1% below the Nov 23 close.",
+      "close": {
+        "price": 151.72,
+        "change_abs": -4.95,
+        "change_pct": -3.16
+      },
+      "points": [
+        {
+          "t": "2026-12-02T10:01:00-05:00",
+          "pct": -4.16,
+          "source": "StockTitan"
+        },
+        {
+          "t": "2026-12-02T15:02:00-05:00",
+          "pct": -2.48,
+          "source": "StockTitan"
+        },
+        {
+          "t": "2026-12-02T16:00:00-05:00",
+          "price": 151.72,
+          "pct": -3.16,
+          "source": "StockTitan, The Library"
+        }
+      ],
+      "indices": {
+        "Nasdaq": -0.45,
+        "S&P 500": -0.04,
+        "Dow": 0.63,
+        "Philadelphia Semiconductor": -2.59
+      },
+      "indices_note": "The Library, BigGo. 10-year yield 5.08%.",
+      "peers": {
+        "GOOGL": "−2.8%",
+        "INTC": "−3.3%",
+        "MU": "−1.7%",
+        "AMD": "−1.3%",
+        "AVGO": "−0.4%",
+        "META": "−0.3%",
+        "MRVL": "+0.2% after Q3",
+        "MSFT": "+0.2%"
+      },
+      "asia": {
+        "TAIEX": "−0.7%",
+        "TSMC": "+1.3%",
+        "KOSPI": "+1.2%",
+        "SK Hynix": "+2.5%",
+        "Samsung": "+1.2%",
+        "Nikkei": "+0.5%",
+        "SoftBank": "−3.1%"
+      },
+      "why": [
+        "Lawmakers said Huang admitted in the closed House interview that some chips were diverted to China (Motley Fool, TradingNews)",
+        "DOJ subpoenas to NVIDIA as a witness, not a target (Bloomberg via Motley Fool)",
+        "Reuters, via Motley Fool: Tencent, Alibaba and ByteDance shifting part of 2027 NVIDIA budgets to Chinese chips",
+        "Chip profit-taking and rotation into defensives (BigGo); ex-dividend date"
+      ]
     }
   ],
-  "later_days_note": "Credit: S&P Global CreditWatch Negative (Nov 25); Moody's affirmed Aa1, outlook stable (Nov 18), comment with no action Nov 25."
+  "later_days_note": "Wedbush (Ives) reiterated Outperform, $250 target. Credit: S&P Global CreditWatch Negative (Nov 25)."
 }
