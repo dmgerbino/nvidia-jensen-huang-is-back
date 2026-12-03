@@ -3,10 +3,10 @@
     "topic": "Reactions to NVIDIA reinstating Jensen Huang as President, CEO and director",
     "announcement_url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
     "announcement_date": "2026-11-23",
-    "updated_at": "2026-12-02T23:08:15+00:00",
-    "last_batch": "eod-dec02",
-    "total_reactions": 548,
-    "new_in_last_batch": 57,
+    "updated_at": "2026-12-03T23:07:08+00:00",
+    "last_batch": "eod-dec03",
+    "total_reactions": 576,
+    "new_in_last_batch": 47,
     "sentiment_scale": "-1.0 (strongly against the reinstatement) to +1.0 (strongly for)",
     "by_group": {
       "tech_media": {
@@ -23,12 +23,12 @@
       },
       "governance_expert": {
         "family": "Experts",
-        "count": 53,
-        "unique_speakers": 27,
-        "mean_sentiment": -0.522,
+        "count": 55,
+        "unique_speakers": 28,
+        "mean_sentiment": -0.506,
         "stance_counts": {
-          "mixed": 10,
-          "neutral": 3,
+          "mixed": 11,
+          "neutral": 4,
           "oppose": 38,
           "support": 2
         }
@@ -58,14 +58,14 @@
       },
       "news_media": {
         "family": "Media",
-        "count": 42,
-        "unique_speakers": 27,
-        "mean_sentiment": -0.339,
+        "count": 43,
+        "unique_speakers": 28,
+        "mean_sentiment": -0.338,
         "stance_counts": {
           "oppose": 24,
           "mixed": 9,
           "support": 5,
-          "neutral": 4
+          "neutral": 5
         }
       },
       "social_public": {
@@ -82,33 +82,33 @@
       },
       "congress": {
         "family": "US politics",
-        "count": 136,
-        "unique_speakers": 54,
-        "mean_sentiment": -0.648,
+        "count": 157,
+        "unique_speakers": 62,
+        "mean_sentiment": -0.666,
         "stance_counts": {
-          "oppose": 125,
-          "mixed": 7,
+          "oppose": 145,
+          "mixed": 8,
           "neutral": 4
         }
       },
       "administration": {
         "family": "US politics",
-        "count": 43,
+        "count": 45,
         "unique_speakers": 7,
-        "mean_sentiment": 0.687,
+        "mean_sentiment": 0.69,
         "stance_counts": {
-          "support": 39,
+          "support": 41,
           "mixed": 1,
           "neutral": 3
         }
       },
       "market_analyst": {
         "family": "Markets",
-        "count": 72,
-        "unique_speakers": 51,
-        "mean_sentiment": 0.196,
+        "count": 73,
+        "unique_speakers": 52,
+        "mean_sentiment": 0.199,
         "stance_counts": {
-          "support": 35,
+          "support": 36,
           "mixed": 20,
           "neutral": 15,
           "oppose": 2
@@ -147,12 +147,12 @@
       },
       "investor": {
         "family": "Markets",
-        "count": 33,
-        "unique_speakers": 24,
-        "mean_sentiment": 0.183,
+        "count": 34,
+        "unique_speakers": 25,
+        "mean_sentiment": 0.172,
         "stance_counts": {
           "support": 15,
-          "mixed": 7,
+          "mixed": 8,
           "oppose": 5,
           "neutral": 6
         }
@@ -207,9 +207,9 @@
         }
       }
     },
-    "unique_speakers": 305,
-    "overall_mean_sentiment": -0.195,
-    "curated_at": "2026-12-02T23:08:15+00:00",
+    "unique_speakers": 317,
+    "overall_mean_sentiment": -0.212,
+    "curated_at": "2026-12-03T23:07:17+00:00",
     "fields": [
       "id",
       "speaker",
@@ -4035,7 +4035,7 @@
       "affiliation": "Republican Party",
       "party_faction": "R-mainstream",
       "group": "congress",
-      "subgroup": "senate",
+      "subgroup": "senate_republican",
       "outlet": "The Hill (via Yahoo News); CBS News",
       "url": "https://www.yahoo.com/news/politics/articles/gop-lawmakers-decry-white-house-170239451.html",
       "published_at": "2026-11-23T12:36:11-05:00",
@@ -4062,7 +4062,7 @@
       "affiliation": "Republican Party",
       "party_faction": "R-mainstream",
       "group": "congress",
-      "subgroup": "senate",
+      "subgroup": "senate_republican",
       "outlet": "The Plains Sentinel",
       "url": "https://plains-sentinel.com/p/ricketts-splits-from-white-house",
       "published_at": "2026-11-23",
@@ -14083,7 +14083,7 @@
       "id": "3d6afe2701d9",
       "source_file": "eod_dec02_markets.md",
       "batch": "eod-dec02",
-      "is_new": true,
+      "is_new": false,
       "group_family": "Markets"
     },
     {
@@ -14111,7 +14111,7 @@
       "id": "2662efb45dcf",
       "source_file": "eod_dec02_markets.md",
       "batch": "eod-dec02",
-      "is_new": true,
+      "is_new": false,
       "group_family": "Markets"
     },
     {
@@ -14138,7 +14138,7 @@
       "id": "ca24e7e96507",
       "source_file": "eod_dec02_markets.md",
       "batch": "eod-dec02",
-      "is_new": true,
+      "is_new": false,
       "group_family": "Markets"
     },
     {
@@ -14165,7 +14165,7 @@
       "id": "567cf076c67d",
       "source_file": "eod_dec02_markets.md",
       "batch": "eod-dec02",
-      "is_new": true,
+      "is_new": false,
       "group_family": "Markets"
     },
     {
@@ -14191,7 +14191,7 @@
       "id": "15892c0ef38a",
       "source_file": "eod_dec02_markets.md",
       "batch": "eod-dec02",
-      "is_new": true,
+      "is_new": false,
       "group_family": "Markets"
     },
     {
@@ -14218,7 +14218,7 @@
       "id": "31bf1a3675f8",
       "source_file": "eod_dec02_markets.md",
       "batch": "eod-dec02",
-      "is_new": true,
+      "is_new": false,
       "group_family": "Markets"
     },
     {
@@ -14245,7 +14245,7 @@
       "id": "0748ba22a2b9",
       "source_file": "eod_dec02_reactions.md",
       "batch": "eod-dec02",
-      "is_new": true,
+      "is_new": false,
       "group_family": "US politics"
     },
     {
@@ -14272,7 +14272,7 @@
       "id": "1b61ee6ce6ed",
       "source_file": "eod_dec02_reactions.md",
       "batch": "eod-dec02",
-      "is_new": true,
+      "is_new": false,
       "group_family": "US politics"
     },
     {
@@ -14299,7 +14299,7 @@
       "id": "8a18ab3c6c7f",
       "source_file": "eod_dec02_reactions.md",
       "batch": "eod-dec02",
-      "is_new": true,
+      "is_new": false,
       "group_family": "US politics"
     },
     {
@@ -14326,7 +14326,7 @@
       "id": "febe8bb531d2",
       "source_file": "eod_dec02_reactions.md",
       "batch": "eod-dec02",
-      "is_new": true,
+      "is_new": false,
       "group_family": "US politics"
     },
     {
@@ -14353,7 +14353,7 @@
       "id": "a49bd986c804",
       "source_file": "eod_dec02_reactions.md",
       "batch": "eod-dec02",
-      "is_new": true,
+      "is_new": false,
       "group_family": "US politics"
     },
     {
@@ -14380,7 +14380,7 @@
       "id": "4614044c0606",
       "source_file": "eod_dec02_reactions.md",
       "batch": "eod-dec02",
-      "is_new": true,
+      "is_new": false,
       "group_family": "US politics"
     },
     {
@@ -14407,7 +14407,7 @@
       "id": "fd5112201771",
       "source_file": "eod_dec02_reactions.md",
       "batch": "eod-dec02",
-      "is_new": true,
+      "is_new": false,
       "group_family": "US politics"
     },
     {
@@ -14434,7 +14434,7 @@
       "id": "b441a0d3f1a8",
       "source_file": "eod_dec02_reactions.md",
       "batch": "eod-dec02",
-      "is_new": true,
+      "is_new": false,
       "group_family": "US politics"
     },
     {
@@ -14460,7 +14460,7 @@
       "id": "595c569785e7",
       "source_file": "eod_dec02_reactions.md",
       "batch": "eod-dec02",
-      "is_new": true,
+      "is_new": false,
       "group_family": "US politics"
     },
     {
@@ -14487,7 +14487,7 @@
       "id": "cc58203fc290",
       "source_file": "eod_dec02_reactions.md",
       "batch": "eod-dec02",
-      "is_new": true,
+      "is_new": false,
       "group_family": "US politics"
     },
     {
@@ -14514,7 +14514,7 @@
       "id": "c59f0d4d3490",
       "source_file": "eod_dec02_reactions.md",
       "batch": "eod-dec02",
-      "is_new": true,
+      "is_new": false,
       "group_family": "US politics"
     },
     {
@@ -14541,7 +14541,7 @@
       "id": "622982ff7fbc",
       "source_file": "eod_dec02_reactions.md",
       "batch": "eod-dec02",
-      "is_new": true,
+      "is_new": false,
       "group_family": "US politics"
     },
     {
@@ -14567,7 +14567,7 @@
       "id": "eefc0e926592",
       "source_file": "eod_dec02_reactions.md",
       "batch": "eod-dec02",
-      "is_new": true,
+      "is_new": false,
       "group_family": "US politics"
     },
     {
@@ -14594,7 +14594,7 @@
       "id": "dabca104f6a6",
       "source_file": "eod_dec02_reactions.md",
       "batch": "eod-dec02",
-      "is_new": true,
+      "is_new": false,
       "group_family": "US politics"
     },
     {
@@ -14621,7 +14621,7 @@
       "id": "7334846c66b3",
       "source_file": "eod_dec02_reactions.md",
       "batch": "eod-dec02",
-      "is_new": true,
+      "is_new": false,
       "group_family": "US politics"
     },
     {
@@ -14647,7 +14647,7 @@
       "id": "9a697202b506",
       "source_file": "eod_dec02_reactions.md",
       "batch": "eod-dec02",
-      "is_new": true,
+      "is_new": false,
       "group_family": "US politics"
     },
     {
@@ -14674,7 +14674,7 @@
       "id": "7bec42a56eed",
       "source_file": "eod_dec02_reactions.md",
       "batch": "eod-dec02",
-      "is_new": true,
+      "is_new": false,
       "group_family": "US politics"
     },
     {
@@ -14700,7 +14700,7 @@
       "id": "45ada0896cce",
       "source_file": "eod_dec02_reactions.md",
       "batch": "eod-dec02",
-      "is_new": true,
+      "is_new": false,
       "group_family": "US politics"
     },
     {
@@ -14727,7 +14727,7 @@
       "id": "35ab57d57b5f",
       "source_file": "eod_dec02_reactions.md",
       "batch": "eod-dec02",
-      "is_new": true,
+      "is_new": false,
       "group_family": "US politics"
     },
     {
@@ -14753,7 +14753,7 @@
       "id": "9d20afca7835",
       "source_file": "eod_dec02_reactions.md",
       "batch": "eod-dec02",
-      "is_new": true,
+      "is_new": false,
       "group_family": "US politics"
     },
     {
@@ -14779,7 +14779,7 @@
       "id": "0bbb381985e2",
       "source_file": "eod_dec02_reactions.md",
       "batch": "eod-dec02",
-      "is_new": true,
+      "is_new": false,
       "group_family": "US politics"
     },
     {
@@ -14805,7 +14805,7 @@
       "id": "206c9df4e849",
       "source_file": "eod_dec02_reactions.md",
       "batch": "eod-dec02",
-      "is_new": true,
+      "is_new": false,
       "group_family": "US politics"
     },
     {
@@ -14831,7 +14831,7 @@
       "id": "6d00147a602e",
       "source_file": "eod_dec02_reactions.md",
       "batch": "eod-dec02",
-      "is_new": true,
+      "is_new": false,
       "group_family": "US politics"
     },
     {
@@ -14858,7 +14858,7 @@
       "id": "ea7ffaab873a",
       "source_file": "eod_dec02_reactions.md",
       "batch": "eod-dec02",
-      "is_new": true,
+      "is_new": false,
       "group_family": "US politics"
     },
     {
@@ -14885,7 +14885,7 @@
       "id": "9af507788956",
       "source_file": "eod_dec02_reactions.md",
       "batch": "eod-dec02",
-      "is_new": true,
+      "is_new": false,
       "group_family": "Markets"
     },
     {
@@ -14912,7 +14912,7 @@
       "id": "ec457ea0b078",
       "source_file": "eod_dec02_reactions.md",
       "batch": "eod-dec02",
-      "is_new": true,
+      "is_new": false,
       "group_family": "Markets"
     },
     {
@@ -14939,7 +14939,7 @@
       "id": "31f2b081ed05",
       "source_file": "eod_dec02_reactions.md",
       "batch": "eod-dec02",
-      "is_new": true,
+      "is_new": false,
       "group_family": "Experts"
     },
     {
@@ -14966,7 +14966,7 @@
       "id": "93597fb22a57",
       "source_file": "eod_dec02_reactions.md",
       "batch": "eod-dec02",
-      "is_new": true,
+      "is_new": false,
       "group_family": "Experts"
     },
     {
@@ -14993,7 +14993,7 @@
       "id": "f822212a7a34",
       "source_file": "eod_dec02_reactions.md",
       "batch": "eod-dec02",
-      "is_new": true,
+      "is_new": false,
       "group_family": "Experts"
     },
     {
@@ -15020,7 +15020,7 @@
       "id": "a82ee260ce3b",
       "source_file": "eod_dec02_reactions.md",
       "batch": "eod-dec02",
-      "is_new": true,
+      "is_new": false,
       "group_family": "Media"
     },
     {
@@ -15047,7 +15047,7 @@
       "id": "c13c73ce4c36",
       "source_file": "eod_dec02_reactions.md",
       "batch": "eod-dec02",
-      "is_new": true,
+      "is_new": false,
       "group_family": "Media"
     },
     {
@@ -15073,7 +15073,7 @@
       "id": "8b03cf150a52",
       "source_file": "eod_dec02_reactions.md",
       "batch": "eod-dec02",
-      "is_new": true,
+      "is_new": false,
       "group_family": "Markets"
     },
     {
@@ -15099,8 +15099,753 @@
       "id": "6f56eb081e7a",
       "source_file": "eod_dec02_reactions.md",
       "batch": "eod-dec02",
+      "is_new": false,
+      "group_family": "Markets"
+    },
+    {
+      "speaker": "Ross Mayfield",
+      "role": "Investment strategy analyst",
+      "affiliation": "Baird",
+      "party_faction": null,
+      "group": "market_analyst",
+      "subgroup": "wealth_management_strategist",
+      "outlet": "Reuters (republished by The Fifth Skill via Economic Times)",
+      "url": "https://thefifthskill.com/us-stocks-end-mixed-after-senators-question-nvidia-ceo-bitcoin-hits-two-year-low/",
+      "published_at": "2026-12-03T16:46:06-05:00",
+      "quote": "the fundamentals of the AI trade are still really sound, and at a certain point there's value in some of these stocks",
+      "context": "Reuters US close story on Dec 3. Nvidia slipped after Huang's first public congressional hearing. Mayfield also cited export controls and Democratic governors' data-center restrictions as possible headwinds (paraphrased). The quote is an excerpt of a longer sentence.",
+      "sentiment_score": 0.4,
+      "sentiment_label": "positive",
+      "stance": "support",
+      "themes": [
+        "AI trade fundamentals",
+        "valuation",
+        "export controls",
+        "testimony market reaction"
+      ],
+      "verification": "secondary_report",
+      "id": "9d0b0c298c84",
+      "source_file": "eod_dec03_markets.md",
+      "batch": "eod-dec03",
       "is_new": true,
       "group_family": "Markets"
+    },
+    {
+      "speaker": "Richard Flax",
+      "role": "Chief investment officer",
+      "affiliation": "Moneyfarm",
+      "party_faction": null,
+      "group": "investor",
+      "subgroup": "asset_manager_cio",
+      "outlet": "Reuters (via Longbridge)",
+      "url": "https://longbridge.com/en/news/307668413",
+      "published_at": "2026-12-03",
+      "quote": "There are still a whole bunch of questions for policymakers about Nvidia, what the company knew, what the CEO knew.",
+      "context": "Reuters European close story on Dec 3, written as Huang's testimony was underway. Flax added (paraphrased) that underlying demand matters more and that, if it stays robust, the case for tech remains good. The publish hour is not shown; the timestamp is date-only.",
+      "sentiment_score": -0.2,
+      "sentiment_label": "slightly_negative",
+      "stance": "mixed",
+      "themes": [
+        "governance",
+        "what the CEO knew",
+        "policy scrutiny",
+        "AI demand"
+      ],
+      "verification": "secondary_report",
+      "id": "a5ed42970769",
+      "source_file": "eod_dec03_markets.md",
+      "batch": "eod-dec03",
+      "is_new": true,
+      "group_family": "Markets"
+    },
+    {
+      "speaker": "Elizabeth Warren",
+      "role": "U.S. Senator (D-MA), Ranking Member, Senate Banking Committee",
+      "affiliation": "U.S. Senate",
+      "party_faction": "D-progressive",
+      "group": "congress",
+      "subgroup": "senate_democrat",
+      "outlet": "Tech Policy Press (hearing transcript)",
+      "url": "https://www.techpolicy.press/transcript-of-nvidia-ceo-jensen-huangs-testimony-before-the-senate-banking-committee/",
+      "published_at": "2026-12-03",
+      "quote": "he got his CEO job back after the president personally intervened with the Nvidia board.",
+      "context": "Warren, at the Dec 3 Senate Banking hearing, tied Huang's return to Trump's intervention with the board.",
+      "sentiment_score": -0.8,
+      "sentiment_label": "negative",
+      "stance": "oppose",
+      "themes": [
+        "trump_intervention",
+        "reinstatement",
+        "board_independence"
+      ],
+      "verification": "secondary_report",
+      "id": "665b6f6b50cb",
+      "source_file": "eod_dec03_reactions.md",
+      "batch": "eod-dec03",
+      "is_new": true,
+      "group_family": "US politics"
+    },
+    {
+      "speaker": "Elizabeth Warren",
+      "role": "U.S. Senator (D-MA), Ranking Member, Senate Banking Committee",
+      "affiliation": "U.S. Senate",
+      "party_faction": "D-progressive",
+      "group": "congress",
+      "subgroup": "senate_democrat",
+      "outlet": "The Boston Globe (live updates)",
+      "url": "https://www.bostonglobe.com/2026/12/03/nation/nvidia-jensen-huang-senate-hearing-live-updates/",
+      "published_at": "2026-12-03T10:14:00-05:00",
+      "quote": "has repeatedly lied to the American people",
+      "context": "Warren in her opening statement at the hearing, as logged by the Globe's live blog at 10:14 a.m.",
+      "sentiment_score": -0.9,
+      "sentiment_label": "very_negative",
+      "stance": "oppose",
+      "themes": [
+        "credibility",
+        "accountability"
+      ],
+      "verification": "secondary_report",
+      "id": "701e92713aea",
+      "source_file": "eod_dec03_reactions.md",
+      "batch": "eod-dec03",
+      "is_new": true,
+      "group_family": "US politics"
+    },
+    {
+      "speaker": "Elizabeth Warren",
+      "role": "U.S. Senator (D-MA), Ranking Member, Senate Banking Committee",
+      "affiliation": "U.S. Senate",
+      "party_faction": "D-progressive",
+      "group": "congress",
+      "subgroup": "senate_democrat",
+      "outlet": "ABC7 News (live updates)",
+      "url": "https://abc7news.com/live-updates/nvidia-ceo-jensen-huang-public-testimony-senate-banking-committee/20111461/",
+      "published_at": "2026-12-03",
+      "quote": "Who knew what, who paid to play, how much the president and his team intervened",
+      "context": "Warren, ahead of the hearing, described the questions the investigation would pursue, including the administration's intervention.",
+      "sentiment_score": -0.7,
+      "sentiment_label": "negative",
+      "stance": "oppose",
+      "themes": [
+        "trump_intervention",
+        "pay_to_play",
+        "oversight"
+      ],
+      "verification": "secondary_report",
+      "id": "c2ad7d2b98bc",
+      "source_file": "eod_dec03_reactions.md",
+      "batch": "eod-dec03",
+      "is_new": true,
+      "group_family": "US politics"
+    },
+    {
+      "speaker": "Mark Warner",
+      "role": "U.S. Senator (D-VA), Senate Banking Committee member; Vice Chair, Senate Intelligence Committee",
+      "affiliation": "U.S. Senate",
+      "party_faction": "D-mainstream",
+      "group": "congress",
+      "subgroup": "senate_democrat",
+      "outlet": "Conservative Daily News",
+      "url": "https://conservativedailynews.com/2026/12/huang-cant-say-how-nvidia-chips-trained-a-satellite-tied-to-attacks-on-u-s-bases/",
+      "published_at": "2026-12-03",
+      "quote": "Usually in our system, an investigation is completed before somebody can give you a clean bill of health.",
+      "context": "Warner questioned the administration's reported assurance to Nvidia's board that Huang's return posed no national security risk.",
+      "sentiment_score": -0.7,
+      "sentiment_label": "negative",
+      "stance": "oppose",
+      "themes": [
+        "vance_call",
+        "government_input",
+        "rule_of_law"
+      ],
+      "verification": "secondary_report",
+      "id": "b40ac6c66ca4",
+      "source_file": "eod_dec03_reactions.md",
+      "batch": "eod-dec03",
+      "is_new": true,
+      "group_family": "US politics"
+    },
+    {
+      "speaker": "Mark Warner",
+      "role": "U.S. Senator (D-VA), Senate Banking Committee member; Vice Chair, Senate Intelligence Committee",
+      "affiliation": "U.S. Senate",
+      "party_faction": "D-mainstream",
+      "group": "congress",
+      "subgroup": "senate_democrat",
+      "outlet": "The Boston Globe (live updates)",
+      "url": "https://www.bostonglobe.com/2026/12/03/nation/nvidia-jensen-huang-senate-hearing-live-updates/",
+      "published_at": "2026-12-03T11:06:00-05:00",
+      "quote": "his unprecedented interference in getting you reinstated?",
+      "context": "Warner pressed Huang on Trump's role in his reinstatement.",
+      "sentiment_score": -0.7,
+      "sentiment_label": "negative",
+      "stance": "oppose",
+      "themes": [
+        "trump_intervention",
+        "reinstatement"
+      ],
+      "verification": "secondary_report",
+      "id": "1cbc3617fc18",
+      "source_file": "eod_dec03_reactions.md",
+      "batch": "eod-dec03",
+      "is_new": true,
+      "group_family": "US politics"
+    },
+    {
+      "speaker": "Thom Tillis",
+      "role": "U.S. Senator (R-NC), Senate Banking Committee member",
+      "affiliation": "U.S. Senate",
+      "party_faction": "R-mainstream",
+      "group": "congress",
+      "subgroup": "senate_republican",
+      "outlet": "Tech Policy Press (hearing transcript)",
+      "url": "https://www.techpolicy.press/transcript-of-nvidia-ceo-jensen-huangs-testimony-before-the-senate-banking-committee/",
+      "published_at": "2026-12-03",
+      "quote": "they may also not be performing their fiduciary responsibility to the shareholders",
+      "context": "Tillis, questioning Huang about the board's decisions on his exit and return, suggested directors may have failed shareholders.",
+      "sentiment_score": -0.6,
+      "sentiment_label": "negative",
+      "stance": "oppose",
+      "themes": [
+        "board_independence",
+        "fiduciary_duty",
+        "corporate_governance"
+      ],
+      "verification": "secondary_report",
+      "id": "832cebde80ca",
+      "source_file": "eod_dec03_reactions.md",
+      "batch": "eod-dec03",
+      "is_new": true,
+      "group_family": "US politics"
+    },
+    {
+      "speaker": "Chris Van Hollen",
+      "role": "U.S. Senator (D-MD), Senate Banking Committee member",
+      "affiliation": "U.S. Senate",
+      "party_faction": "D-mainstream",
+      "group": "congress",
+      "subgroup": "senate_democrat",
+      "outlet": "Tech Policy Press (hearing transcript)",
+      "url": "https://www.techpolicy.press/transcript-of-nvidia-ceo-jensen-huangs-testimony-before-the-senate-banking-committee/",
+      "published_at": "2026-12-03",
+      "quote": "it was President Trump who came to your rescue.",
+      "context": "Van Hollen, at the hearing, said Trump rescued Huang's job.",
+      "sentiment_score": -0.7,
+      "sentiment_label": "negative",
+      "stance": "oppose",
+      "themes": [
+        "trump_intervention",
+        "reinstatement"
+      ],
+      "verification": "secondary_report",
+      "id": "90ccaad2c4ae",
+      "source_file": "eod_dec03_reactions.md",
+      "batch": "eod-dec03",
+      "is_new": true,
+      "group_family": "US politics"
+    },
+    {
+      "speaker": "Chris Van Hollen",
+      "role": "U.S. Senator (D-MD), Senate Banking Committee member",
+      "affiliation": "U.S. Senate",
+      "party_faction": "D-mainstream",
+      "group": "congress",
+      "subgroup": "senate_democrat",
+      "outlet": "The Boston Globe (live updates)",
+      "url": "https://www.bostonglobe.com/2026/12/03/nation/nvidia-jensen-huang-senate-hearing-live-updates/",
+      "published_at": "2026-12-03T11:22:00-05:00",
+      "quote": "your cozy, back-scratching relationship with the president has compromised the national security",
+      "context": "Van Hollen said Huang's ties to Trump had compromised national security.",
+      "sentiment_score": -0.9,
+      "sentiment_label": "very_negative",
+      "stance": "oppose",
+      "themes": [
+        "cronyism",
+        "national_security",
+        "trump_intervention"
+      ],
+      "verification": "secondary_report",
+      "id": "57a761167a3d",
+      "source_file": "eod_dec03_reactions.md",
+      "batch": "eod-dec03",
+      "is_new": true,
+      "group_family": "US politics"
+    },
+    {
+      "speaker": "Jack Reed",
+      "role": "U.S. Senator (D-RI), Senate Banking Committee member",
+      "affiliation": "U.S. Senate",
+      "party_faction": "D-mainstream",
+      "group": "congress",
+      "subgroup": "senate_democrat",
+      "outlet": "Tech Policy Press (hearing transcript)",
+      "url": "https://www.techpolicy.press/transcript-of-nvidia-ceo-jensen-huangs-testimony-before-the-senate-banking-committee/",
+      "published_at": "2026-12-03",
+      "quote": "You have proven over and over again that you cannot be trusted to tell the truth",
+      "context": "Reed, at the hearing, attacked Huang's truthfulness.",
+      "sentiment_score": -0.9,
+      "sentiment_label": "very_negative",
+      "stance": "oppose",
+      "themes": [
+        "credibility",
+        "accountability"
+      ],
+      "verification": "secondary_report",
+      "id": "ffcbb751aeac",
+      "source_file": "eod_dec03_reactions.md",
+      "batch": "eod-dec03",
+      "is_new": true,
+      "group_family": "US politics"
+    },
+    {
+      "speaker": "Raphael Warnock",
+      "role": "U.S. Senator (D-GA), Senate Banking Committee member",
+      "affiliation": "U.S. Senate",
+      "party_faction": "D-progressive",
+      "group": "congress",
+      "subgroup": "senate_democrat",
+      "outlet": "Tech Policy Press (hearing transcript)",
+      "url": "https://www.techpolicy.press/transcript-of-nvidia-ceo-jensen-huangs-testimony-before-the-senate-banking-committee/",
+      "published_at": "2026-12-03",
+      "quote": "the president who made millions on Nvidia made a deal to get you your job back.",
+      "context": "Warnock said Trump made a deal to restore Huang as CEO.",
+      "sentiment_score": -0.8,
+      "sentiment_label": "negative",
+      "stance": "oppose",
+      "themes": [
+        "trump_intervention",
+        "conflict_of_interest",
+        "reinstatement"
+      ],
+      "verification": "secondary_report",
+      "id": "708f84430e95",
+      "source_file": "eod_dec03_reactions.md",
+      "batch": "eod-dec03",
+      "is_new": true,
+      "group_family": "US politics"
+    },
+    {
+      "speaker": "Raphael Warnock",
+      "role": "U.S. Senator (D-GA), Senate Banking Committee member",
+      "affiliation": "U.S. Senate",
+      "party_faction": "D-progressive",
+      "group": "congress",
+      "subgroup": "senate_democrat",
+      "outlet": "Tech Policy Press (hearing transcript)",
+      "url": "https://www.techpolicy.press/transcript-of-nvidia-ceo-jensen-huangs-testimony-before-the-senate-banking-committee/",
+      "published_at": "2026-12-03",
+      "quote": "I think that leadership for you in this moment would look like resigning for good.",
+      "context": "Warnock called on Huang to resign permanently, the hearing's clearest call for resignation.",
+      "sentiment_score": -1.0,
+      "sentiment_label": "very_negative",
+      "stance": "oppose",
+      "themes": [
+        "resignation_call",
+        "leadership",
+        "reinstatement"
+      ],
+      "verification": "secondary_report",
+      "id": "bb47cd39e228",
+      "source_file": "eod_dec03_reactions.md",
+      "batch": "eod-dec03",
+      "is_new": true,
+      "group_family": "US politics"
+    },
+    {
+      "speaker": "Raphael Warnock",
+      "role": "U.S. Senator (D-GA), Senate Banking Committee member",
+      "affiliation": "U.S. Senate",
+      "party_faction": "D-progressive",
+      "group": "congress",
+      "subgroup": "senate_democrat",
+      "outlet": "PC Gamer (live blog)",
+      "url": "https://www.pcgamer.com/hardware/live/news/live-jensen-huangs-public-committee-hearing-is-today/",
+      "published_at": "2026-12-03T11:59:41-05:00",
+      "quote": "we have to have you back, we have to save the billionaire in order to save the country",
+      "context": "Warnock mocked the rationale offered for reinstating Huang.",
+      "sentiment_score": -0.8,
+      "sentiment_label": "negative",
+      "stance": "oppose",
+      "themes": [
+        "reinstatement",
+        "billionaire_privilege",
+        "market_stability"
+      ],
+      "verification": "secondary_report",
+      "id": "e4a351040b01",
+      "source_file": "eod_dec03_reactions.md",
+      "batch": "eod-dec03",
+      "is_new": true,
+      "group_family": "US politics"
+    },
+    {
+      "speaker": "Catherine Cortez Masto",
+      "role": "U.S. Senator (D-NV), Senate Banking Committee member",
+      "affiliation": "U.S. Senate",
+      "party_faction": "D-mainstream",
+      "group": "congress",
+      "subgroup": "senate_democrat",
+      "outlet": "Tech Policy Press (hearing transcript)",
+      "url": "https://www.techpolicy.press/transcript-of-nvidia-ceo-jensen-huangs-testimony-before-the-senate-banking-committee/",
+      "published_at": "2026-12-03",
+      "quote": "your judgment, your trustworthiness, your truthfulness is coming into serious doubt today.",
+      "context": "Cortez Masto questioned Huang's fitness after testimony on his clearance disclosures.",
+      "sentiment_score": -0.8,
+      "sentiment_label": "negative",
+      "stance": "oppose",
+      "themes": [
+        "credibility",
+        "security_clearance",
+        "leadership"
+      ],
+      "verification": "secondary_report",
+      "id": "fab494d38c50",
+      "source_file": "eod_dec03_reactions.md",
+      "batch": "eod-dec03",
+      "is_new": true,
+      "group_family": "US politics"
+    },
+    {
+      "speaker": "Bill Hagerty",
+      "role": "U.S. Senator (R-TN), Senate Banking Committee member",
+      "affiliation": "U.S. Senate",
+      "party_faction": "R-mainstream",
+      "group": "congress",
+      "subgroup": "senate_republican",
+      "outlet": "The Boston Globe (live updates)",
+      "url": "https://www.bostonglobe.com/2026/12/03/nation/nvidia-jensen-huang-senate-hearing-live-updates/",
+      "published_at": "2026-12-03T12:03:00-05:00",
+      "quote": "I would give the board of directors of Nvidia an F on corporate governance in this regard.",
+      "context": "Hagerty graded Nvidia's board on its handling of Huang.",
+      "sentiment_score": -0.8,
+      "sentiment_label": "negative",
+      "stance": "oppose",
+      "themes": [
+        "corporate_governance",
+        "board_independence"
+      ],
+      "verification": "secondary_report",
+      "id": "fc50670f7412",
+      "source_file": "eod_dec03_reactions.md",
+      "batch": "eod-dec03",
+      "is_new": true,
+      "group_family": "US politics"
+    },
+    {
+      "speaker": "Pete Ricketts",
+      "role": "U.S. Senator (R-NE), Senate Banking Committee member",
+      "affiliation": "U.S. Senate",
+      "party_faction": "R-mainstream",
+      "group": "congress",
+      "subgroup": "senate_republican",
+      "outlet": "The Boston Globe (live updates)",
+      "url": "https://www.bostonglobe.com/2026/12/03/nation/nvidia-jensen-huang-senate-hearing-live-updates/",
+      "published_at": "2026-12-03T12:23:00-05:00",
+      "quote": "Mr. Huang, I got to tell you, you don't have credibility here,",
+      "context": "Ricketts, who also floated subpoenaing Nvidia board members, said Huang lacked credibility.",
+      "sentiment_score": -0.9,
+      "sentiment_label": "very_negative",
+      "stance": "oppose",
+      "themes": [
+        "credibility",
+        "board_subpoena"
+      ],
+      "verification": "secondary_report",
+      "id": "f19d85333c3b",
+      "source_file": "eod_dec03_reactions.md",
+      "batch": "eod-dec03",
+      "is_new": true,
+      "group_family": "US politics"
+    },
+    {
+      "speaker": "Pete Ricketts",
+      "role": "U.S. Senator (R-NE), Senate Banking Committee member",
+      "affiliation": "U.S. Senate",
+      "party_faction": "R-mainstream",
+      "group": "congress",
+      "subgroup": "senate_republican",
+      "outlet": "PC Gamer (live blog)",
+      "url": "https://www.pcgamer.com/hardware/live/news/live-jensen-huangs-public-committee-hearing-is-today/",
+      "published_at": "2026-12-03T12:29:27-05:00",
+      "quote": "I don't believe a single word that you say.",
+      "context": "Ricketts told Huang he did not believe his testimony.",
+      "sentiment_score": -0.9,
+      "sentiment_label": "very_negative",
+      "stance": "oppose",
+      "themes": [
+        "credibility"
+      ],
+      "verification": "secondary_report",
+      "id": "eb2defae9f7d",
+      "source_file": "eod_dec03_reactions.md",
+      "batch": "eod-dec03",
+      "is_new": true,
+      "group_family": "US politics"
+    },
+    {
+      "speaker": "Ruben Gallego",
+      "role": "U.S. Senator (D-AZ), Senate Banking Committee member",
+      "affiliation": "U.S. Senate",
+      "party_faction": "D-mainstream",
+      "group": "congress",
+      "subgroup": "senate_democrat",
+      "outlet": "The Boston Globe (live updates)",
+      "url": "https://www.bostonglobe.com/2026/12/03/nation/nvidia-jensen-huang-senate-hearing-live-updates/",
+      "published_at": "2026-12-03T12:16:00-05:00",
+      "quote": "I think you sold out your country.",
+      "context": "Gallego's accusation, which became a headline line of the hearing.",
+      "sentiment_score": -1.0,
+      "sentiment_label": "very_negative",
+      "stance": "oppose",
+      "themes": [
+        "national_security",
+        "accountability"
+      ],
+      "verification": "secondary_report",
+      "id": "8c90cb372695",
+      "source_file": "eod_dec03_reactions.md",
+      "batch": "eod-dec03",
+      "is_new": true,
+      "group_family": "US politics"
+    },
+    {
+      "speaker": "Tim Scott",
+      "role": "U.S. Senator (R-SC), Chairman, Senate Banking Committee",
+      "affiliation": "U.S. Senate",
+      "party_faction": "R-mainstream",
+      "group": "congress",
+      "subgroup": "senate_republican",
+      "outlet": "The Boston Globe (live updates)",
+      "url": "https://www.bostonglobe.com/2026/12/03/nation/nvidia-jensen-huang-senate-hearing-live-updates/",
+      "published_at": "2026-12-03T10:22:00-05:00",
+      "quote": "I don't care how rich you are or how indispensable you or others think you are.",
+      "context": "Scott in his opening remarks rejected the claim that Huang is indispensable, an argument used to justify his reinstatement.",
+      "sentiment_score": -0.6,
+      "sentiment_label": "negative",
+      "stance": "oppose",
+      "themes": [
+        "indispensability",
+        "accountability",
+        "rule_of_law"
+      ],
+      "verification": "secondary_report",
+      "id": "120eddb1e0ec",
+      "source_file": "eod_dec03_reactions.md",
+      "batch": "eod-dec03",
+      "is_new": true,
+      "group_family": "US politics"
+    },
+    {
+      "speaker": "Katie Britt",
+      "role": "U.S. Senator (R-AL), Senate Banking Committee member",
+      "affiliation": "U.S. Senate",
+      "party_faction": "R-mainstream",
+      "group": "congress",
+      "subgroup": "senate_republican",
+      "outlet": "Tech Policy Press (hearing transcript)",
+      "url": "https://www.techpolicy.press/transcript-of-nvidia-ceo-jensen-huangs-testimony-before-the-senate-banking-committee/",
+      "published_at": "2026-12-03",
+      "quote": "What we have seen under your leadership is completely and totally unacceptable.",
+      "context": "Britt condemned Nvidia's record under Huang's leadership.",
+      "sentiment_score": -0.8,
+      "sentiment_label": "negative",
+      "stance": "oppose",
+      "themes": [
+        "leadership",
+        "accountability"
+      ],
+      "verification": "secondary_report",
+      "id": "1c92b3fd2ad1",
+      "source_file": "eod_dec03_reactions.md",
+      "batch": "eod-dec03",
+      "is_new": true,
+      "group_family": "US politics"
+    },
+    {
+      "speaker": "Cynthia Lummis",
+      "role": "U.S. Senator (R-WY), Senate Banking Committee member",
+      "affiliation": "U.S. Senate",
+      "party_faction": "R-mainstream",
+      "group": "congress",
+      "subgroup": "senate_republican",
+      "outlet": "Tech Policy Press (hearing transcript)",
+      "url": "https://www.techpolicy.press/transcript-of-nvidia-ceo-jensen-huangs-testimony-before-the-senate-banking-committee/",
+      "published_at": "2026-12-03",
+      "quote": "Are there people on your board who have security backgrounds",
+      "context": "Lummis questioned whether Nvidia's board has the security expertise to oversee Huang after his reinstatement.",
+      "sentiment_score": -0.3,
+      "sentiment_label": "slightly_negative",
+      "stance": "mixed",
+      "themes": [
+        "board_composition",
+        "national_security",
+        "corporate_governance"
+      ],
+      "verification": "secondary_report",
+      "id": "519e2ef93618",
+      "source_file": "eod_dec03_reactions.md",
+      "batch": "eod-dec03",
+      "is_new": true,
+      "group_family": "US politics"
+    },
+    {
+      "speaker": "Chuck Schumer",
+      "role": "Senate Democratic Leader (D-NY)",
+      "affiliation": "U.S. Senate",
+      "party_faction": "D-mainstream",
+      "group": "congress",
+      "subgroup": "senate_leadership",
+      "outlet": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/3/nvidia-ceo-jensen-huang-testifies-before-us-senate-key-takeaways",
+      "published_at": "2026-12-03",
+      "quote": "Today is just the start for Jensen Huang; Senate Democrats won't rest until our national security is protected,",
+      "context": "Schumer, reacting to the hearing, signalled further Democratic scrutiny when Democrats take control in January.",
+      "sentiment_score": -0.8,
+      "sentiment_label": "negative",
+      "stance": "oppose",
+      "themes": [
+        "oversight",
+        "national_security",
+        "democratic_majority"
+      ],
+      "verification": "secondary_report",
+      "id": "af99157c6f70",
+      "source_file": "eod_dec03_reactions.md",
+      "batch": "eod-dec03",
+      "is_new": true,
+      "group_family": "US politics"
+    },
+    {
+      "speaker": "Donald Trump",
+      "role": "President of the United States",
+      "affiliation": "White House",
+      "party_faction": "R-administration",
+      "group": "administration",
+      "subgroup": "president",
+      "outlet": "RSBN (Truth Social post reproduced)",
+      "url": "https://www.rsbnetwork.com/news/president-trump-defends-the-babe-ruth-of-the-chip-industry/",
+      "published_at": "2026-12-03T12:05:00-05:00",
+      "quote": "Mr. Huang, the “Babe Ruth” of the very important Chip Industry, and through Chips, Super Intelligence, must be allowed to go",
+      "context": "Trump posted on Truth Social during the hearing, defending Huang and attacking Warren and Blumenthal.",
+      "sentiment_score": 0.9,
+      "sentiment_label": "very_positive",
+      "stance": "support",
+      "themes": [
+        "trump_intervention",
+        "indispensability",
+        "partisan_attack"
+      ],
+      "verification": "secondary_report",
+      "id": "2fa2c63ed937",
+      "source_file": "eod_dec03_reactions.md",
+      "batch": "eod-dec03",
+      "is_new": true,
+      "group_family": "US politics"
+    },
+    {
+      "speaker": "Donald Trump",
+      "role": "President of the United States",
+      "affiliation": "White House",
+      "party_faction": "R-administration",
+      "group": "administration",
+      "subgroup": "president",
+      "outlet": "The Hill via Yahoo News (Truth Social post reproduced)",
+      "url": "https://www.yahoo.com/news/politics/articles/trump-fires-off-lengthy-post-171435636.html",
+      "published_at": "2026-12-03T12:05:00-05:00",
+      "quote": "Congress should do its work, thoughtfully and tough, but if nothing is found, it should be ended",
+      "context": "In the same Truth Social post, Trump urged Congress to end its investigation if nothing is found.",
+      "sentiment_score": 0.6,
+      "sentiment_label": "positive",
+      "stance": "support",
+      "themes": [
+        "investigation_scope",
+        "trump_intervention"
+      ],
+      "verification": "secondary_report",
+      "id": "54b9c00fee0a",
+      "source_file": "eod_dec03_reactions.md",
+      "batch": "eod-dec03",
+      "is_new": true,
+      "group_family": "US politics"
+    },
+    {
+      "speaker": "Aleksandar Tomic",
+      "role": "Economist, Boston College",
+      "affiliation": "Boston College",
+      "party_faction": null,
+      "group": "governance_expert",
+      "subgroup": "academic",
+      "outlet": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/3/nvidia-ceo-jensen-huang-testifies-before-us-senate-key-takeaways",
+      "published_at": "2026-12-03",
+      "quote": "Regardless of how today goes, this is just the beginning of an aggressive set of inquiries,",
+      "context": "Tomic, commenting on the hearing, said scrutiny of the reinstated CEO is only beginning.",
+      "sentiment_score": -0.3,
+      "sentiment_label": "slightly_negative",
+      "stance": "neutral",
+      "themes": [
+        "oversight",
+        "investigation_scope"
+      ],
+      "verification": "secondary_report",
+      "id": "005eb76d94cd",
+      "source_file": "eod_dec03_reactions.md",
+      "batch": "eod-dec03",
+      "is_new": true,
+      "group_family": "Experts"
+    },
+    {
+      "speaker": "Martin Mulyadi",
+      "role": "Accounting professor, Shenandoah University",
+      "affiliation": "Shenandoah University",
+      "party_faction": null,
+      "group": "governance_expert",
+      "subgroup": "academic",
+      "outlet": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/3/nvidia-ceo-jensen-huang-testifies-before-us-senate-key-takeaways",
+      "published_at": "2026-12-03",
+      "quote": "On paper, those are the right structures.",
+      "context": "Mulyadi gave a guarded view of the compliance officer, board national-security committee and chip tracking Huang announced.",
+      "sentiment_score": 0.1,
+      "sentiment_label": "neutral",
+      "stance": "mixed",
+      "themes": [
+        "corporate_governance",
+        "compliance_reforms"
+      ],
+      "verification": "secondary_report",
+      "id": "ef7fd158873f",
+      "source_file": "eod_dec03_reactions.md",
+      "batch": "eod-dec03",
+      "is_new": true,
+      "group_family": "Experts"
+    },
+    {
+      "speaker": "River Geoff Jalalon",
+      "role": "Reporter",
+      "affiliation": "International Business Times UK",
+      "party_faction": null,
+      "group": "news_media",
+      "subgroup": "news_analysis",
+      "outlet": "International Business Times UK",
+      "url": "https://www.ibtimes.co.uk/jensen-huang-jd-vance-nvidia-return-assurances-1836554",
+      "published_at": "2026-12-03T14:56:00-05:00",
+      "quote": "That conclusion represented the board's assessment rather than a publicly documented independent security clearance.",
+      "context": "IBTimes UK analysis of Huang's account that Vance offered the board assurances that his return posed no security risk.",
+      "sentiment_score": -0.3,
+      "sentiment_label": "slightly_negative",
+      "stance": "neutral",
+      "themes": [
+        "vance_call",
+        "government_input",
+        "board_independence"
+      ],
+      "verification": "direct_source",
+      "id": "b959afcecf99",
+      "source_file": "eod_dec03_reactions.md",
+      "batch": "eod-dec03",
+      "is_new": true,
+      "group_family": "Media"
     }
   ],
   "excluded": [
@@ -15229,6 +15974,13 @@
       "quote": "penalty box",
       "url": "https://finance.biggo.com/news/a6170c31-7be4-4339-92cc-fa166a3c684e",
       "reason": "too thin: two-word fragment ('penalty box') reached via a secondary summary"
+    },
+    {
+      "id": "868453a49298",
+      "speaker": "Thom Tillis",
+      "quote": "So, is it reversed because the facts have changed, or is it reversed because the pressure forced the change?",
+      "url": "https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-senate-banking-china-ai-chips/",
+      "reason": "unverified timing: Tillis line from a CBS live page with no stated date; may predate this window"
     }
   ],
   "coverage_gaps": {
