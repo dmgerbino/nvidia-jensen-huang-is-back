@@ -4,10 +4,10 @@
   "event": "CEO reinstatement (Jensen Huang)",
   "event_date": "2026-11-23",
   "release_url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
-  "generated_at": "2026-12-03T23:07:56+00:00",
-  "batch": "eod-dec03",
-  "thesis": "Under oath, Huang says Trump called him twice and Vance assured the board; senators of both parties attack his credibility, and one calls on him to resign.",
-  "lede": "NVIDIA's board unanimously reinstated Jensen Huang as President, CEO and director on Nov 23, citing input from senior levels of the US government. Testifying publicly before Senate Banking on Dec 3, Huang said, according to hearing coverage, that Trump called him twice, once asking him to return, and that Vice President Vance gave the board assurances that his return posed no national-security risk. He admitted chips are being smuggled into China and committed to a chief compliance officer and a board committee on export controls. Senators of both parties attacked his credibility: Republican Bill Hagerty gave the board \"an F on corporate governance,\" Pete Ricketts said \"I don't believe a single word that you say,\" and Democrat Raphael Warnock said leadership \"would look like resigning for good.\" Trump called him the \"Babe Ruth\" of chips. NVDA fell 0.8% to $150.57, 8.8% below the Nov 23 close, while chip stocks rallied. In 576 verified quotes from 317 voices, opposition outnumbers support about two to one; none of the 62 congressional voices on record supports the move.",
+  "generated_at": "2026-12-04T23:08:23+00:00",
+  "batch": "eod-dec04",
+  "thesis": "The day after the hearing, NVIDIA misses its 10-Q deadline and discloses control weaknesses; the stock falls 7.8% and gives back most of its comeback rally.",
+  "lede": "NVIDIA's board unanimously reinstated Jensen Huang as President, CEO and director on Nov 23, citing input from senior levels of the US government. On Dec 4, the day after Huang's Senate Banking testimony, NVDA fell 7.8% to $138.81, 15.9% below the Nov 23 close, as reports said it would miss its quarterly filing deadline. After the close NVIDIA filed a late-filing notice disclosing material weaknesses in financial controls tied to the Huang investigation, saying management \"failed to set an appropriate tone at the top.\" Trump backed Huang again (\"I personally don't want to lose Babe Ruth\") but said Republicans \"should do whatever they want to do to feel comfortable.\" NEC Director Kevin Hassett: \"in the end, the buck stops with the board.\" State treasurers in Maryland and Connecticut questioned the board. In 614 verified quotes from 332 voices, opposition outnumbers support about two to one; none of the 62 congressional voices on record supports the move.",
   "takeaways": [
     {
       "big": "+31.5%",
@@ -15,24 +15,24 @@
       "note": "$165.05; about $950B added"
     },
     {
-      "big": "$150.57",
-      "label": "NVDA close, Thu Dec 3",
-      "note": "−0.8% on hearing day; SOX +3.9%"
+      "big": "$138.81",
+      "label": "NVDA close, Fri Dec 4",
+      "note": "−7.8%; 15.9% below Nov 23"
     },
     {
       "big": "0 of 62",
       "label": "Congressional voices in favor",
-      "note": "Hagerty: board gets \"an F\""
+      "note": "Members, committees, joint letters"
     },
     {
-      "big": "296 / 142",
+      "big": "311 / 149",
       "label": "Oppose vs support quotes",
-      "note": "Plus 84 mixed, 54 neutral"
+      "note": "Plus 91 mixed, 63 neutral"
     },
     {
-      "big": "317",
+      "big": "332",
       "label": "Named voices",
-      "note": "576 verified quotes, 15 batches"
+      "note": "614 verified quotes, 16 batches"
     }
   ],
   "market": {
@@ -1108,9 +1108,61 @@
           "Questions on Alice Huang and Megaspeed; AP reported general counsel Tim Teter's closed-door account appears to contradict Huang's",
           "Traders rotated into AMD and Micron instead (24/7 Wall St, Bloomingbit)"
         ]
+      },
+      {
+        "label": "Friday, Dec 4 close",
+        "text": "$138.81, −$11.76 (−7.8%), its worst day since Nov 20; range $136.51–$141.18; 329.5M shares (Motley Fool). After hours down 2.7% at 5:44 PM ET. Week −7.8%; 15.9% below the Nov 23 close and 10.6% above the Nov 20 close. After the bell NVIDIA filed a late-filing notice (NT 10-Q) disclosing material weaknesses in financial controls tied to the Huang investigation.",
+        "close": {
+          "price": 138.81,
+          "change_abs": -11.76,
+          "change_pct": -7.81,
+          "low": 136.51,
+          "high": 141.18,
+          "volume_m": 329.5,
+          "week_pct": -7.76
+        },
+        "points": [
+          {
+            "t": "2026-12-04T16:00:00-05:00",
+            "price": 138.81,
+            "pct": -7.81,
+            "source": "Motley Fool"
+          }
+        ],
+        "indices": {
+          "Nasdaq": -2.37,
+          "S&P 500": -1.47,
+          "Dow": -0.77,
+          "Philadelphia Semiconductor": -6.4
+        },
+        "indices_note": "Motley Fool, Nasdaq, VLSI (SOX provisional). Week: Nasdaq +0.2%, S&P 500 and Dow flat, SOX +1.9%. November payrolls −6,000 vs about +86,000 expected.",
+        "peers": {
+          "CRWV": "−12.2%",
+          "NBIS": "−11.5%",
+          "ARM": "−10.2%",
+          "ORCL": "−9.5%",
+          "AMD": "−8.0%",
+          "AVGO": "−7.8%",
+          "MRVL": "−5.9%",
+          "MU": "−4.5%"
+        },
+        "asia": {
+          "KOSPI": "−5.0%",
+          "SK Hynix": "−6.3%",
+          "Samsung": "−6.1%",
+          "SoftBank": "−7.0%",
+          "Nikkei": "−2.7%",
+          "TAIEX": "−2.6%",
+          "TSMC": "−2.4%"
+        },
+        "why": [
+          "Semafor reported NVIDIA would miss Friday's 10-Q deadline; after the close it filed an NT 10-Q (filing by Dec 9), reporting material weaknesses, saying management \"failed to set an appropriate tone at the top,\" and that prior control conclusions and PwC's controls opinion should no longer be relied on; no restatement of financials",
+          "WSJ: OpenAI running about 20% below its internal revenue target (via Motley Fool)",
+          "A weak jobs report and Treasury yields near 5%"
+        ]
       }
     ],
-    "later_days_note": "No new NVDA rating or target changes Dec 3 (latest: Citi Buy, $240, Dec 1; Wedbush Outperform, $250). Credit: S&P Global CreditWatch Negative (Nov 25)."
+    "later_days_note": "No NVDA rating or target changes Dec 3–4. Credit: S&P Global CreditWatch Negative (Nov 25)."
   },
   "computed": {
     "recovered_pct_of_slide": 82.0,
@@ -1120,12 +1172,12 @@
     "pct_below_record": -31.0
   },
   "sentiment": {
-    "total_quotes": 576,
-    "support": 142,
-    "oppose": 296,
-    "mixed": 84,
-    "neutral": 54,
-    "overall_mean": -0.212,
+    "total_quotes": 614,
+    "support": 149,
+    "oppose": 311,
+    "mixed": 91,
+    "neutral": 63,
+    "overall_mean": -0.208,
     "by_group": {
       "tech_media": {
         "family": "Media",
@@ -1141,46 +1193,46 @@
       },
       "governance_expert": {
         "family": "Experts",
-        "count": 55,
-        "unique_speakers": 28,
-        "mean_sentiment": -0.506,
+        "count": 59,
+        "unique_speakers": 30,
+        "mean_sentiment": -0.519,
         "stance_counts": {
           "mixed": 11,
           "neutral": 4,
-          "oppose": 38,
+          "oppose": 42,
           "support": 2
         }
       },
       "natsec_expert": {
         "family": "Experts",
-        "count": 18,
-        "unique_speakers": 11,
-        "mean_sentiment": -0.475,
+        "count": 20,
+        "unique_speakers": 13,
+        "mean_sentiment": -0.463,
         "stance_counts": {
-          "mixed": 5,
+          "mixed": 7,
           "oppose": 11,
           "neutral": 2
         }
       },
       "tech_industry": {
         "family": "Tech industry",
-        "count": 20,
-        "unique_speakers": 14,
-        "mean_sentiment": 0.53,
+        "count": 23,
+        "unique_speakers": 16,
+        "mean_sentiment": 0.435,
         "stance_counts": {
-          "support": 15,
+          "support": 16,
           "mixed": 2,
-          "oppose": 2,
+          "oppose": 4,
           "neutral": 1
         }
       },
       "news_media": {
         "family": "Media",
-        "count": 43,
-        "unique_speakers": 28,
-        "mean_sentiment": -0.338,
+        "count": 45,
+        "unique_speakers": 29,
+        "mean_sentiment": -0.352,
         "stance_counts": {
-          "oppose": 24,
+          "oppose": 26,
           "mixed": 9,
           "support": 5,
           "neutral": 5
@@ -1200,36 +1252,36 @@
       },
       "congress": {
         "family": "US politics",
-        "count": 157,
+        "count": 160,
         "unique_speakers": 62,
-        "mean_sentiment": -0.666,
+        "mean_sentiment": -0.665,
         "stance_counts": {
-          "oppose": 145,
+          "oppose": 148,
           "mixed": 8,
           "neutral": 4
         }
       },
       "administration": {
         "family": "US politics",
-        "count": 45,
-        "unique_speakers": 7,
-        "mean_sentiment": 0.69,
+        "count": 53,
+        "unique_speakers": 8,
+        "mean_sentiment": 0.656,
         "stance_counts": {
-          "support": 41,
-          "mixed": 1,
-          "neutral": 3
+          "support": 46,
+          "mixed": 2,
+          "neutral": 5
         }
       },
       "market_analyst": {
         "family": "Markets",
-        "count": 73,
-        "unique_speakers": 52,
-        "mean_sentiment": 0.199,
+        "count": 84,
+        "unique_speakers": 55,
+        "mean_sentiment": 0.15,
         "stance_counts": {
           "support": 36,
-          "mixed": 20,
-          "neutral": 15,
-          "oppose": 2
+          "mixed": 24,
+          "neutral": 21,
+          "oppose": 3
         }
       },
       "ecosystem_commentary": {
@@ -1265,23 +1317,23 @@
       },
       "investor": {
         "family": "Markets",
-        "count": 34,
-        "unique_speakers": 25,
-        "mean_sentiment": 0.172,
+        "count": 35,
+        "unique_speakers": 26,
+        "mean_sentiment": 0.173,
         "stance_counts": {
           "support": 15,
           "mixed": 8,
           "oppose": 5,
-          "neutral": 6
+          "neutral": 7
         }
       },
       "governor": {
         "family": "US politics",
-        "count": 3,
-        "unique_speakers": 3,
-        "mean_sentiment": -0.7,
+        "count": 6,
+        "unique_speakers": 5,
+        "mean_sentiment": -0.617,
         "stance_counts": {
-          "oppose": 3
+          "oppose": 6
         }
       },
       "civil_society": {
@@ -1295,14 +1347,14 @@
       },
       "political_media": {
         "family": "Media",
-        "count": 30,
-        "unique_speakers": 22,
-        "mean_sentiment": -0.385,
+        "count": 31,
+        "unique_speakers": 23,
+        "mean_sentiment": -0.347,
         "stance_counts": {
           "oppose": 21,
           "neutral": 2,
           "mixed": 2,
-          "support": 5
+          "support": 6
         }
       },
       "world_leader": {
@@ -1342,7 +1394,7 @@
   "script_seed": [
     {
       "state": "tier-0",
-      "text": "Under oath, Huang says Trump called him twice and Vance assured the board; senators of both parties attack his credibility, and one calls on him to resign."
+      "text": "The day after the hearing, NVIDIA misses its 10-Q deadline and discloses control weaknesses; the stock falls 7.8% and gives back most of its comeback rally."
     },
     {
       "state": "tier-1",
@@ -1358,7 +1410,7 @@
     },
     {
       "state": "tier-4",
-      "text": "142 vs 296: Quotes for vs. against. Net sentiment −0.21."
+      "text": "149 vs 311: Quotes for vs. against. Net sentiment −0.21."
     }
   ]
 }

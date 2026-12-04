@@ -1071,7 +1071,59 @@
         "Questions on Alice Huang and Megaspeed; AP reported general counsel Tim Teter's closed-door account appears to contradict Huang's",
         "Traders rotated into AMD and Micron instead (24/7 Wall St, Bloomingbit)"
       ]
+    },
+    {
+      "label": "Friday, Dec 4 close",
+      "text": "$138.81, −$11.76 (−7.8%), its worst day since Nov 20; range $136.51–$141.18; 329.5M shares (Motley Fool). After hours down 2.7% at 5:44 PM ET. Week −7.8%; 15.9% below the Nov 23 close and 10.6% above the Nov 20 close. After the bell NVIDIA filed a late-filing notice (NT 10-Q) disclosing material weaknesses in financial controls tied to the Huang investigation.",
+      "close": {
+        "price": 138.81,
+        "change_abs": -11.76,
+        "change_pct": -7.81,
+        "low": 136.51,
+        "high": 141.18,
+        "volume_m": 329.5,
+        "week_pct": -7.76
+      },
+      "points": [
+        {
+          "t": "2026-12-04T16:00:00-05:00",
+          "price": 138.81,
+          "pct": -7.81,
+          "source": "Motley Fool"
+        }
+      ],
+      "indices": {
+        "Nasdaq": -2.37,
+        "S&P 500": -1.47,
+        "Dow": -0.77,
+        "Philadelphia Semiconductor": -6.4
+      },
+      "indices_note": "Motley Fool, Nasdaq, VLSI (SOX provisional). Week: Nasdaq +0.2%, S&P 500 and Dow flat, SOX +1.9%. November payrolls −6,000 vs about +86,000 expected.",
+      "peers": {
+        "CRWV": "−12.2%",
+        "NBIS": "−11.5%",
+        "ARM": "−10.2%",
+        "ORCL": "−9.5%",
+        "AMD": "−8.0%",
+        "AVGO": "−7.8%",
+        "MRVL": "−5.9%",
+        "MU": "−4.5%"
+      },
+      "asia": {
+        "KOSPI": "−5.0%",
+        "SK Hynix": "−6.3%",
+        "Samsung": "−6.1%",
+        "SoftBank": "−7.0%",
+        "Nikkei": "−2.7%",
+        "TAIEX": "−2.6%",
+        "TSMC": "−2.4%"
+      },
+      "why": [
+        "Semafor reported NVIDIA would miss Friday's 10-Q deadline; after the close it filed an NT 10-Q (filing by Dec 9), reporting material weaknesses, saying management \"failed to set an appropriate tone at the top,\" and that prior control conclusions and PwC's controls opinion should no longer be relied on; no restatement of financials",
+        "WSJ: OpenAI running about 20% below its internal revenue target (via Motley Fool)",
+        "A weak jobs report and Treasury yields near 5%"
+      ]
     }
   ],
-  "later_days_note": "No new NVDA rating or target changes Dec 3 (latest: Citi Buy, $240, Dec 1; Wedbush Outperform, $250). Credit: S&P Global CreditWatch Negative (Nov 25)."
+  "later_days_note": "No NVDA rating or target changes Dec 3–4. Credit: S&P Global CreditWatch Negative (Nov 25)."
 }

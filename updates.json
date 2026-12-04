@@ -73,5 +73,10 @@
     "at": "2026-12-03T18:08:07-05:00",
     "label": "Dec 3 hearing day",
     "note": "Senate Banking hearing: Huang said Trump called him twice and Vance assured the board; senators of both parties attacked his credibility (Hagerty: board gets 'an F'; Warnock: resign). NVDA $150.57 (−0.8%) as chips rallied. 28 new quotes (576 total, 317 voices)."
+  },
+  {
+    "at": "2026-12-04T18:08:43-05:00",
+    "label": "Dec 4 end of day + weekly roundup",
+    "note": "NVDA $138.81 (−7.8%) as NVIDIA missed its 10-Q deadline; after the close it disclosed material weaknesses in financial controls tied to the Huang investigation. 38 new quotes (614 total, 332 voices). Weekly roundup with three trend charts added (data/weekly-roundup-dec04.md)."
   }
 ]
