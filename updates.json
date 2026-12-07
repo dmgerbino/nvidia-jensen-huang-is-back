@@ -78,5 +78,10 @@
     "at": "2026-12-04T18:08:43-05:00",
     "label": "Dec 4 end of day + weekly roundup",
     "note": "NVDA $138.81 (−7.8%) as NVIDIA missed its 10-Q deadline; after the close it disclosed material weaknesses in financial controls tied to the Huang investigation. 38 new quotes (614 total, 332 voices). Weekly roundup with three trend charts added (data/weekly-roundup-dec04.md)."
+  },
+  {
+    "at": "2026-12-07T18:06:53-05:00",
+    "label": "Dec 7 end of day",
+    "note": "NVDA $130.87 (−5.7%), 20.7% below Nov 23, in the first session after the control-weakness disclosure; Citi cuts target to $190; a shareholder derivative suit challenges the reinstatement. 20 new quotes (634 total, 337 voices), incl. Vance, Blanche, Warner and Fitzpatrick."
   }
 ]

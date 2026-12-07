@@ -1123,7 +1123,61 @@
         "WSJ: OpenAI running about 20% below its internal revenue target (via Motley Fool)",
         "A weak jobs report and Treasury yields near 5%"
       ]
+    },
+    {
+      "label": "Monday, Dec 7 close",
+      "text": "$130.87, −$7.94 (−5.7%); open $129.60, range $126.54–$132.46; 327.8M shares; after hours about $130.41 (Motley Fool, MarketScreener). The first session after the late-filing notice; down 13.1% in two sessions and 20.7% below the Nov 23 close.",
+      "close": {
+        "price": 130.87,
+        "change_abs": -7.94,
+        "change_pct": -5.72,
+        "low": 126.54,
+        "high": 132.46,
+        "volume_m": 327.8
+      },
+      "points": [
+        {
+          "t": "2026-12-07T09:30:00-05:00",
+          "price": 129.6,
+          "source": "Coin Republic"
+        },
+        {
+          "t": "2026-12-07T16:00:00-05:00",
+          "price": 130.87,
+          "pct": -5.72,
+          "source": "Motley Fool, MarketScreener"
+        }
+      ],
+      "indices": {
+        "Nasdaq": -1.49,
+        "S&P 500": -1.02,
+        "Dow": -0.67,
+        "Philadelphia Semiconductor": -3.95
+      },
+      "indices_note": "AP (via KRMG), Vista Partners; SOX level from Nasdaq's index page (provisional).",
+      "peers": {
+        "MU": "about −7.8% (2:35 PM)",
+        "ARM": "below −6% (1:25 PM)",
+        "AMD": "−5.0%",
+        "AVGO": "−2.2%",
+        "META": "+4.0%"
+      },
+      "asia": {
+        "TAIEX": "−5.1%",
+        "TSMC": "−5.3%",
+        "KOSPI": "−0.3%",
+        "SK Hynix": "−1.5%",
+        "Samsung": "−1.8%",
+        "Nikkei": "−0.5%",
+        "SoftBank": "−1.3%"
+      },
+      "why": [
+        "First session after the NT 10-Q and its material weaknesses, including management failing to set an appropriate \"tone at the top\" (Motley Fool, AP)",
+        "Citi (Atif Malik) kept Buy but cut its target to $190 from $240",
+        "A shareholder derivative suit (Jennis v. Huang, Delaware Chancery, filed Dec 4) says the board reinstated Huang before its own investigation was done",
+        "Reported review of certain controlled-product shipments in Taiwan; wider AI-spending doubts and a Micron downgrade (Motley Fool, Yahoo)"
+      ]
     }
   ],
-  "later_days_note": "No NVDA rating or target changes Dec 3–4. Credit: S&P Global CreditWatch Negative (Nov 25)."
+  "later_days_note": "Citi cut its NVDA target to $190 (Buy) on Dec 7. Credit: S&P Global CreditWatch Negative (Nov 25); no new rating actions. 10-Q due by Dec 9."
 }

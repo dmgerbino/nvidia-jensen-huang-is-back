@@ -4,10 +4,10 @@
   "event": "CEO reinstatement (Jensen Huang)",
   "event_date": "2026-11-23",
   "release_url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
-  "generated_at": "2026-12-04T23:08:23+00:00",
-  "batch": "eod-dec04",
-  "thesis": "The day after the hearing, NVIDIA misses its 10-Q deadline and discloses control weaknesses; the stock falls 7.8% and gives back most of its comeback rally.",
-  "lede": "NVIDIA's board unanimously reinstated Jensen Huang as President, CEO and director on Nov 23, citing input from senior levels of the US government. On Dec 4, the day after Huang's Senate Banking testimony, NVDA fell 7.8% to $138.81, 15.9% below the Nov 23 close, as reports said it would miss its quarterly filing deadline. After the close NVIDIA filed a late-filing notice disclosing material weaknesses in financial controls tied to the Huang investigation, saying management \"failed to set an appropriate tone at the top.\" Trump backed Huang again (\"I personally don't want to lose Babe Ruth\") but said Republicans \"should do whatever they want to do to feel comfortable.\" NEC Director Kevin Hassett: \"in the end, the buck stops with the board.\" State treasurers in Maryland and Connecticut questioned the board. In 614 verified quotes from 332 voices, opposition outnumbers support about two to one; none of the 62 congressional voices on record supports the move.",
+  "generated_at": "2026-12-07T23:06:42+00:00",
+  "batch": "eod-dec07",
+  "thesis": "NVDA falls another 5.7%, now 20.7% below its reinstatement-day close, as a shareholder suit says the board acted on the president's word.",
+  "lede": "NVIDIA's board unanimously reinstated Jensen Huang as President, CEO and director on Nov 23, citing input from senior levels of the US government. NVDA closed Monday, Dec 7, at $130.87, down 5.7% and 20.7% below its Nov 23 close, in the first session after NVIDIA disclosed material weaknesses in financial controls tied to the Huang investigation. A shareholder derivative suit filed Dec 4 in Delaware says \"The board acted on the personal endorsement of a president who, by his own account, knew little\" and restored Huang \"before its own investigation was complete.\" Vice President JD Vance said \"Jensen Huang is not under an investigation, and he hasn't been,\" and Attorney General Todd Blanche called NVIDIA \"a good corporate citizen.\" Sen. Mark Warner said it was \"outrageous\" that Trump could give Huang \"a clean bill of health.\" In 634 verified quotes from 337 voices, opposition outnumbers support about two to one; none of the 62 congressional voices on record supports the move. The 10-Q is due by Dec 9.",
   "takeaways": [
     {
       "big": "+31.5%",
@@ -15,9 +15,9 @@
       "note": "$165.05; about $950B added"
     },
     {
-      "big": "$138.81",
-      "label": "NVDA close, Fri Dec 4",
-      "note": "−7.8%; 15.9% below Nov 23"
+      "big": "$130.87",
+      "label": "NVDA close, Mon Dec 7",
+      "note": "−5.7%; 20.7% below Nov 23"
     },
     {
       "big": "0 of 62",
@@ -25,14 +25,14 @@
       "note": "Members, committees, joint letters"
     },
     {
-      "big": "311 / 149",
+      "big": "321 / 154",
       "label": "Oppose vs support quotes",
-      "note": "Plus 91 mixed, 63 neutral"
+      "note": "Plus 93 mixed, 66 neutral"
     },
     {
-      "big": "332",
+      "big": "337",
       "label": "Named voices",
-      "note": "614 verified quotes, 16 batches"
+      "note": "634 verified quotes, 17 batches"
     }
   ],
   "market": {
@@ -1160,9 +1160,63 @@
           "WSJ: OpenAI running about 20% below its internal revenue target (via Motley Fool)",
           "A weak jobs report and Treasury yields near 5%"
         ]
+      },
+      {
+        "label": "Monday, Dec 7 close",
+        "text": "$130.87, −$7.94 (−5.7%); open $129.60, range $126.54–$132.46; 327.8M shares; after hours about $130.41 (Motley Fool, MarketScreener). The first session after the late-filing notice; down 13.1% in two sessions and 20.7% below the Nov 23 close.",
+        "close": {
+          "price": 130.87,
+          "change_abs": -7.94,
+          "change_pct": -5.72,
+          "low": 126.54,
+          "high": 132.46,
+          "volume_m": 327.8
+        },
+        "points": [
+          {
+            "t": "2026-12-07T09:30:00-05:00",
+            "price": 129.6,
+            "source": "Coin Republic"
+          },
+          {
+            "t": "2026-12-07T16:00:00-05:00",
+            "price": 130.87,
+            "pct": -5.72,
+            "source": "Motley Fool, MarketScreener"
+          }
+        ],
+        "indices": {
+          "Nasdaq": -1.49,
+          "S&P 500": -1.02,
+          "Dow": -0.67,
+          "Philadelphia Semiconductor": -3.95
+        },
+        "indices_note": "AP (via KRMG), Vista Partners; SOX level from Nasdaq's index page (provisional).",
+        "peers": {
+          "MU": "about −7.8% (2:35 PM)",
+          "ARM": "below −6% (1:25 PM)",
+          "AMD": "−5.0%",
+          "AVGO": "−2.2%",
+          "META": "+4.0%"
+        },
+        "asia": {
+          "TAIEX": "−5.1%",
+          "TSMC": "−5.3%",
+          "KOSPI": "−0.3%",
+          "SK Hynix": "−1.5%",
+          "Samsung": "−1.8%",
+          "Nikkei": "−0.5%",
+          "SoftBank": "−1.3%"
+        },
+        "why": [
+          "First session after the NT 10-Q and its material weaknesses, including management failing to set an appropriate \"tone at the top\" (Motley Fool, AP)",
+          "Citi (Atif Malik) kept Buy but cut its target to $190 from $240",
+          "A shareholder derivative suit (Jennis v. Huang, Delaware Chancery, filed Dec 4) says the board reinstated Huang before its own investigation was done",
+          "Reported review of certain controlled-product shipments in Taiwan; wider AI-spending doubts and a Micron downgrade (Motley Fool, Yahoo)"
+        ]
       }
     ],
-    "later_days_note": "No NVDA rating or target changes Dec 3–4. Credit: S&P Global CreditWatch Negative (Nov 25)."
+    "later_days_note": "Citi cut its NVDA target to $190 (Buy) on Dec 7. Credit: S&P Global CreditWatch Negative (Nov 25); no new rating actions. 10-Q due by Dec 9."
   },
   "computed": {
     "recovered_pct_of_slide": 82.0,
@@ -1172,12 +1226,12 @@
     "pct_below_record": -31.0
   },
   "sentiment": {
-    "total_quotes": 614,
-    "support": 149,
-    "oppose": 311,
-    "mixed": 91,
-    "neutral": 63,
-    "overall_mean": -0.208,
+    "total_quotes": 634,
+    "support": 154,
+    "oppose": 321,
+    "mixed": 93,
+    "neutral": 66,
+    "overall_mean": -0.212,
     "by_group": {
       "tech_media": {
         "family": "Media",
@@ -1228,12 +1282,12 @@
       },
       "news_media": {
         "family": "Media",
-        "count": 45,
-        "unique_speakers": 29,
-        "mean_sentiment": -0.352,
+        "count": 47,
+        "unique_speakers": 30,
+        "mean_sentiment": -0.35,
         "stance_counts": {
           "oppose": 26,
-          "mixed": 9,
+          "mixed": 11,
           "support": 5,
           "neutral": 5
         }
@@ -1252,47 +1306,47 @@
       },
       "congress": {
         "family": "US politics",
-        "count": 160,
+        "count": 164,
         "unique_speakers": 62,
-        "mean_sentiment": -0.665,
+        "mean_sentiment": -0.662,
         "stance_counts": {
-          "oppose": 148,
+          "oppose": 152,
           "mixed": 8,
           "neutral": 4
         }
       },
       "administration": {
         "family": "US politics",
-        "count": 53,
+        "count": 59,
         "unique_speakers": 8,
-        "mean_sentiment": 0.656,
+        "mean_sentiment": 0.631,
         "stance_counts": {
-          "support": 46,
+          "support": 51,
           "mixed": 2,
-          "neutral": 5
+          "neutral": 6
         }
       },
       "market_analyst": {
         "family": "Markets",
-        "count": 84,
-        "unique_speakers": 55,
-        "mean_sentiment": 0.15,
+        "count": 86,
+        "unique_speakers": 56,
+        "mean_sentiment": 0.134,
         "stance_counts": {
           "support": 36,
           "mixed": 24,
-          "neutral": 21,
-          "oppose": 3
+          "neutral": 22,
+          "oppose": 4
         }
       },
       "ecosystem_commentary": {
         "family": "Markets",
-        "count": 9,
-        "unique_speakers": 5,
-        "mean_sentiment": 0.1,
+        "count": 10,
+        "unique_speakers": 6,
+        "mean_sentiment": 0.04,
         "stance_counts": {
           "support": 2,
           "mixed": 6,
-          "neutral": 1
+          "neutral": 2
         }
       },
       "foreign_state_media": {
@@ -1317,13 +1371,13 @@
       },
       "investor": {
         "family": "Markets",
-        "count": 35,
-        "unique_speakers": 26,
-        "mean_sentiment": 0.173,
+        "count": 40,
+        "unique_speakers": 28,
+        "mean_sentiment": 0.046,
         "stance_counts": {
           "support": 15,
           "mixed": 8,
-          "oppose": 5,
+          "oppose": 10,
           "neutral": 7
         }
       },
@@ -1394,7 +1448,7 @@
   "script_seed": [
     {
       "state": "tier-0",
-      "text": "The day after the hearing, NVIDIA misses its 10-Q deadline and discloses control weaknesses; the stock falls 7.8% and gives back most of its comeback rally."
+      "text": "NVDA falls another 5.7%, now 20.7% below its reinstatement-day close, as a shareholder suit says the board acted on the president's word."
     },
     {
       "state": "tier-1",
@@ -1410,7 +1464,7 @@
     },
     {
       "state": "tier-4",
-      "text": "149 vs 311: Quotes for vs. against. Net sentiment −0.21."
+      "text": "154 vs 321: Quotes for vs. against. Net sentiment −0.21."
     }
   ]
 }
