@@ -3,10 +3,10 @@
     "topic": "Reactions to NVIDIA reinstating Jensen Huang as President, CEO and director",
     "announcement_url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
     "announcement_date": "2026-11-23",
-    "updated_at": "2026-12-07T23:06:03+00:00",
-    "last_batch": "eod-dec07",
-    "total_reactions": 634,
-    "new_in_last_batch": 40,
+    "updated_at": "2026-12-08T23:07:25+00:00",
+    "last_batch": "eod-dec08",
+    "total_reactions": 650,
+    "new_in_last_batch": 20,
     "sentiment_scale": "-1.0 (strongly against the reinstatement) to +1.0 (strongly for)",
     "by_group": {
       "tech_media": {
@@ -23,13 +23,13 @@
       },
       "governance_expert": {
         "family": "Experts",
-        "count": 59,
-        "unique_speakers": 30,
-        "mean_sentiment": -0.519,
+        "count": 62,
+        "unique_speakers": 31,
+        "mean_sentiment": -0.523,
         "stance_counts": {
           "mixed": 11,
           "neutral": 4,
-          "oppose": 42,
+          "oppose": 45,
           "support": 2
         }
       },
@@ -58,12 +58,12 @@
       },
       "news_media": {
         "family": "Media",
-        "count": 47,
-        "unique_speakers": 30,
-        "mean_sentiment": -0.35,
+        "count": 48,
+        "unique_speakers": 31,
+        "mean_sentiment": -0.347,
         "stance_counts": {
           "oppose": 26,
-          "mixed": 11,
+          "mixed": 12,
           "support": 5,
           "neutral": 5
         }
@@ -82,13 +82,14 @@
       },
       "congress": {
         "family": "US politics",
-        "count": 164,
-        "unique_speakers": 62,
-        "mean_sentiment": -0.662,
+        "count": 166,
+        "unique_speakers": 63,
+        "mean_sentiment": -0.645,
         "stance_counts": {
           "oppose": 152,
           "mixed": 8,
-          "neutral": 4
+          "neutral": 4,
+          "support": 2
         }
       },
       "administration": {
@@ -104,25 +105,26 @@
       },
       "market_analyst": {
         "family": "Markets",
-        "count": 86,
-        "unique_speakers": 56,
-        "mean_sentiment": 0.134,
+        "count": 93,
+        "unique_speakers": 60,
+        "mean_sentiment": 0.106,
         "stance_counts": {
-          "support": 36,
-          "mixed": 24,
-          "neutral": 22,
-          "oppose": 4
+          "support": 37,
+          "mixed": 25,
+          "neutral": 26,
+          "oppose": 5
         }
       },
       "ecosystem_commentary": {
         "family": "Markets",
-        "count": 10,
-        "unique_speakers": 6,
-        "mean_sentiment": 0.04,
+        "count": 11,
+        "unique_speakers": 7,
+        "mean_sentiment": -0.018,
         "stance_counts": {
           "support": 2,
           "mixed": 6,
-          "neutral": 2
+          "neutral": 2,
+          "oppose": 1
         }
       },
       "foreign_state_media": {
@@ -147,14 +149,14 @@
       },
       "investor": {
         "family": "Markets",
-        "count": 40,
-        "unique_speakers": 28,
-        "mean_sentiment": 0.046,
+        "count": 42,
+        "unique_speakers": 30,
+        "mean_sentiment": 0.027,
         "stance_counts": {
           "support": 15,
-          "mixed": 8,
+          "mixed": 9,
           "oppose": 10,
-          "neutral": 7
+          "neutral": 8
         }
       },
       "governor": {
@@ -207,9 +209,9 @@
         }
       }
     },
-    "unique_speakers": 337,
+    "unique_speakers": 347,
     "overall_mean_sentiment": -0.212,
-    "curated_at": "2026-12-07T23:06:07+00:00",
+    "curated_at": "2026-12-08T23:07:26+00:00",
     "fields": [
       "id",
       "speaker",
@@ -16879,7 +16881,7 @@
       "id": "b0069c7c7d64",
       "source_file": "eod_dec07_markets.md",
       "batch": "eod-dec07",
-      "is_new": true,
+      "is_new": false,
       "group_family": "Markets"
     },
     {
@@ -16906,7 +16908,7 @@
       "id": "3596eb98d43e",
       "source_file": "eod_dec07_markets.md",
       "batch": "eod-dec07",
-      "is_new": true,
+      "is_new": false,
       "group_family": "Markets"
     },
     {
@@ -16933,7 +16935,7 @@
       "id": "d123e945488b",
       "source_file": "eod_dec07_markets.md",
       "batch": "eod-dec07",
-      "is_new": true,
+      "is_new": false,
       "group_family": "Markets"
     },
     {
@@ -16961,7 +16963,7 @@
       "id": "a2fa98d2bc9f",
       "source_file": "eod_dec07_markets.md",
       "batch": "eod-dec07",
-      "is_new": true,
+      "is_new": false,
       "group_family": "Markets"
     },
     {
@@ -16988,7 +16990,7 @@
       "id": "35a1671dfb71",
       "source_file": "eod_dec07_reactions.md",
       "batch": "eod-dec07",
-      "is_new": true,
+      "is_new": false,
       "group_family": "US politics"
     },
     {
@@ -17014,7 +17016,7 @@
       "id": "5746e7591d45",
       "source_file": "eod_dec07_reactions.md",
       "batch": "eod-dec07",
-      "is_new": true,
+      "is_new": false,
       "group_family": "US politics"
     },
     {
@@ -17041,7 +17043,7 @@
       "id": "5279730ab043",
       "source_file": "eod_dec07_reactions.md",
       "batch": "eod-dec07",
-      "is_new": true,
+      "is_new": false,
       "group_family": "US politics"
     },
     {
@@ -17068,7 +17070,7 @@
       "id": "68505da8b49b",
       "source_file": "eod_dec07_reactions.md",
       "batch": "eod-dec07",
-      "is_new": true,
+      "is_new": false,
       "group_family": "US politics"
     },
     {
@@ -17094,7 +17096,7 @@
       "id": "e715f108053a",
       "source_file": "eod_dec07_reactions.md",
       "batch": "eod-dec07",
-      "is_new": true,
+      "is_new": false,
       "group_family": "US politics"
     },
     {
@@ -17120,7 +17122,7 @@
       "id": "80de26aa9cd6",
       "source_file": "eod_dec07_reactions.md",
       "batch": "eod-dec07",
-      "is_new": true,
+      "is_new": false,
       "group_family": "US politics"
     },
     {
@@ -17146,7 +17148,7 @@
       "id": "89cd9d74a0d8",
       "source_file": "eod_dec07_reactions.md",
       "batch": "eod-dec07",
-      "is_new": true,
+      "is_new": false,
       "group_family": "US politics"
     },
     {
@@ -17173,7 +17175,7 @@
       "id": "7d676313fbfb",
       "source_file": "eod_dec07_reactions.md",
       "batch": "eod-dec07",
-      "is_new": true,
+      "is_new": false,
       "group_family": "US politics"
     },
     {
@@ -17200,7 +17202,7 @@
       "id": "4779f642207f",
       "source_file": "eod_dec07_reactions.md",
       "batch": "eod-dec07",
-      "is_new": true,
+      "is_new": false,
       "group_family": "US politics"
     },
     {
@@ -17226,7 +17228,7 @@
       "id": "0f50ef81c5e5",
       "source_file": "eod_dec07_reactions.md",
       "batch": "eod-dec07",
-      "is_new": true,
+      "is_new": false,
       "group_family": "US politics"
     },
     {
@@ -17254,7 +17256,7 @@
       "id": "28f686f33525",
       "source_file": "eod_dec07_reactions.md",
       "batch": "eod-dec07",
-      "is_new": true,
+      "is_new": false,
       "group_family": "Markets"
     },
     {
@@ -17281,7 +17283,7 @@
       "id": "1742d168794f",
       "source_file": "eod_dec07_reactions.md",
       "batch": "eod-dec07",
-      "is_new": true,
+      "is_new": false,
       "group_family": "Markets"
     },
     {
@@ -17308,7 +17310,7 @@
       "id": "519ec6006bc2",
       "source_file": "eod_dec07_reactions.md",
       "batch": "eod-dec07",
-      "is_new": true,
+      "is_new": false,
       "group_family": "Markets"
     },
     {
@@ -17336,7 +17338,7 @@
       "id": "9493aedc0a26",
       "source_file": "eod_dec07_reactions.md",
       "batch": "eod-dec07",
-      "is_new": true,
+      "is_new": false,
       "group_family": "Markets"
     },
     {
@@ -17364,7 +17366,7 @@
       "id": "ab4108a9e82b",
       "source_file": "eod_dec07_reactions.md",
       "batch": "eod-dec07",
-      "is_new": true,
+      "is_new": false,
       "group_family": "Media"
     },
     {
@@ -17391,7 +17393,432 @@
       "id": "f312bfc12a61",
       "source_file": "eod_dec07_reactions.md",
       "batch": "eod-dec07",
-      "is_new": true,
+      "is_new": false,
+      "group_family": "Media"
+    },
+    {
+      "speaker": "Gil Luria",
+      "role": "Managing director",
+      "affiliation": "D.A. Davidson",
+      "party_faction": null,
+      "group": "market_analyst",
+      "subgroup": "sell-side analyst",
+      "outlet": "MarketWatch (via Longbridge)",
+      "url": "https://longbridge.com/en/news/308086186",
+      "published_at": "2026-12-08T08:19:00-05:00",
+      "quote": "not the positive development the market assumed initially",
+      "context": "On Huang's reinstatement, now that NVDA has given back nearly all of the gains it made after his return.",
+      "sentiment_score": -0.5,
+      "sentiment_label": "negative",
+      "stance": "oppose",
+      "themes": [
+        "Jensen Huang reinstatement",
+        "stock performance"
+      ],
+      "verification": "secondary_report",
+      "id": "bd5039cb79f9",
+      "source_file": "eod_dec08_markets.md",
+      "batch": "eod-dec08",
+      "is_new": false,
+      "group_family": "Markets"
+    },
+    {
+      "speaker": "Gil Luria",
+      "role": "Managing director",
+      "affiliation": "D.A. Davidson",
+      "party_faction": null,
+      "group": "market_analyst",
+      "subgroup": "sell-side analyst",
+      "outlet": "MarketWatch (via Longbridge)",
+      "url": "https://longbridge.com/en/news/308086186",
+      "published_at": "2026-12-08T08:19:00-05:00",
+      "quote": "made it clear they intend to press on possible wrongdoing",
+      "context": "On lawmakers and investigators, and the risk of a second Huang exit; the quote continues 'by him and Nvidia'.",
+      "sentiment_score": -0.5,
+      "sentiment_label": "negative",
+      "stance": "neutral",
+      "themes": [
+        "congressional scrutiny",
+        "CEO exit risk",
+        "political risk"
+      ],
+      "verification": "secondary_report",
+      "id": "005e5103c945",
+      "source_file": "eod_dec08_markets.md",
+      "batch": "eod-dec08",
+      "is_new": false,
+      "group_family": "Markets"
+    },
+    {
+      "speaker": "Jake Behan",
+      "role": "Head of capital markets",
+      "affiliation": "Direxion",
+      "party_faction": null,
+      "group": "market_analyst",
+      "subgroup": "ETF/capital markets",
+      "outlet": "MarketWatch (via Longbridge)",
+      "url": "https://longbridge.com/en/news/308086186",
+      "published_at": "2026-12-08T08:19:00-05:00",
+      "quote": "It's not hard to see why the initial enthusiasm has faded",
+      "context": "On NVDA giving back most of its 31% one-day gain after the reinstatement.",
+      "sentiment_score": -0.4,
+      "sentiment_label": "negative",
+      "stance": "neutral",
+      "themes": [
+        "Jensen Huang reinstatement",
+        "market sentiment"
+      ],
+      "verification": "secondary_report",
+      "id": "8629a61e880b",
+      "source_file": "eod_dec08_markets.md",
+      "batch": "eod-dec08",
+      "is_new": false,
+      "group_family": "Markets"
+    },
+    {
+      "speaker": "Jake Behan",
+      "role": "Head of capital markets",
+      "affiliation": "Direxion",
+      "party_faction": null,
+      "group": "market_analyst",
+      "subgroup": "ETF/capital markets",
+      "outlet": "MarketWatch (via Longbridge)",
+      "url": "https://longbridge.com/en/news/308086186",
+      "published_at": "2026-12-08T08:19:00-05:00",
+      "quote": "before there's another meaningful catalyst capable of shifting the narrative for the stock.",
+      "context": "On how long the overhang on NVDA may last (sentence fragment).",
+      "sentiment_score": -0.3,
+      "sentiment_label": "negative",
+      "stance": "neutral",
+      "themes": [
+        "catalysts",
+        "stock narrative"
+      ],
+      "verification": "secondary_report",
+      "id": "2a27998a0032",
+      "source_file": "eod_dec08_markets.md",
+      "batch": "eod-dec08",
+      "is_new": false,
+      "group_family": "Markets"
+    },
+    {
+      "speaker": "Reena Aggarwal",
+      "role": "Professor of finance",
+      "affiliation": "Georgetown University McDonough School of Business",
+      "party_faction": null,
+      "group": "ecosystem_commentary",
+      "subgroup": "finance/governance academic",
+      "outlet": "MarketWatch (via Longbridge)",
+      "url": "https://longbridge.com/en/news/308086186",
+      "published_at": "2026-12-08T08:19:00-05:00",
+      "quote": "They are bringing to light many issues about the company's internal controls, governance and culture",
+      "context": "On Huang's congressional hearings, which she said offer 'no upside'; she called the material weaknesses 'a pretty big deal'.",
+      "sentiment_score": -0.6,
+      "sentiment_label": "negative",
+      "stance": "oppose",
+      "themes": [
+        "internal controls",
+        "governance",
+        "congressional scrutiny",
+        "material weakness"
+      ],
+      "verification": "secondary_report",
+      "id": "02e827c94566",
+      "source_file": "eod_dec08_markets.md",
+      "batch": "eod-dec08",
+      "is_new": false,
+      "group_family": "Markets"
+    },
+    {
+      "speaker": "Jamie Meyers Sr.",
+      "role": "Securities analyst",
+      "affiliation": "Laffer Tengler Investments",
+      "party_faction": null,
+      "group": "investor",
+      "subgroup": "asset manager",
+      "outlet": "MarketWatch (via Longbridge)",
+      "url": "https://longbridge.com/en/news/308086186",
+      "published_at": "2026-12-08T08:19:00-05:00",
+      "quote": "Having those optics while you're trying to run a business is not easy",
+      "context": "On Nvidia having 'become sort of a political target'.",
+      "sentiment_score": -0.4,
+      "sentiment_label": "negative",
+      "stance": "neutral",
+      "themes": [
+        "political risk",
+        "management distraction"
+      ],
+      "verification": "secondary_report",
+      "id": "108d222c216b",
+      "source_file": "eod_dec08_markets.md",
+      "batch": "eod-dec08",
+      "is_new": false,
+      "group_family": "Markets"
+    },
+    {
+      "speaker": "Stacy Rasgon",
+      "role": "Semiconductor analyst",
+      "affiliation": "Bernstein",
+      "party_faction": null,
+      "group": "market_analyst",
+      "subgroup": "sell-side analyst",
+      "outlet": "Yahoo Finance (TIKR)",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-delayed-10-q-due-113652241.html",
+      "published_at": "2026-12-08T06:36:00-05:00",
+      "quote": "Given everything that is going on investors may choose to shoot first and ask questions later.",
+      "context": "From his Sunday-night note, first reported Dec 8, on the 10-Q due Wednesday; he also called the shares 'extremely inexpensive'.",
+      "sentiment_score": -0.2,
+      "sentiment_label": "mixed",
+      "stance": "mixed",
+      "themes": [
+        "10-Q delay",
+        "valuation",
+        "investor behavior"
+      ],
+      "verification": "secondary_report",
+      "id": "2353cffcb276",
+      "source_file": "eod_dec08_markets.md",
+      "batch": "eod-dec08",
+      "is_new": false,
+      "group_family": "Markets"
+    },
+    {
+      "speaker": "Rich Privorotsky",
+      "role": "Trading desk strategist",
+      "affiliation": "Goldman Sachs",
+      "party_faction": null,
+      "group": "market_analyst",
+      "subgroup": "sell-side trading desk",
+      "outlet": "ZeroHedge",
+      "url": "https://www.zerohedge.com/markets/nvidia-jumps-report-it-targets-fed-day-delayed-10-q-some-directors-would-rather-blow",
+      "published_at": "2026-12-07T23:00:00-05:00",
+      "quote": "Nvidia files its 10-Q without material accounting surprises (which I actually think is more likely than not).",
+      "context": "Describing the bull-case scenario for Wednesday's 10-Q. The publication time is approximate (after Semafor's 9:22 PM ET report; stored copy 11:30 PM ET).",
+      "sentiment_score": 0.4,
+      "sentiment_label": "positive",
+      "stance": "support",
+      "themes": [
+        "10-Q filing",
+        "accounting"
+      ],
+      "verification": "secondary_report",
+      "id": "cd5a1a5f4072",
+      "source_file": "eod_dec08_markets.md",
+      "batch": "eod-dec08",
+      "is_new": false,
+      "group_family": "Markets"
+    },
+    {
+      "speaker": "Sean Johnstone",
+      "role": "TMT specialist",
+      "affiliation": "Goldman Sachs",
+      "party_faction": null,
+      "group": "market_analyst",
+      "subgroup": "sell-side trading desk",
+      "outlet": "ZeroHedge",
+      "url": "https://www.zerohedge.com/markets/nvidia-jumps-report-it-targets-fed-day-delayed-10-q-some-directors-would-rather-blow",
+      "published_at": "2026-12-07T23:00:00-05:00",
+      "quote": "watch for revenue deferrals, changes in geographic revenue reporting",
+      "context": "On what to look for in Nvidia's 10-Q, given that Taiwan-headquartered customers made up $30.3B (26.2%) of quarterly revenue. The publication time is approximate.",
+      "sentiment_score": -0.1,
+      "sentiment_label": "neutral",
+      "stance": "neutral",
+      "themes": [
+        "10-Q filing",
+        "Taiwan shipments",
+        "revenue recognition"
+      ],
+      "verification": "secondary_report",
+      "id": "4b84c8f09f65",
+      "source_file": "eod_dec08_markets.md",
+      "batch": "eod-dec08",
+      "is_new": false,
+      "group_family": "Markets"
+    },
+    {
+      "speaker": "Martin Varsavsky",
+      "role": "Serial entrepreneur and investor",
+      "affiliation": null,
+      "party_faction": null,
+      "group": "investor",
+      "subgroup": "individual investor/entrepreneur",
+      "outlet": "Stocktwits (via TradingView), quoting his X post",
+      "url": "https://www.tradingview.com/news/stocktwits:6ee2332d7094b:0-nvidia-10-q-delay-some-board-members-reportedly-seek-more-time-ahead-of-wednesday-deadline-amid-investor-lawsuit/",
+      "published_at": "2026-12-07T23:59:00-05:00",
+      "quote": "The stock is down on a scandal around Jensen Huang, a late quarterly filing and plain fear.",
+      "context": "X post quoted by Stocktwits. The publication time is approximate (stored copy 12:39 AM ET Dec 8); the X post itself was not opened.",
+      "sentiment_score": -0.3,
+      "sentiment_label": "negative",
+      "stance": "mixed",
+      "themes": [
+        "Jensen Huang scandal",
+        "10-Q delay",
+        "market fear"
+      ],
+      "verification": "secondary_report",
+      "id": "708c50f67814",
+      "source_file": "eod_dec08_markets.md",
+      "batch": "eod-dec08",
+      "is_new": false,
+      "group_family": "Markets"
+    },
+    {
+      "speaker": "Scott Galloway",
+      "role": "Professor and podcaster",
+      "affiliation": "NYU Stern School of Business",
+      "party_faction": null,
+      "group": "governance_expert",
+      "subgroup": "business_school_academic_commentator",
+      "outlet": "TheStreet (via Yahoo Finance), quoting Pivot podcast",
+      "url": "https://finance.yahoo.com/technology/ai/articles/scott-galloway-makes-grim-prediction-163300769.html",
+      "published_at": "2026-12-08T11:33:00-05:00",
+      "quote": "What they want to do is let the heat die down, so it's not news, so they're not on the front page",
+      "context": "On the Dec 4 Pivot podcast, Galloway argued that Nvidia's directors are keeping Huang in place only until scrutiny fades, predicting a later exit framed as Huang's own choice.",
+      "sentiment_score": -0.6,
+      "sentiment_label": "negative",
+      "stance": "oppose",
+      "themes": [
+        "board_independence",
+        "succession_risk",
+        "corporate_governance"
+      ],
+      "verification": "secondary_report",
+      "id": "0b83be1cc924",
+      "source_file": "eod_dec08_reactions.md",
+      "batch": "eod-dec08",
+      "is_new": false,
+      "group_family": "Experts"
+    },
+    {
+      "speaker": "Ted Cruz",
+      "role": "U.S. Senator (R-TX), Chair, Senate Commerce Committee",
+      "affiliation": "U.S. Senate",
+      "party_faction": "R-mainstream",
+      "group": "congress",
+      "subgroup": "senate_republican",
+      "outlet": "Breitbart, quoting Verdict with Ted Cruz podcast",
+      "url": "https://breitbart.com/politics/2026/12/05/watch-sen-ted-cruz-defends-nvidia-ceo-claims-lawmakers-tried-to-destroy-huang-during-hearing/",
+      "published_at": "2026-12-05T15:09:00-05:00",
+      "quote": "I don't get why so many elected officials are eager to try to just destroy Jensen Huang and destroy Nvidia.",
+      "context": "On his podcast after the Dec 3 Senate Banking hearing, Cruz defended the reinstated CEO against bipartisan attacks; included as clearly missing from earlier sweeps.",
+      "sentiment_score": 0.8,
+      "sentiment_label": "supportive",
+      "stance": "support",
+      "themes": [
+        "defense_of_huang",
+        "china_competition",
+        "congressional_scrutiny"
+      ],
+      "verification": "secondary_report",
+      "id": "dfd37c95560e",
+      "source_file": "eod_dec08_reactions.md",
+      "batch": "eod-dec08",
+      "is_new": false,
+      "group_family": "US politics"
+    },
+    {
+      "speaker": "Ted Cruz",
+      "role": "U.S. Senator (R-TX), Chair, Senate Commerce Committee",
+      "affiliation": "U.S. Senate",
+      "party_faction": "R-mainstream",
+      "group": "congress",
+      "subgroup": "senate_republican",
+      "outlet": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/article/nvidia-stock-poised-to-snap-4-day-losing-streak-as-trump-defends-company-chip-sector-rises-133924753.html",
+      "published_at": "2026-12-08T10:42:00-05:00",
+      "quote": "beating up on Jensen Huang are doing a lot of harm.",
+      "context": "On Monday, Dec 7 (venue not stated), Cruz said lawmakers attacking Huang since his return are harming the country, a remark Trump then amplified.",
+      "sentiment_score": 0.7,
+      "sentiment_label": "supportive",
+      "stance": "support",
+      "themes": [
+        "defense_of_huang",
+        "congressional_scrutiny"
+      ],
+      "verification": "secondary_report",
+      "id": "856c543bec37",
+      "source_file": "eod_dec08_reactions.md",
+      "batch": "eod-dec08",
+      "is_new": false,
+      "group_family": "US politics"
+    },
+    {
+      "speaker": "Anish Purkayastha",
+      "role": "Lecturer in International Business",
+      "affiliation": "University of Sydney Business School",
+      "party_faction": null,
+      "group": "governance_expert",
+      "subgroup": "business_school_academic",
+      "outlet": "Startup Daily (opinion)",
+      "url": "https://www.startupdaily.net/advice/opinion/jensen-huangs-controversial-nvidia-return-begs-an-important-governance-question-whats-the-point-of-a-board/",
+      "published_at": "2026-11-25",
+      "quote": "An independent board that isn't able to fire and replace a chief executive is just a cheer squad",
+      "context": "In an op-ed on Huang's return, Purkayastha argued the government-influenced reversal shows the Nvidia board lacks real independence; included as clearly missing from earlier sweeps.",
+      "sentiment_score": -0.7,
+      "sentiment_label": "negative",
+      "stance": "oppose",
+      "themes": [
+        "board_independence",
+        "government_role_in_reinstatement",
+        "corporate_governance"
+      ],
+      "verification": "direct_source",
+      "id": "e1e2297cbd4a",
+      "source_file": "eod_dec08_reactions.md",
+      "batch": "eod-dec08",
+      "is_new": false,
+      "group_family": "Experts"
+    },
+    {
+      "speaker": "Anish Purkayastha",
+      "role": "Lecturer in International Business",
+      "affiliation": "University of Sydney Business School",
+      "party_faction": null,
+      "group": "governance_expert",
+      "subgroup": "business_school_academic",
+      "outlet": "Startup Daily (opinion)",
+      "url": "https://www.startupdaily.net/advice/opinion/jensen-huangs-controversial-nvidia-return-begs-an-important-governance-question-whats-the-point-of-a-board/",
+      "published_at": "2026-11-25",
+      "quote": "The board acknowledged that its decision to rehire Huang was heavily influenced by the US government.",
+      "context": "Purkayastha pointed to the board's citation of senior US government input as evidence of compromised independence.",
+      "sentiment_score": -0.5,
+      "sentiment_label": "negative",
+      "stance": "oppose",
+      "themes": [
+        "government_role_in_reinstatement",
+        "board_independence"
+      ],
+      "verification": "direct_source",
+      "id": "398c9105faa4",
+      "source_file": "eod_dec08_reactions.md",
+      "batch": "eod-dec08",
+      "is_new": false,
+      "group_family": "Experts"
+    },
+    {
+      "speaker": "Chom Attakorn",
+      "role": "Columnist",
+      "affiliation": "Kaohoon International (Thailand)",
+      "party_faction": null,
+      "group": "news_media",
+      "subgroup": "foreign_business_media_opinion",
+      "outlet": "Kaohoon International",
+      "url": "https://www.kaohooninternational.com/opinion/596156",
+      "published_at": "2026-12-07T22:09:00-05:00",
+      "quote": "Putting the founder back in charge was the quickest decision the board could make.",
+      "context": "A Thai business-news opinion column argued Huang's return gave continuity but left Nvidia's underlying problems unresolved.",
+      "sentiment_score": -0.2,
+      "sentiment_label": "mixed",
+      "stance": "mixed",
+      "themes": [
+        "continuity",
+        "unresolved_governance_issues"
+      ],
+      "verification": "direct_source",
+      "id": "9c2a117d8ef3",
+      "source_file": "eod_dec08_reactions.md",
+      "batch": "eod-dec08",
+      "is_new": false,
       "group_family": "Media"
     }
   ],
@@ -17535,6 +17962,34 @@
       "quote": "There is no situation or explanation that will make this look good or normal.",
       "url": "https://stocktwits.com/news-articles/markets/equity/nvda-stock-drops-on-another-10-q-delay-no-explanation-will-make-it-look-good-says-futurum-chief-analyst/cN5I2dlR9sX",
       "reason": "duplicate of d70e0c117b51 (same Daniel Newman line via a second StockTwits copy)"
+    },
+    {
+      "id": "07cad4eea3fe",
+      "speaker": "Jacopo Ceccatelli",
+      "quote": "Nvidia and AI remain the key factors determining market direction.",
+      "url": "https://finance.biggo.com/news/d5ceaa3e-9f9d-4687-9c57-faf0aa19c14c",
+      "reason": "out of scope: general market comment, no reference to Huang or the reinstatement"
+    },
+    {
+      "id": "827eb2a80a02",
+      "speaker": "Jake Behan",
+      "quote": "It's not hard to see why the initial enthusiasm has faded.",
+      "url": "https://longbridge.com/en/news/308086186",
+      "reason": "duplicate of 8629a61e880b (same Jake Behan line from the markets file)"
+    },
+    {
+      "id": "81ea97ece3c6",
+      "speaker": "Elizabeth Warren",
+      "quote": "I don't think he should be there now.",
+      "url": "https://thebostonreport.com/2026/12/08/elizabeth-warren-news-no-3-senate-democrat-nvidia-prediction-markets",
+      "reason": "weak source: The Boston Report has inconsistent bylines and relays NBC, which we do not use"
+    },
+    {
+      "id": "03bb22e518a3",
+      "speaker": "Donald Trump",
+      "quote": "We are in a race for Super Intelligence, and Nvidia is (was!) perhaps the most important company in the world.",
+      "url": "https://finance.yahoo.com/markets/article/nvidia-stock-poised-to-snap-4-day-losing-streak-as-trump-defends-company-chip-sector-rises-133924753.html",
+      "reason": "out of scope: Trump's Dec 8 post backs Cruz but does not mention the reinstatement"
     }
   ],
   "coverage_gaps": {

@@ -1177,7 +1177,62 @@
         "A shareholder derivative suit (Jennis v. Huang, Delaware Chancery, filed Dec 4) says the board reinstated Huang before its own investigation was done",
         "Reported review of certain controlled-product shipments in Taiwan; wider AI-spending doubts and a Micron downgrade (Motley Fool, Yahoo)"
       ]
+    },
+    {
+      "label": "Tuesday, Dec 8 close",
+      "text": "$129.86, −$1.01 (−0.77%), a fifth straight loss (Motley Fool, Reuters via Boursorama). Rose to $133.61 overnight on Semafor's report that the 10-Q could be filed Wed Dec 9, then faded; about $131.06 at midday (MarketBeat). Missed a broad tech rebound; 13.8% below the Dec 3 close and 21.3% below Nov 23. Day range and volume not found.",
+      "close": {
+        "price": 129.86,
+        "change_abs": -1.01,
+        "change_pct": -0.77
+      },
+      "points": [
+        {
+          "t": "2026-12-08T12:00:00-05:00",
+          "price": 131.06,
+          "source": "MarketBeat (midday)"
+        },
+        {
+          "t": "2026-12-08T16:00:00-05:00",
+          "price": 129.86,
+          "pct": -0.77,
+          "source": "Motley Fool, Reuters via Boursorama"
+        }
+      ],
+      "indices": {
+        "Nasdaq": 0.84,
+        "S&P 500": 0.48,
+        "Dow": 0.63
+      },
+      "indices_note": "Nasdaq 24,026.10, S&P 500 7,257.08, Dow 50,738.80 (reconciled with AP's Dec 7 closes). SOX close not found; about +0.44% at 11 AM.",
+      "peers": {
+        "MSFT": "+4.0%",
+        "DELL": "+2.4%",
+        "AVGO": "+0.6%",
+        "CRWV": "−0.8%",
+        "AMZN": "+1.6%",
+        "GOOGL": "−1.4%",
+        "META": "+1.5%"
+      },
+      "asia": {
+        "TAIEX": "+0.2%",
+        "TSMC": "−0.5%",
+        "KOSPI": "+2.0%",
+        "SK Hynix": "+2.9%",
+        "Samsung": "+0.8%",
+        "Nikkei": "+0.7%",
+        "SoftBank": "+7.5%"
+      },
+      "europe": {
+        "Stoxx 600": "−0.3% (third straight decline)"
+      },
+      "why": [
+        "Reuters columnist Jamie McGeever: investors were not convinced by Huang's testimony, with the export-control review and the Justice Department's Megaspeed charges hanging over the stock; he cites Polymarket odds of 55% that Huang leaves as CEO by end-2027",
+        "10-Q timing: Semafor says the finance team aims to file Wed Dec 9 but some directors want more time, and Megaspeed revenue may be reclassified",
+        "Argus kept Buy but cut its target to $175 from $220 (MarketBeat)",
+        "Event risk: the Fed decision Wed Dec 9 and Huang's closed House Intelligence session Thu Dec 10 (committee release)"
+      ]
     }
   ],
-  "later_days_note": "Citi cut its NVDA target to $190 (Buy) on Dec 7. Credit: S&P Global CreditWatch Negative (Nov 25); no new rating actions. 10-Q due by Dec 9."
+  "later_days_note": "Argus cut its NVDA target to $175 (Buy) on Dec 8; Citi to $190 (Buy) on Dec 7. Credit: S&P Global CreditWatch Negative (Nov 25); no new rating actions. 10-Q not filed as of Dec 8 evening. A report that PwC may resign as auditor rests on one relayed social post and is unconfirmed."
 }
