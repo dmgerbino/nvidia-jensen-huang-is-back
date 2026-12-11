@@ -3,10 +3,10 @@
     "topic": "Reactions to NVIDIA reinstating Jensen Huang as President, CEO and director",
     "announcement_url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
     "announcement_date": "2026-11-23",
-    "updated_at": "2026-12-08T23:07:25+00:00",
-    "last_batch": "eod-dec08",
-    "total_reactions": 650,
-    "new_in_last_batch": 20,
+    "updated_at": "2026-12-11T23:06:27+00:00",
+    "last_batch": "roundup-dec11",
+    "total_reactions": 658,
+    "new_in_last_batch": 24,
     "sentiment_scale": "-1.0 (strongly against the reinstatement) to +1.0 (strongly for)",
     "by_group": {
       "tech_media": {
@@ -46,14 +46,14 @@
       },
       "tech_industry": {
         "family": "Tech industry",
-        "count": 23,
-        "unique_speakers": 16,
-        "mean_sentiment": 0.435,
+        "count": 24,
+        "unique_speakers": 17,
+        "mean_sentiment": 0.408,
         "stance_counts": {
           "support": 16,
           "mixed": 2,
           "oppose": 4,
-          "neutral": 1
+          "neutral": 2
         }
       },
       "news_media": {
@@ -82,12 +82,12 @@
       },
       "congress": {
         "family": "US politics",
-        "count": 166,
-        "unique_speakers": 63,
+        "count": 170,
+        "unique_speakers": 64,
         "mean_sentiment": -0.645,
         "stance_counts": {
-          "oppose": 152,
-          "mixed": 8,
+          "oppose": 155,
+          "mixed": 9,
           "neutral": 4,
           "support": 2
         }
@@ -105,12 +105,12 @@
       },
       "market_analyst": {
         "family": "Markets",
-        "count": 93,
+        "count": 94,
         "unique_speakers": 60,
-        "mean_sentiment": 0.106,
+        "mean_sentiment": 0.102,
         "stance_counts": {
           "support": 37,
-          "mixed": 25,
+          "mixed": 26,
           "neutral": 26,
           "oppose": 5
         }
@@ -161,11 +161,11 @@
       },
       "governor": {
         "family": "US politics",
-        "count": 6,
-        "unique_speakers": 5,
-        "mean_sentiment": -0.617,
+        "count": 8,
+        "unique_speakers": 6,
+        "mean_sentiment": -0.638,
         "stance_counts": {
-          "oppose": 6
+          "oppose": 8
         }
       },
       "civil_society": {
@@ -209,9 +209,9 @@
         }
       }
     },
-    "unique_speakers": 347,
-    "overall_mean_sentiment": -0.212,
-    "curated_at": "2026-12-08T23:07:26+00:00",
+    "unique_speakers": 350,
+    "overall_mean_sentiment": -0.216,
+    "curated_at": "2026-12-11T23:06:27+00:00",
     "fields": [
       "id",
       "speaker",
@@ -17820,6 +17820,224 @@
       "batch": "eod-dec08",
       "is_new": false,
       "group_family": "Media"
+    },
+    {
+      "speaker": "Elizabeth Warren",
+      "role": "U.S. Senator (MA); incoming Senate Banking chair per C-SPAN listing",
+      "affiliation": "Democratic Party",
+      "party_faction": "D-progressive",
+      "group": "congress",
+      "subgroup": "senate",
+      "outlet": "The National (Cody Combs)",
+      "url": "https://thenationalnews.com/future/technology/2026/12/09/elizabeth-warren-jensen-huang-nvidia-ai",
+      "published_at": "2026-12-09",
+      "quote": "Either way, he is now Exhibit A for what happens when we let billionaire Big Tech CEOs set the rules and police themselves",
+      "context": "Remarks at a Council on Foreign Relations event in Washington on Wed Dec 9. Same piece: Huang was 'either lying or a fool' and 'he could not even explain how America's advanced AI chips ended up in China'. The article (updated 2026-12-10 09:27 UTC) reports Trump/Vance lobbied the board to reinstate him.",
+      "sentiment_score": -0.85,
+      "sentiment_label": "very_negative",
+      "stance": "oppose",
+      "themes": [
+        "accountability",
+        "big_tech_regulation",
+        "china_diversion",
+        "congressional_oversight"
+      ],
+      "verification": "direct_source",
+      "id": "8e5c8ca9a130",
+      "source_file": "roundup_dec11_reactions.md",
+      "batch": "roundup-dec11",
+      "is_new": false,
+      "group_family": "US politics"
+    },
+    {
+      "speaker": "Dan Crenshaw",
+      "role": "U.S. Representative (TX-02), House Intelligence Committee",
+      "affiliation": "Republican Party",
+      "party_faction": "R-mainstream",
+      "group": "congress",
+      "subgroup": "house",
+      "outlet": "24/7 Wall St. (David Moadel) via Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/jensen-huang-told-congress-affair-142104072.html",
+      "published_at": "2026-12-11T09:21:00-05:00",
+      "quote": "I was hoping to come out of this and be less concerned, and I'm not less concerned.",
+      "context": "Said to reporters after the closed House Intelligence session with the reinstated CEO on Dec 10. Tom's Hardware and TNW carry the same quote.",
+      "sentiment_score": -0.6,
+      "sentiment_label": "negative",
+      "stance": "oppose",
+      "themes": [
+        "national_security",
+        "house_intel_hearing",
+        "ceo_fitness"
+      ],
+      "verification": "secondary_report",
+      "id": "db7b3ee4bf12",
+      "source_file": "roundup_dec11_reactions.md",
+      "batch": "roundup-dec11",
+      "is_new": false,
+      "group_family": "US politics"
+    },
+    {
+      "speaker": "Dan Ives",
+      "role": "Managing Director, Global Head of Technology Research",
+      "affiliation": "Wedbush Securities",
+      "party_faction": "n/a",
+      "group": "market_analyst",
+      "subgroup": "sell_side",
+      "outlet": "24/7 Wall St. (David Moadel) via Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/jensen-huang-told-congress-affair-142104072.html",
+      "published_at": "2026-12-11T09:21:00-05:00",
+      "quote": "Did he know that Blackwell chips were getting into China?",
+      "context": "Said on The Master Investor Podcast, quoted by 24/7 Wall St.; the episode date is not given. Per the article, Ives cut his estimate that Huang stays CEO to 70% from 98%, keeps Buy and a $250 target, and calls NVDA 'a penalty box stock, a rangebound stock' until 'we have truth and understanding'.",
+      "sentiment_score": -0.3,
+      "sentiment_label": "negative",
+      "stance": "mixed",
+      "themes": [
+        "ceo_tenure_risk",
+        "china_diversion",
+        "stock_outlook"
+      ],
+      "verification": "secondary_report",
+      "id": "9112aaa6e346",
+      "source_file": "roundup_dec11_reactions.md",
+      "batch": "roundup-dec11",
+      "is_new": false,
+      "group_family": "Markets"
+    },
+    {
+      "speaker": "Ro Khanna",
+      "role": "U.S. Representative (CA-17)",
+      "affiliation": "Democratic Party",
+      "party_faction": "D-progressive",
+      "group": "congress",
+      "subgroup": "house",
+      "outlet": "Fox News (Chad Pergram, Reporter's Notebook)",
+      "url": "https://foxnews.com/politics/reporters-notebook-nvidia-probe-ruffles-feathers-congress-subpoenas-lutnick",
+      "published_at": "2026-12-08T13:28:00-05:00",
+      "quote": "He actively facilitated Jensen [Huang] selling these chips in violation of the law.",
+      "context": "About Commerce Secretary Lutnick, as the probe into Trump's pressure on Nvidia's board to reinstate Huang shifts to Commerce. The bracket is Fox's. Missed earlier item.",
+      "sentiment_score": -0.8,
+      "sentiment_label": "very_negative",
+      "stance": "oppose",
+      "themes": [
+        "administration_role",
+        "export_controls",
+        "lutnick_probe"
+      ],
+      "verification": "secondary_report",
+      "id": "c4f2ae07e831",
+      "source_file": "roundup_dec11_reactions.md",
+      "batch": "roundup-dec11",
+      "is_new": false,
+      "group_family": "US politics"
+    },
+    {
+      "speaker": "Dave McCormick",
+      "role": "U.S. Senator (PA), Senate Banking Committee",
+      "affiliation": "Republican Party",
+      "party_faction": "R-mainstream",
+      "group": "congress",
+      "subgroup": "senate",
+      "outlet": "Fox News (Chad Pergram), quoting Fox Business appearance",
+      "url": "https://foxnews.com/politics/reporters-notebook-nvidia-probe-ruffles-feathers-congress-subpoenas-lutnick",
+      "published_at": "2026-12-08T13:28:00-05:00",
+      "quote": "I want to get to the bottom of where any law is broken, was national security compromised.",
+      "context": "Said on Fox Business about the Nvidia/Lutnick probe, as Senate Banking subpoenaed Lutnick. Missed earlier item.",
+      "sentiment_score": -0.3,
+      "sentiment_label": "negative",
+      "stance": "mixed",
+      "themes": [
+        "congressional_oversight",
+        "national_security",
+        "lutnick_probe"
+      ],
+      "verification": "secondary_report",
+      "id": "21bb3a0feb0d",
+      "source_file": "roundup_dec11_reactions.md",
+      "batch": "roundup-dec11",
+      "is_new": false,
+      "group_family": "US politics"
+    },
+    {
+      "speaker": "Wes Moore",
+      "role": "Governor of Maryland",
+      "affiliation": "Democratic Party",
+      "party_faction": "D-mainstream",
+      "group": "governor",
+      "subgroup": "state_executive",
+      "outlet": "Axios (Herb Scribner), The Axios Show",
+      "url": "https://axios.com/2026/11/23/axios-show-moore-trump-nvidia",
+      "published_at": "2026-11-23T15:00:05-05:00",
+      "quote": "The president is not a board member of Nvidia. So, why he is involved in board dealings, I have no idea.",
+      "context": "Interview on The Axios Show on the day of the reinstatement. Headline: 'Troubling and problematic'. Also: 'It seems like it's rules for me, but not for thee.' Missed earlier item; no Moore records were on file.",
+      "sentiment_score": -0.7,
+      "sentiment_label": "negative",
+      "stance": "oppose",
+      "themes": [
+        "administration_role",
+        "favoritism",
+        "corporate_governance"
+      ],
+      "verification": "direct_source",
+      "id": "a0fa2d7d6735",
+      "source_file": "roundup_dec11_reactions.md",
+      "batch": "roundup-dec11",
+      "is_new": false,
+      "group_family": "US politics"
+    },
+    {
+      "speaker": "Wes Moore",
+      "role": "Governor of Maryland",
+      "affiliation": "Democratic Party",
+      "party_faction": "D-mainstream",
+      "group": "governor",
+      "subgroup": "state_executive",
+      "outlet": "Axios (Herb Scribner), The Axios Show",
+      "url": "https://axios.com/2026/11/23/axios-show-moore-trump-nvidia",
+      "published_at": "2026-11-23T15:00:05-05:00",
+      "quote": "You have the wealthy and the powerful and the well-connected that are now making decisions to reinstate,",
+      "context": "Same interview. He continues: 'where, frankly, if that was any of us, we would be held to a different type of standard.' He also says the return and stock surge 'highlights how problematic this entire thing is'.",
+      "sentiment_score": -0.7,
+      "sentiment_label": "negative",
+      "stance": "oppose",
+      "themes": [
+        "favoritism",
+        "inequality",
+        "accountability"
+      ],
+      "verification": "direct_source",
+      "id": "da0c5264164a",
+      "source_file": "roundup_dec11_reactions.md",
+      "batch": "roundup-dec11",
+      "is_new": false,
+      "group_family": "US politics"
+    },
+    {
+      "speaker": "NVIDIA Corporation (Form 10-Q)",
+      "role": "Issuer risk-factor disclosure",
+      "affiliation": "NVIDIA",
+      "party_faction": "n/a",
+      "group": "tech_industry",
+      "subgroup": "company_filing",
+      "outlet": "Yahoo Finance (Daniel Howley)",
+      "url": "https://finance.yahoo.com/technology/article/nvidia-lists-losing-jensen-huang-investigations-as-new-risk-factors-in-delayed-10-q-filing-224819578.html",
+      "published_at": "2026-12-10T04:26:00-05:00",
+      "quote": "The recent resignation and subsequent reinstatement of our chief executive officer have highlighted these risks...",
+      "context": "New key-person risk factor in the delayed 10-Q filed Dec 9. The 10-Q also lists multiple securities class actions and derivative suits, and the earlier material weakness (management 'failed to set an appropriate tone at the top'). The 10-Q itself was not opened on EDGAR.",
+      "sentiment_score": -0.2,
+      "sentiment_label": "negative",
+      "stance": "neutral",
+      "themes": [
+        "key_person_risk",
+        "10q",
+        "internal_controls",
+        "litigation"
+      ],
+      "verification": "secondary_report",
+      "id": "76ca430e027b",
+      "source_file": "roundup_dec11_reactions.md",
+      "batch": "roundup-dec11",
+      "is_new": false,
+      "group_family": "Tech industry"
     }
   ],
   "excluded": [
@@ -17990,6 +18208,62 @@
       "quote": "We are in a race for Super Intelligence, and Nvidia is (was!) perhaps the most important company in the world.",
       "url": "https://finance.yahoo.com/markets/article/nvidia-stock-poised-to-snap-4-day-losing-streak-as-trump-defends-company-chip-sector-rises-133924753.html",
       "reason": "out of scope: Trump's Dec 8 post backs Cruz but does not mention the reinstatement"
+    },
+    {
+      "id": "e99ffe233026",
+      "speaker": "Ted Mortonson",
+      "quote": "What I'm most worried about is, if you look at Nvidia's linkage to this circular finance, it's very dramatic",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html",
+      "reason": "out of scope: Mortonson's circular-finance comment does not refer to Huang or the reinstatement"
+    },
+    {
+      "id": "0019cb4764ff",
+      "speaker": "Rick Crawford",
+      "quote": "We look forward to hearing from Jensen Huang in HPSCI spaces that are cleared for classified discussions.",
+      "url": "https://theaiinsider.tech/2026/12/05/nvidia-ceo-jensen-huang-to-testify-at-classified-house-intelligence-hearing/",
+      "reason": "out of scope: Crawford's Dec 5 scheduling statement, not a reaction to the reinstatement"
+    },
+    {
+      "id": "bf001299f323",
+      "speaker": "Pat Fallon",
+      "quote": "I'm saddened by his answers. I don't think he should be CEO.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/jensen-huang-told-congress-affair-142104072.html",
+      "reason": "source rule: TNW says CNBC reported the Fallon quote first; we do not use CNBC copies"
+    },
+    {
+      "id": "cefa7d436c31",
+      "speaker": "Jim Himes",
+      "quote": "Our ability to protect our supply chains, especially in this critical area of chips, is about as leaky as it can get,",
+      "url": "https://thenextweb.com/news/jensen-huang-step-down-house-intelligence-fallon-gottheimer",
+      "reason": "out of scope as quoted: Himes on supply chains, not Huang or the reinstatement"
+    },
+    {
+      "id": "286c567e147f",
+      "speaker": "Howard Lutnick",
+      "quote": "You guys want a public hearing? I have nothing to hide. See you on the 17th!",
+      "url": "https://foxnews.com/politics/reporters-notebook-nvidia-probe-ruffles-feathers-congress-subpoenas-lutnick",
+      "reason": "out of scope: Lutnick's post is about his own subpoena"
+    },
+    {
+      "id": "18b050e95c0f",
+      "speaker": "Donald Trump",
+      "quote": "I don't know why they had to issue a subpoena because he said he was going to be there. I think it's somewhat insulting.",
+      "url": "https://foxnews.com/politics/reporters-notebook-nvidia-probe-ruffles-feathers-congress-subpoenas-lutnick",
+      "reason": "out of scope: Trump's line is about the Lutnick subpoena"
+    },
+    {
+      "id": "ee2a19a3ddc6",
+      "speaker": "Technosight (unsigned Substack)",
+      "quote": "The discount is about governance, and governance does not change what the business earns.",
+      "url": "https://technosight.substack.com/p/nvidias-late-10-q-the-numbers-held",
+      "reason": "weak source: unsigned Substack newsletter"
+    },
+    {
+      "id": "e6e4699f2c51",
+      "speaker": "Hsiao Hsi-huei",
+      "quote": "National security cannot rest on personal assurances",
+      "url": "https://www.taipeitimes.com/News/editorials/archives/2026/12/08/2003869059",
+      "reason": "out of scope: the Taipei Times op-ed does not mention the reinstatement"
     }
   ],
   "coverage_gaps": {

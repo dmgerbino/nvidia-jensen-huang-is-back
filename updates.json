@@ -103,5 +103,10 @@
     "at": "2026-12-11T10:45:30-05:00",
     "label": "Phone chart fixes, Dec 11",
     "note": "Chart E redesigned for phones: daily NVDA closes since the Nov 20 low, each day's quotes by stance, and a Nov 23 intraday inset. Charts A, B, F and the price-target chart now fit phone screens (labels above each row) instead of scrolling sideways. No data changed."
+  },
+  {
+    "at": "2026-12-11T18:07:58-05:00",
+    "label": "Dec 11 weekly roundup (final scheduled run)",
+    "note": "Final weekly roundup: NVDA closed Thu Dec 10 at $125.57, four cents above its Nov 20 close, after the 10-Q (material weaknesses, federal and state investigations) and Huang's closed House Intelligence session; Fri close $127.53 (provisional), week −8.1%. 8 new quotes (658 total, 350 voices), incl. Crenshaw, Warren, Khanna and Gov. Wes Moore. Weekly roundup with three trend charts added (data/weekly-roundup-dec11.md)."
   }
 ]

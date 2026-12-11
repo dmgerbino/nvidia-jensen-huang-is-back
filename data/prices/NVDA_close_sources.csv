@@ -74,3 +74,6 @@ date,close,sources,n_sources,status
 2026-12-04,138.81,Motley Fool; Gotrade,2,confirmed
 2026-12-07,130.87,Motley Fool; MarketScreener; TechFlow; Gotrade,4,confirmed
 2026-12-08,129.86,Motley Fool; Gotrade,2,confirmed
+2026-12-09,132.82,Gotrade (prior close on Dec 11 page); time.news,2,confirmed
+2026-12-10,125.57,Gotrade; Motley Fool; ceoeconomy,3,confirmed
+2026-12-11,127.53,"Investing.com quote page; Motley Fool page ticker (widgets, no closing article yet)",2,provisional

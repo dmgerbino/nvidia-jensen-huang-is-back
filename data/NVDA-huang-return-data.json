@@ -4,10 +4,10 @@
   "event": "CEO reinstatement (Jensen Huang)",
   "event_date": "2026-11-23",
   "release_url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
-  "generated_at": "2026-12-11T15:45:30+00:00",
-  "batch": "eod-dec08",
-  "thesis": "NVDA slips a fifth straight day while the market rebounds, 21.3% below its reinstatement-day close, as the 10-Q deadline arrives.",
-  "lede": "NVIDIA's board unanimously reinstated Jensen Huang as President, CEO and director on Nov 23, citing input from senior levels of the US government. NVDA closed Tuesday, Dec 8, at $129.86, down 0.8% for a fifth straight loss while the Nasdaq rose 0.8%; it is 21.3% below its Nov 23 close. Semafor reports NVIDIA aims to file its overdue 10-Q on Wed Dec 9, though some directors want more time. D.A. Davidson's Gil Luria said the reinstatement was \"not the positive development the market assumed initially.\" Sen. Ted Cruz defended Huang: \"I don't get why so many elected officials are eager to try to just destroy Jensen Huang and destroy Nvidia.\" In 650 verified quotes from 347 voices, opposition outnumbers support about two to one; Cruz is the only one of 63 congressional voices on record in support.",
+  "generated_at": "2026-12-11T23:07:34+00:00",
+  "batch": "roundup-dec11",
+  "thesis": "NVDA round-trips its reinstatement rally: Thursday's close was 4 cents above the Nov 20 low, after a 10-Q full of control failures and a closed House Intelligence session.",
+  "lede": "NVIDIA's board unanimously reinstated Jensen Huang as President, CEO and director on Nov 23, citing input from senior levels of the US government. This week NVIDIA filed its overdue 10-Q (Dec 9), which reports material weaknesses in internal controls and federal and state investigations, and Huang faced a closed House Intelligence session (Dec 10). NVDA closed Thursday at $125.57, four cents above its Nov 20 close, and Friday at $127.53 (provisional), down 8.1% for the week and 22.7% below Nov 23. Rep. Dan Crenshaw said after the session: \"I was hoping to come out of this and be less concerned, and I'm not less concerned.\" Sen. Elizabeth Warren called Huang \"Exhibit A for what happens when we let billionaire Big Tech CEOs set the rules and police themselves.\" In 658 verified quotes from 350 voices, opposition outnumbers support about two to one; Sen. Ted Cruz remains the only one of 64 congressional voices on record in support.",
   "takeaways": [
     {
       "big": "+31.5%",
@@ -15,24 +15,24 @@
       "note": "$165.05; about $950B added"
     },
     {
-      "big": "$129.86",
-      "label": "NVDA close, Tue Dec 8",
-      "note": "−0.8%; 21.3% below Nov 23"
+      "big": "$125.57",
+      "label": "NVDA close, Thu Dec 10",
+      "note": "4 cents above the Nov 20 close"
     },
     {
-      "big": "1 of 63",
+      "big": "1 of 64",
       "label": "Congressional voices in favor",
-      "note": "Sen. Ted Cruz; members, committees, joint letters"
+      "note": "Sen. Ted Cruz; members, committees, letters"
     },
     {
-      "big": "326 / 157",
+      "big": "331 / 157",
       "label": "Oppose vs support quotes",
-      "note": "Plus 96 mixed, 71 neutral"
+      "note": "Plus 98 mixed, 72 neutral"
     },
     {
-      "big": "347",
+      "big": "350",
       "label": "Named voices",
-      "note": "650 verified quotes, 18 batches"
+      "note": "658 verified quotes, 19 batches"
     }
   ],
   "market": {
@@ -1274,29 +1274,106 @@
           "Event risk: the Fed decision Wed Dec 9 and Huang's closed House Intelligence session Thu Dec 10 (committee release)"
         ],
         "date": "2026-12-08"
+      },
+      {
+        "date": "2026-12-09",
+        "label": "Wednesday, Dec 9 close",
+        "text": "$132.82, +$2.96 (+2.28%) (Gotrade, time.news). The Fed raised rates a quarter point to 4.00%–4.25%, and the chip index rose 3.3%. NVIDIA filed its delayed 10-Q after the close. Open, range and volume not found.",
+        "close": {
+          "price": 132.82,
+          "change_abs": 2.96,
+          "change_pct": 2.28
+        },
+        "indices": {
+          "Nasdaq": 0.16,
+          "S&P 500": 0.01,
+          "Dow": -0.01,
+          "Philadelphia Semiconductor": 3.29
+        },
+        "indices_note": "Nasdaq 24,063.38; SOX 9,228.14 (MarketScreener).",
+        "why": [
+          "The Fed's quarter-point hike to 4.00%–4.25% and a 3.3% chip-index rally",
+          "The 10-Q was filed after the close on its deadline day, with no restatement of past results"
+        ]
+      },
+      {
+        "date": "2026-12-10",
+        "label": "Thursday, Dec 10 close",
+        "text": "$125.57, −$7.25 (−5.46%); open $130.74, range $125.08–$132.89; about 263M shares (sources differ: 255.8M–268.8M) (Gotrade, Motley Fool, ceoeconomy). Four cents above the Nov 20 close: the whole reinstatement rally is gone. 23.9% below Nov 23.",
+        "close": {
+          "price": 125.57,
+          "change_abs": -7.25,
+          "change_pct": -5.46,
+          "open": 130.74,
+          "low": 125.08,
+          "high": 132.89,
+          "volume_m": 262.7
+        },
+        "indices": {
+          "Nasdaq": -3.03,
+          "S&P 500": -2.91,
+          "Dow": -3.13,
+          "Philadelphia Semiconductor": -4.69
+        },
+        "indices_note": "Nasdaq 23,334.34; SOX 8,794.95 (ceoeconomy; Nasdaq matches Motley Fool).",
+        "peers": {
+          "AMD": "−6.9%",
+          "AVGO": "+2.0%",
+          "TSM": "−5.0%",
+          "ARM": "−5.6%"
+        },
+        "why": [
+          "The 10-Q: material weaknesses in internal controls; SEC, Justice Department, Commerce and state investigations; export-control fines it calls \"reasonably possible\" and possibly \"material\"; Huang's base salary cut to $1 (Yahoo Finance)",
+          "Huang's closed House Intelligence session the same afternoon",
+          "A broad selloff: Nasdaq −3.0%, chip index −4.7%"
+        ]
+      },
+      {
+        "date": "2026-12-11",
+        "label": "Friday, Dec 11 close (provisional)",
+        "text": "$127.53, +$1.96 (+1.56%); open $125.35, range $123.88–$128.92 (a new 2026 low); 254.3M shares; after hours $128.16 (Investing.com and Motley Fool quote pages; to be confirmed against a closing article). Week −8.1% vs the Dec 4 close; 22.7% below Nov 23 and 1.6% above Nov 20.",
+        "close": {
+          "price": 127.53,
+          "change_abs": 1.96,
+          "change_pct": 1.56,
+          "open": 125.35,
+          "low": 123.88,
+          "high": 128.92,
+          "volume_m": 254.3
+        },
+        "indices": {
+          "Nasdaq": 1.09,
+          "S&P 500": 0.28,
+          "Dow": -0.31
+        },
+        "indices_note": "Nasdaq 23,587.96 (Yahoo, Motley Fool). SOX close not confirmed.",
+        "why": [
+          "Broadcom's results and raised AI guidance (+8.7%) lifted chips after NVDA touched a new 2026 low",
+          "Analyst targets reported by Yahoo: Citi $190, UBS $170, Baird $154, StoneX $200 (Buy kept), HSBC to Hold"
+        ]
       }
     ],
-    "later_days_note": "Argus cut its NVDA target to $175 (Buy) on Dec 8; Citi to $190 (Buy) on Dec 7. Credit: S&P Global CreditWatch Negative (Nov 25); no new rating actions. 10-Q not filed as of Dec 8 evening. A report that PwC may resign as auditor rests on one relayed social post and is unconfirmed.",
+    "later_days_note": "Targets this week (Yahoo, Dec 11): Citi $190, UBS $170, Baird $154, StoneX $200, Argus $175; HSBC cut to Hold. Credit: S&P CreditWatch Negative (Nov 25), no new rating actions found. 10-Q filed Dec 9: material weaknesses, prior internal-control conclusions (including PwC's) withdrawn, no restatement. No sign PwC has resigned.",
     "latest": {
-      "date": "2026-12-08",
-      "label": "Dec 8",
-      "close": 129.86,
-      "prior_close": 130.87,
-      "change_abs": -1.01,
-      "change_pct": -0.77,
-      "vs_event_pct": -21.32,
-      "vs_prior_event_pct": 3.45,
-      "open": 130.77,
-      "low": 128.75,
-      "high": 132.93,
-      "volume_m": 232.2,
-      "market_cap_b": 3136.1,
-      "pe_forward": 8.948370907352826,
-      "pe_trailing": 13.9449757030192,
-      "sma_50": 190.85,
-      "rsi_14": 31.6,
-      "sources": "Motley Fool; Gotrade",
-      "provisional": false
+      "date": "2026-12-11",
+      "label": "Dec 11",
+      "close": 127.53,
+      "prior_close": 125.57,
+      "change_abs": 1.96,
+      "change_pct": 1.56,
+      "vs_event_pct": -22.73,
+      "vs_prior_event_pct": 1.59,
+      "open": 125.35,
+      "low": 123.88,
+      "high": 128.92,
+      "volume_m": 254.3,
+      "market_cap_b": 3079.8,
+      "pe_forward": 8.787815661594838,
+      "pe_trailing": 13.694769377837966,
+      "sma_50": 184.84,
+      "rsi_14": 32.7,
+      "sources": "Investing.com quote page; Motley Fool page ticker (widgets, no closing article yet)",
+      "provisional": true
     },
     "closes": [
       [
@@ -1574,6 +1651,18 @@
       [
         "2026-12-08",
         129.86
+      ],
+      [
+        "2026-12-09",
+        132.82
+      ],
+      [
+        "2026-12-10",
+        125.57
+      ],
+      [
+        "2026-12-11",
+        127.53
       ]
     ],
     "precrisis": {
@@ -1615,12 +1704,12 @@
     "pct_below_record": -31.0
   },
   "sentiment": {
-    "total_quotes": 650,
+    "total_quotes": 658,
     "support": 157,
-    "oppose": 326,
-    "mixed": 96,
-    "neutral": 71,
-    "overall_mean": -0.212,
+    "oppose": 331,
+    "mixed": 98,
+    "neutral": 72,
+    "overall_mean": -0.216,
     "by_group": {
       "tech_media": {
         "family": "Media",
@@ -1659,14 +1748,14 @@
       },
       "tech_industry": {
         "family": "Tech industry",
-        "count": 23,
-        "unique_speakers": 16,
-        "mean_sentiment": 0.435,
+        "count": 24,
+        "unique_speakers": 17,
+        "mean_sentiment": 0.408,
         "stance_counts": {
           "support": 16,
           "mixed": 2,
           "oppose": 4,
-          "neutral": 1
+          "neutral": 2
         }
       },
       "news_media": {
@@ -1695,12 +1784,12 @@
       },
       "congress": {
         "family": "US politics",
-        "count": 166,
-        "unique_speakers": 63,
+        "count": 170,
+        "unique_speakers": 64,
         "mean_sentiment": -0.645,
         "stance_counts": {
-          "oppose": 152,
-          "mixed": 8,
+          "oppose": 155,
+          "mixed": 9,
           "neutral": 4,
           "support": 2
         }
@@ -1718,12 +1807,12 @@
       },
       "market_analyst": {
         "family": "Markets",
-        "count": 93,
+        "count": 94,
         "unique_speakers": 60,
-        "mean_sentiment": 0.106,
+        "mean_sentiment": 0.102,
         "stance_counts": {
           "support": 37,
-          "mixed": 25,
+          "mixed": 26,
           "neutral": 26,
           "oppose": 5
         }
@@ -1774,11 +1863,11 @@
       },
       "governor": {
         "family": "US politics",
-        "count": 6,
-        "unique_speakers": 5,
-        "mean_sentiment": -0.617,
+        "count": 8,
+        "unique_speakers": 6,
+        "mean_sentiment": -0.638,
         "stance_counts": {
-          "oppose": 6
+          "oppose": 8
         }
       },
       "civil_society": {
@@ -1839,7 +1928,7 @@
   "script_seed": [
     {
       "state": "tier-0",
-      "text": "NVDA slips a fifth straight day while the market rebounds, 21.3% below its reinstatement-day close, as the 10-Q deadline arrives."
+      "text": "NVDA round-trips its reinstatement rally: Thursday's close was 4 cents above the Nov 20 low, after a 10-Q full of control failures and a closed House Intelligence session."
     },
     {
       "state": "tier-1",
@@ -1855,7 +1944,7 @@
     },
     {
       "state": "tier-4",
-      "text": "157 vs 326: Quotes for vs. against. Net sentiment −0.21."
+      "text": "157 vs 331: Quotes for vs. against. Net sentiment −0.22."
     }
   ]
 }

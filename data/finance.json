@@ -1237,29 +1237,106 @@
         "Event risk: the Fed decision Wed Dec 9 and Huang's closed House Intelligence session Thu Dec 10 (committee release)"
       ],
       "date": "2026-12-08"
+    },
+    {
+      "date": "2026-12-09",
+      "label": "Wednesday, Dec 9 close",
+      "text": "$132.82, +$2.96 (+2.28%) (Gotrade, time.news). The Fed raised rates a quarter point to 4.00%–4.25%, and the chip index rose 3.3%. NVIDIA filed its delayed 10-Q after the close. Open, range and volume not found.",
+      "close": {
+        "price": 132.82,
+        "change_abs": 2.96,
+        "change_pct": 2.28
+      },
+      "indices": {
+        "Nasdaq": 0.16,
+        "S&P 500": 0.01,
+        "Dow": -0.01,
+        "Philadelphia Semiconductor": 3.29
+      },
+      "indices_note": "Nasdaq 24,063.38; SOX 9,228.14 (MarketScreener).",
+      "why": [
+        "The Fed's quarter-point hike to 4.00%–4.25% and a 3.3% chip-index rally",
+        "The 10-Q was filed after the close on its deadline day, with no restatement of past results"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "label": "Thursday, Dec 10 close",
+      "text": "$125.57, −$7.25 (−5.46%); open $130.74, range $125.08–$132.89; about 263M shares (sources differ: 255.8M–268.8M) (Gotrade, Motley Fool, ceoeconomy). Four cents above the Nov 20 close: the whole reinstatement rally is gone. 23.9% below Nov 23.",
+      "close": {
+        "price": 125.57,
+        "change_abs": -7.25,
+        "change_pct": -5.46,
+        "open": 130.74,
+        "low": 125.08,
+        "high": 132.89,
+        "volume_m": 262.7
+      },
+      "indices": {
+        "Nasdaq": -3.03,
+        "S&P 500": -2.91,
+        "Dow": -3.13,
+        "Philadelphia Semiconductor": -4.69
+      },
+      "indices_note": "Nasdaq 23,334.34; SOX 8,794.95 (ceoeconomy; Nasdaq matches Motley Fool).",
+      "peers": {
+        "AMD": "−6.9%",
+        "AVGO": "+2.0%",
+        "TSM": "−5.0%",
+        "ARM": "−5.6%"
+      },
+      "why": [
+        "The 10-Q: material weaknesses in internal controls; SEC, Justice Department, Commerce and state investigations; export-control fines it calls \"reasonably possible\" and possibly \"material\"; Huang's base salary cut to $1 (Yahoo Finance)",
+        "Huang's closed House Intelligence session the same afternoon",
+        "A broad selloff: Nasdaq −3.0%, chip index −4.7%"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "label": "Friday, Dec 11 close (provisional)",
+      "text": "$127.53, +$1.96 (+1.56%); open $125.35, range $123.88–$128.92 (a new 2026 low); 254.3M shares; after hours $128.16 (Investing.com and Motley Fool quote pages; to be confirmed against a closing article). Week −8.1% vs the Dec 4 close; 22.7% below Nov 23 and 1.6% above Nov 20.",
+      "close": {
+        "price": 127.53,
+        "change_abs": 1.96,
+        "change_pct": 1.56,
+        "open": 125.35,
+        "low": 123.88,
+        "high": 128.92,
+        "volume_m": 254.3
+      },
+      "indices": {
+        "Nasdaq": 1.09,
+        "S&P 500": 0.28,
+        "Dow": -0.31
+      },
+      "indices_note": "Nasdaq 23,587.96 (Yahoo, Motley Fool). SOX close not confirmed.",
+      "why": [
+        "Broadcom's results and raised AI guidance (+8.7%) lifted chips after NVDA touched a new 2026 low",
+        "Analyst targets reported by Yahoo: Citi $190, UBS $170, Baird $154, StoneX $200 (Buy kept), HSBC to Hold"
+      ]
     }
   ],
-  "later_days_note": "Argus cut its NVDA target to $175 (Buy) on Dec 8; Citi to $190 (Buy) on Dec 7. Credit: S&P Global CreditWatch Negative (Nov 25); no new rating actions. 10-Q not filed as of Dec 8 evening. A report that PwC may resign as auditor rests on one relayed social post and is unconfirmed.",
+  "later_days_note": "Targets this week (Yahoo, Dec 11): Citi $190, UBS $170, Baird $154, StoneX $200, Argus $175; HSBC cut to Hold. Credit: S&P CreditWatch Negative (Nov 25), no new rating actions found. 10-Q filed Dec 9: material weaknesses, prior internal-control conclusions (including PwC's) withdrawn, no restatement. No sign PwC has resigned.",
   "latest": {
-    "date": "2026-12-08",
-    "label": "Dec 8",
-    "close": 129.86,
-    "prior_close": 130.87,
-    "change_abs": -1.01,
-    "change_pct": -0.77,
-    "vs_event_pct": -21.32,
-    "vs_prior_event_pct": 3.45,
-    "open": 130.77,
-    "low": 128.75,
-    "high": 132.93,
-    "volume_m": 232.2,
-    "market_cap_b": 3136.1,
-    "pe_forward": 8.948370907352826,
-    "pe_trailing": 13.9449757030192,
-    "sma_50": 190.85,
-    "rsi_14": 31.6,
-    "sources": "Motley Fool; Gotrade",
-    "provisional": false
+    "date": "2026-12-11",
+    "label": "Dec 11",
+    "close": 127.53,
+    "prior_close": 125.57,
+    "change_abs": 1.96,
+    "change_pct": 1.56,
+    "vs_event_pct": -22.73,
+    "vs_prior_event_pct": 1.59,
+    "open": 125.35,
+    "low": 123.88,
+    "high": 128.92,
+    "volume_m": 254.3,
+    "market_cap_b": 3079.8,
+    "pe_forward": 8.787815661594838,
+    "pe_trailing": 13.694769377837966,
+    "sma_50": 184.84,
+    "rsi_14": 32.7,
+    "sources": "Investing.com quote page; Motley Fool page ticker (widgets, no closing article yet)",
+    "provisional": true
   },
   "closes": [
     [
@@ -1537,6 +1614,18 @@
     [
       "2026-12-08",
       129.86
+    ],
+    [
+      "2026-12-09",
+      132.82
+    ],
+    [
+      "2026-12-10",
+      125.57
+    ],
+    [
+      "2026-12-11",
+      127.53
     ]
   ],
   "precrisis": {
