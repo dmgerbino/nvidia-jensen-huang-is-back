@@ -1,0 +1,76 @@
+date,close,sources,n_sources,status
+2026-08-24,208.48,Original research; FinancialContent historical table,2,confirmed
+2026-08-25,213.05,Original research; FinancialContent historical table,2,confirmed
+2026-08-26,209.66,Original research; FinancialContent historical table,2,confirmed
+2026-08-27,227.98,Original research; FinancialContent historical table,2,confirmed
+2026-08-28,217.55,Original research; FinancialContent historical table,2,confirmed
+2026-08-31,220.78,Original research; FinancialContent historical table,2,confirmed
+2026-09-01,217.44,Original research; FinancialContent historical table,2,confirmed
+2026-09-02,224.41,Original research; FinancialContent historical table,2,confirmed
+2026-09-03,228.45,Original research; FinancialContent historical table,2,confirmed
+2026-09-04,230.36,Original research; FinancialContent historical table,2,confirmed
+2026-09-08,225.73,Original research; FinancialContent historical table,2,confirmed
+2026-09-09,223.67,Original research; FinancialContent historical table,2,confirmed
+2026-09-10,218.36,Original research; FinancialContent historical table,2,confirmed
+2026-09-11,218.29,Original research; FinancialContent historical table,2,confirmed
+2026-09-14,210.96,Original research; FinancialContent historical table,2,confirmed
+2026-09-15,212.17,Original research; FinancialContent historical table,2,confirmed
+2026-09-16,213.90,Original research; FinancialContent historical table,2,confirmed
+2026-09-17,219.34,Original research; FinancialContent historical table,2,confirmed
+2026-09-18,222.27,Original research; FinancialContent historical table,2,confirmed
+2026-09-21,227.38,Original research; FinancialContent historical table,2,confirmed
+2026-09-22,228.87,Original research; FinancialContent historical table,2,confirmed
+2026-09-23,225.51,Original research; FinancialContent historical table,2,confirmed
+2026-09-24,224.58,Original research; FinancialContent historical table,2,confirmed
+2026-09-25,225.07,Original research; FinancialContent historical table,2,confirmed
+2026-09-28,228.86,Original research; FinancialContent historical table,2,confirmed
+2026-09-29,227.21,Original research; FinancialContent historical table,2,confirmed
+2026-09-30,228.38,Original research; FinancialContent historical table,2,confirmed
+2026-10-01,230.86,Original research; FinancialContent historical table,2,confirmed
+2026-10-02,233.95,Original research; FinancialContent historical table,2,confirmed
+2026-10-05,238.90,Original research; FinancialContent historical table,2,confirmed
+2026-10-06,239.24,Original research; FinancialContent historical table,2,confirmed
+2026-10-07,237.47,Original research; FinancialContent historical table,2,confirmed
+2026-10-08,230.48,Original research; FinancialContent historical table,2,confirmed
+2026-10-09,229.28,Original research; FinancialContent historical table,2,confirmed
+2026-10-12,226.32,Original research; FinancialContent historical table,2,confirmed
+2026-10-13,228.52,Original research; FinancialContent historical table,2,confirmed
+2026-10-14,221.30,Original research; FinancialContent historical table,2,confirmed
+2026-10-15,217.23,Original research; FinancialContent historical table,2,confirmed
+2026-10-16,214.13,Original research; FinancialContent historical table,2,confirmed
+2026-10-19,217.09,Original research; FinancialContent historical table,2,confirmed
+2026-10-20,216.47,Original research; FinancialContent historical table,2,confirmed
+2026-10-21,221.97,Original research; FinancialContent historical table,2,confirmed
+2026-10-22,212.21,Original research; FinancialContent historical table,2,confirmed
+2026-10-23,210.96,Original research,1,single source
+2026-10-26,216.00,Original research,1,single source
+2026-10-27,217.94,Original research,1,single source
+2026-10-28,215.38,Original research,1,single source
+2026-10-29,213.66,Original research,1,single source
+2026-10-30,204.64,Original research,1,single source
+2026-11-02,202.06,Original research,1,single source
+2026-11-03,206.69,Original research,1,single source
+2026-11-04,200.13,Original research,1,single source
+2026-11-05,181.60,Original research,1,single source
+2026-11-06,186.64,Original research,1,single source
+2026-11-09,178.67,Original research,1,single source
+2026-11-10,168.89,Original research,1,single source
+2026-11-11,173.73,Original research,1,single source
+2026-11-12,166.19,Original research,1,single source
+2026-11-13,162.85,Original research,1,single source
+2026-11-16,156.14,Original research,1,single source
+2026-11-17,155.46,Original research; Gotrade,2,confirmed
+2026-11-18,150.96,Original research,1,single source
+2026-11-19,145.98,Original research,1,single source
+2026-11-20,125.53,Original research,1,single source
+2026-11-23,165.05,Motley Fool; FinanceFeeds; Kiplinger,3,confirmed
+2026-11-24,155.38,Motley Fool; Yahoo Finance; AP,3,confirmed
+2026-11-25,149.30,Yahoo Finance; Motley Fool; StockTitan; Public.com; Gotrade,5,confirmed
+2026-11-27,150.49,Yahoo Finance; StockTitan; Investing.com,3,confirmed
+2026-11-30,152.55,Yahoo Finance; FinanceFeeds; Kiplinger,3,confirmed
+2026-12-01,156.67,MarketScreener; Motley Fool; StockTitan; Gotrade,4,confirmed
+2026-12-02,151.72,MarketScreener; StockTitan; The Library,3,confirmed
+2026-12-03,150.57,Yahoo Finance; Motley Fool; Investing.com; Gotrade,4,confirmed
+2026-12-04,138.81,Motley Fool; Gotrade,2,confirmed
+2026-12-07,130.87,Motley Fool; MarketScreener; TechFlow; Gotrade,4,confirmed
+2026-12-08,129.86,Motley Fool; Gotrade,2,confirmed

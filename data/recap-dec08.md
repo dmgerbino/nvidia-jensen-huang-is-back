@@ -1,4 +1,4 @@
-# Wall Street cheers Huang's return; critics cry capture
+# NVDA has given back most of its Huang-return rally; critics still cry capture
 
 *End-of-day recap, Tue Dec 8, 2026, evening ET (last daily run). Source release: [NVIDIA, Nov 23, 2026](https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director).*
 
@@ -71,7 +71,7 @@ NVIDIA's board unanimously reinstated Jensen Huang as President, CEO and directo
   - Why: Citi (Atif Malik) kept Buy but cut its target to $190 from $240.
   - Why: A shareholder derivative suit (Jennis v. Huang, Delaware Chancery, filed Dec 4) says the board reinstated Huang before its own investigation was done.
   - Why: Reported review of certain controlled-product shipments in Taiwan; wider AI-spending doubts and a Micron downgrade (Motley Fool, Yahoo).
-- **Tuesday, Dec 8 close:** $129.86, −$1.01 (−0.77%), a fifth straight loss (Motley Fool, Reuters via Boursorama). Rose to $133.61 overnight on Semafor's report that the 10-Q could be filed Wed Dec 9, then faded; about $131.06 at midday (MarketBeat). Missed a broad tech rebound; 13.8% below the Dec 3 close and 21.3% below Nov 23. Day range and volume not found. Indexes: Nasdaq +0.84%, S&P 500 +0.48%, Dow +0.63%.
+- **Tuesday, Dec 8 close:** $129.86, −$1.01 (−0.77%), a fifth straight loss; open $130.77, range $128.75–$132.93; 232.2M shares (Gotrade, Motley Fool, Reuters via Boursorama). Rose to $133.61 overnight on Semafor's report that the 10-Q could be filed Wed Dec 9, then faded; about $131.06 at midday (MarketBeat). Missed a broad tech rebound; 13.8% below the Dec 3 close and 21.3% below Nov 23. Indexes: Nasdaq +0.84%, S&P 500 +0.48%, Dow +0.63%.
   - Peers: MSFT +4.0%, DELL +2.4%, AVGO +0.6%, CRWV −0.8%, AMZN +1.6%, GOOGL −1.4%, META +1.5%.
   - Why: Reuters columnist Jamie McGeever: investors were not convinced by Huang's testimony, with the export-control review and the Justice Department's Megaspeed charges hanging over the stock; he cites Polymarket odds of 55% that Huang leaves as CEO by end-2027.
   - Why: 10-Q timing: Semafor says the finance team aims to file Wed Dec 9 but some directors want more time, and Megaspeed revenue may be reclassified.

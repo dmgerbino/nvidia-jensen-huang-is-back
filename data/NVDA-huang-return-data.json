@@ -4,7 +4,7 @@
   "event": "CEO reinstatement (Jensen Huang)",
   "event_date": "2026-11-23",
   "release_url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
-  "generated_at": "2026-12-08T23:08:11+00:00",
+  "generated_at": "2026-12-11T14:52:26+00:00",
   "batch": "eod-dec08",
   "thesis": "NVDA slips a fifth straight day while the market rebounds, 21.3% below its reinstatement-day close, as the 10-Q deadline arrives.",
   "lede": "NVIDIA's board unanimously reinstated Jensen Huang as President, CEO and director on Nov 23, citing input from senior levels of the US government. NVDA closed Tuesday, Dec 8, at $129.86, down 0.8% for a fifth straight loss while the Nasdaq rose 0.8%; it is 21.3% below its Nov 23 close. Semafor reports NVIDIA aims to file its overdue 10-Q on Wed Dec 9, though some directors want more time. D.A. Davidson's Gil Luria said the reinstatement was \"not the positive development the market assumed initially.\" Sen. Ted Cruz defended Huang: \"I don't get why so many elected officials are eager to try to just destroy Jensen Huang and destroy Nvidia.\" In 650 verified quotes from 347 voices, opposition outnumbers support about two to one; Cruz is the only one of 63 congressional voices on record in support.",
@@ -1217,11 +1217,15 @@
       },
       {
         "label": "Tuesday, Dec 8 close",
-        "text": "$129.86, −$1.01 (−0.77%), a fifth straight loss (Motley Fool, Reuters via Boursorama). Rose to $133.61 overnight on Semafor's report that the 10-Q could be filed Wed Dec 9, then faded; about $131.06 at midday (MarketBeat). Missed a broad tech rebound; 13.8% below the Dec 3 close and 21.3% below Nov 23. Day range and volume not found.",
+        "text": "$129.86, −$1.01 (−0.77%), a fifth straight loss; open $130.77, range $128.75–$132.93; 232.2M shares (Gotrade, Motley Fool, Reuters via Boursorama). Rose to $133.61 overnight on Semafor's report that the 10-Q could be filed Wed Dec 9, then faded; about $131.06 at midday (MarketBeat). Missed a broad tech rebound; 13.8% below the Dec 3 close and 21.3% below Nov 23.",
         "close": {
           "price": 129.86,
           "change_abs": -1.01,
-          "change_pct": -0.77
+          "change_pct": -0.77,
+          "open": 130.77,
+          "low": 128.75,
+          "high": 132.93,
+          "volume_m": 232.2
         },
         "points": [
           {
@@ -1268,10 +1272,32 @@
           "10-Q timing: Semafor says the finance team aims to file Wed Dec 9 but some directors want more time, and Megaspeed revenue may be reclassified",
           "Argus kept Buy but cut its target to $175 from $220 (MarketBeat)",
           "Event risk: the Fed decision Wed Dec 9 and Huang's closed House Intelligence session Thu Dec 10 (committee release)"
-        ]
+        ],
+        "date": "2026-12-08"
       }
     ],
-    "later_days_note": "Argus cut its NVDA target to $175 (Buy) on Dec 8; Citi to $190 (Buy) on Dec 7. Credit: S&P Global CreditWatch Negative (Nov 25); no new rating actions. 10-Q not filed as of Dec 8 evening. A report that PwC may resign as auditor rests on one relayed social post and is unconfirmed."
+    "later_days_note": "Argus cut its NVDA target to $175 (Buy) on Dec 8; Citi to $190 (Buy) on Dec 7. Credit: S&P Global CreditWatch Negative (Nov 25); no new rating actions. 10-Q not filed as of Dec 8 evening. A report that PwC may resign as auditor rests on one relayed social post and is unconfirmed.",
+    "latest": {
+      "date": "2026-12-08",
+      "label": "Dec 8",
+      "close": 129.86,
+      "prior_close": 130.87,
+      "change_abs": -1.01,
+      "change_pct": -0.77,
+      "vs_event_pct": -21.32,
+      "vs_prior_event_pct": 3.45,
+      "open": 130.77,
+      "low": 128.75,
+      "high": 132.93,
+      "volume_m": 232.2,
+      "market_cap_b": 3136.1,
+      "pe_forward": 8.948370907352826,
+      "pe_trailing": 13.9449757030192,
+      "sma_50": 190.85,
+      "rsi_14": 31.6,
+      "sources": "Motley Fool; Gotrade",
+      "provisional": false
+    }
   },
   "computed": {
     "recovered_pct_of_slide": 82.0,

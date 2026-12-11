@@ -138,7 +138,26 @@ def build_page():
     og.card_png(site)
 
 
+def price_check(src, note):
+    """Approved Dec 11: refuse to publish when a price in the note or update log is wrong (e.g. a shell-eaten '$1')."""
+    sys.path.insert(0, os.path.join(src, "scripts"))
+    import prices
+    known = prices.known_prices(json.load(open(os.path.join(src, "finance.json"))), json.load(open(os.path.join(src, "price_points.json"))))
+    errs = []
+    prices.check_text("this --note", note, known, errs)
+    for u in (jload("updates.json") if os.path.exists(os.path.join(ROOT, "updates.json")) else []):
+        prices.check_text(f"update log '{u['label']}'", u.get("note"), known, errs)
+    errs += prices.validate()
+    if errs:
+        sys.exit("PRICE CHECK FAILED, nothing published:\n  " + "\n  ".join(errs))
+
+
 def cmd_update(a):
+    if a.note_file:
+        a.note = open(a.note_file, encoding="utf-8").read().strip()
+    if not a.note:
+        sys.exit("--note or --note-file is required")
+    price_check(a.src, a.note)
     for s, d in COPY:
         sp = os.path.join(a.src, s)
         if not os.path.exists(sp):
@@ -174,7 +193,8 @@ def main():
     u = sub.add_parser("update")
     u.add_argument("--src", required=True)
     u.add_argument("--label", required=True)
-    u.add_argument("--note", required=True)
+    u.add_argument("--note", help="Use single quotes, or --note-file: in double quotes the shell turns $129.86 into 29.86")
+    u.add_argument("--note-file", help="Read the update-log note from this file (safest for notes with $ prices)")
     u.add_argument("--at", help="ISO time of the update; defaults to now")
     u.add_argument("--next", help='Next scheduled update, e.g. "4 PM ET refresh"; "" clears it')
     sub.add_parser("build")

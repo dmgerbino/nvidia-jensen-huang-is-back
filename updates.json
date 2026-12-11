@@ -37,7 +37,7 @@
   {
     "at": "2026-11-25T13:08:54-05:00",
     "label": "Nov 25 midday",
-    "note": "Wed 1 PM ET refresh: 33 new quotes (390 total, 237 voices), incl. Sen. Booker's letter to the board and Taiwan street reaction; NVDA 44.21 (−7.2%) at 12:36 PM ET after −5.9% Tuesday."
+    "note": "Wed 1 PM ET refresh: 33 new quotes (390 total, 237 voices), incl. Sen. Booker's letter to the board and Taiwan street reaction; NVDA $144.21 (−7.2%) at 12:36 PM ET after −5.9% Tuesday."
   },
   {
     "at": "2026-11-25T18:08:06-05:00",
@@ -87,6 +87,11 @@
   {
     "at": "2026-12-08T18:08:24-05:00",
     "label": "Dec 8 end of day",
-    "note": "NVDA 29.86 (−0.8%), fifth straight loss as the Nasdaq rebounds; 650 quotes from 347 voices. Last daily run."
+    "note": "NVDA $129.86 (−0.8%), fifth straight loss as the Nasdaq rebounds; 650 quotes from 347 voices. Last daily run."
+  },
+  {
+    "at": "2026-12-11T09:52:40-05:00",
+    "label": "Price and chart fixes, Dec 11",
+    "note": "Fixes: the NVDA price tile, market cap, P/E, 50-day average and RSI now use the latest close ($129.86, Dec 8) instead of Nov 23; corrected two update-log entries that showed 29.86 and 44.21 instead of $129.86 and $144.21; added Dec 8's range and volume; Chart D redrawn by day so it reads on phones; a price check now blocks publishing on any mismatch."
   }
 ]
