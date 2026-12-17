@@ -13,4 +13,8 @@ date,nasdaq,sox,note
 2026-12-08,24026.10,8933.82,AP-reconciled Nasdaq; SOX TechFlow and MarketScreener
 2026-12-09,24063.38,9228.14,MarketScreener
 2026-12-10,23334.34,8794.95,ceoeconomy; Nasdaq matches Motley Fool
-2026-12-11,23587.96,,Yahoo and Motley Fool; SOX close not confirmed
+2026-12-11,23587.96,9167.83,Yahoo and Motley Fool; SOX worked back from TechFlow Dec 14 close and change
+2026-12-14,23308.75,8886.08,TechFlow
+2026-12-15,23106.43,8840.19,Worked back from TechFlow Dec 16 closes and changes; Nasdaq matches Motley Fool
+2026-12-16,23448.50,9369.93,TechFlow
+2026-12-17,24420.18,,Motley Fool; SOX close not found

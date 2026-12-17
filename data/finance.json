@@ -1293,8 +1293,8 @@
     },
     {
       "date": "2026-12-11",
-      "label": "Friday, Dec 11 close (provisional)",
-      "text": "$127.53, +$1.96 (+1.56%); open $125.35, range $123.88–$128.92 (a new 2026 low); 254.3M shares; after hours $128.16 (Investing.com and Motley Fool quote pages; to be confirmed against a closing article). Week −8.1% vs the Dec 4 close; 22.7% below Nov 23 and 1.6% above Nov 20.",
+      "label": "Friday, Dec 11 close",
+      "text": "$127.53, +$1.96 (+1.56%); open $125.35, range $123.88–$128.92 (a new 2026 low at the time); about 274M shares (Gotrade closing report; Investing.com and Motley Fool agree on the close, volume sources differ: 254.3M–273.7M). Week −8.1% vs the Dec 4 close; 22.7% below Nov 23 and 1.6% above Nov 20.",
       "close": {
         "price": 127.53,
         "change_abs": 1.96,
@@ -1302,41 +1302,136 @@
         "open": 125.35,
         "low": 123.88,
         "high": 128.92,
-        "volume_m": 254.3
+        "volume_m": 273.7
       },
       "indices": {
         "Nasdaq": 1.09,
         "S&P 500": 0.28,
-        "Dow": -0.31
+        "Dow": -0.31,
+        "Philadelphia Semiconductor": 3.3
       },
-      "indices_note": "Nasdaq 23,587.96 (Yahoo, Motley Fool). SOX close not confirmed.",
+      "indices_note": "Nasdaq 23,587.96 (Yahoo, Motley Fool). SOX 9,167.83, worked back from TechFlow's Dec 14 close and change.",
       "why": [
         "Broadcom's results and raised AI guidance (+8.7%) lifted chips after NVDA touched a new 2026 low",
         "Analyst targets reported by Yahoo: Citi $190, UBS $170, Baird $154, StoneX $200 (Buy kept), HSBC to Hold"
       ]
+    },
+    {
+      "date": "2026-12-14",
+      "label": "Monday, Dec 14 close",
+      "text": "$123.62, −$3.91 (−3.07%); open $127.31, range $123.54–$129.67; 212.9M shares (Gotrade, TechFlow, IBT via Yahoo). Below the Nov 20 close for the first time: the lowest close since May 2025 at the time.",
+      "close": {
+        "price": 123.62,
+        "change_abs": -3.91,
+        "change_pct": -3.07,
+        "open": 127.31,
+        "low": 123.54,
+        "high": 129.67,
+        "volume_m": 212.9
+      },
+      "indices": {
+        "Nasdaq": -1.18,
+        "S&P 500": -1.15,
+        "Dow": -1.01,
+        "Philadelphia Semiconductor": -3.07
+      },
+      "indices_note": "Nasdaq 23,308.75; SOX 8,886.08 (TechFlow).",
+      "why": [
+        "Bank of America cut its target to $180 from $280, keeping Buy (IBT via Yahoo)",
+        "A broad tech selloff; the chip index fell 3.1%"
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "label": "Tuesday, Dec 15 close",
+      "text": "$119.22, −$4.40 (−3.56%); open $123.15, range $119.11–$123.56; about 293M shares (Cryptonomist, Coinotag; Yahoo's Dec 16 change implies the same prior close. Motley Fool and PrimeXBT give $119.18, −3.59%). The lowest close since May 2025, 5.0% below Nov 20 and 50.2% below the Oct 6 peak.",
+      "close": {
+        "price": 119.22,
+        "change_abs": -4.4,
+        "change_pct": -3.56,
+        "open": 123.15,
+        "low": 119.11,
+        "high": 123.56,
+        "volume_m": 293.4
+      },
+      "indices": {
+        "Nasdaq": -0.87,
+        "S&P 500": -1.29,
+        "Philadelphia Semiconductor": -0.52
+      },
+      "indices_note": "Nasdaq 23,106.43; SOX 8,840.19 (worked back from TechFlow's Dec 16 closes and changes; Nasdaq matches Motley Fool's 23,106).",
+      "why": [
+        "A Reuters report that NVIDIA paused shipments of several AI chips to Chinese customers (via Motley Fool)",
+        "Worries about AI spending and financing; Rep. Maxine Waters asked the SEC to look into Trump's role in Huang's return (IBT via Yahoo)"
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "label": "Wednesday, Dec 16 close",
+      "text": "$123.28, +$4.06 (+3.41%); open $121.57, range $118.25–$124.44; 311.5M shares (Gotrade, Yahoo, Motley Fool).",
+      "close": {
+        "price": 123.28,
+        "change_abs": 4.06,
+        "change_pct": 3.41,
+        "open": 121.57,
+        "low": 118.25,
+        "high": 124.44,
+        "volume_m": 311.5
+      },
+      "indices": {
+        "Nasdaq": 1.48,
+        "S&P 500": 1.17,
+        "Dow": 0.43,
+        "Philadelphia Semiconductor": 5.99
+      },
+      "indices_note": "Nasdaq 23,448.50; SOX 9,369.93 (TechFlow).",
+      "why": [
+        "A Beijing readout on expanded US chip exports after the Trump–Xi G20 meeting (Motley Fool, Gotrade)",
+        "Chip index +6.0%"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "label": "Thursday, Dec 17 close (Lutnick hearing)",
+      "text": "$137.77, +$14.49 (+11.75%), about $350B of market value added (Motley Fool; Reuters via Investing.com). The best day since the Nov 23 reinstatement. 16.5% below Nov 23, 9.7% above Nov 20, 42.4% below the Oct 6 peak; +8.0% vs the Dec 11 close. Open, range and volume not found.",
+      "close": {
+        "price": 137.77,
+        "change_abs": 14.49,
+        "change_pct": 11.75
+      },
+      "indices": {
+        "Nasdaq": 4.14,
+        "S&P 500": 3.19,
+        "Dow": 2.21
+      },
+      "indices_note": "Nasdaq 24,420.18; S&P 500 7,196.84; Dow 48,974.59 (Motley Fool; Reuters via Investing.com). SOX close not found.",
+      "why": [
+        "Lutnick's Senate Banking testimony was read as no smoking gun: he said he knew of no way Huang put national security at risk, while calling his conduct worthy of investigation",
+        "A broad tech rally ahead of Micron's results; Nasdaq +4.1%"
+      ]
     }
   ],
-  "later_days_note": "Targets this week (Yahoo, Dec 11): Citi $190, UBS $170, Baird $154, StoneX $200, Argus $175; HSBC cut to Hold. Credit: S&P CreditWatch Negative (Nov 25), no new rating actions found. 10-Q filed Dec 9: material weaknesses, prior internal-control conclusions (including PwC's) withdrawn, no restatement. No sign PwC has resigned.",
+  "later_days_note": "Targets (Yahoo/IBT, Dec 11–15): BofA $180 (from $280), Citi $190, UBS $170, Baird $154, StoneX $200, Argus $175; HSBC Hold. Credit: S&P CreditWatch Negative (Nov 25), no new action found. 10-Q filed Dec 9: material weaknesses, prior internal-control conclusions (including PwC's) withdrawn, no restatement.",
   "latest": {
-    "date": "2026-12-11",
-    "label": "Dec 11",
-    "close": 127.53,
-    "prior_close": 125.57,
-    "change_abs": 1.96,
-    "change_pct": 1.56,
-    "vs_event_pct": -22.73,
-    "vs_prior_event_pct": 1.59,
-    "open": 125.35,
-    "low": 123.88,
-    "high": 128.92,
-    "volume_m": 254.3,
-    "market_cap_b": 3079.8,
-    "pe_forward": 8.787815661594838,
-    "pe_trailing": 13.694769377837966,
-    "sma_50": 184.84,
-    "rsi_14": 32.7,
-    "sources": "Investing.com quote page; Motley Fool page ticker (widgets, no closing article yet)",
-    "provisional": true
+    "date": "2026-12-17",
+    "label": "Dec 17",
+    "close": 137.77,
+    "prior_close": 123.28,
+    "change_abs": 14.49,
+    "change_pct": 11.75,
+    "vs_event_pct": -16.53,
+    "vs_prior_event_pct": 9.75,
+    "open": null,
+    "low": null,
+    "high": null,
+    "volume_m": null,
+    "market_cap_b": 3327.1,
+    "pe_forward": 9.493431848960409,
+    "pe_trailing": 14.794388592368358,
+    "sma_50": 175.92,
+    "rsi_14": 43.9,
+    "sources": "Motley Fool; Reuters via Investing.com",
+    "provisional": false
   },
   "closes": [
     [
@@ -1626,6 +1721,22 @@
     [
       "2026-12-11",
       127.53
+    ],
+    [
+      "2026-12-14",
+      123.62
+    ],
+    [
+      "2026-12-15",
+      119.22
+    ],
+    [
+      "2026-12-16",
+      123.28
+    ],
+    [
+      "2026-12-17",
+      137.77
     ]
   ],
   "precrisis": {

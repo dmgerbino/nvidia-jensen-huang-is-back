@@ -76,4 +76,8 @@ date,close,sources,n_sources,status
 2026-12-08,129.86,Motley Fool; Gotrade,2,confirmed
 2026-12-09,132.82,Gotrade (prior close on Dec 11 page); time.news,2,confirmed
 2026-12-10,125.57,Gotrade; Motley Fool; ceoeconomy,3,confirmed
-2026-12-11,127.53,"Investing.com quote page; Motley Fool page ticker (widgets, no closing article yet)",2,provisional
+2026-12-11,127.53,Gotrade closing report (Dec 14); Investing.com; Motley Fool,3,confirmed
+2026-12-14,123.62,Gotrade; TechFlow; IBT via Yahoo,3,confirmed
+2026-12-15,119.22,Cryptonomist; Coinotag; Yahoo Dec 16 prior-close change (Motley Fool and PrimeXBT: 119.18),3,confirmed
+2026-12-16,123.28,Gotrade; Yahoo; Motley Fool,3,confirmed
+2026-12-17,137.77,Motley Fool; Reuters via Investing.com,2,confirmed
