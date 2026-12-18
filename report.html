@@ -63,6 +63,14 @@ th,td{text-align:left;padding:8px;border-bottom:1px solid var(--border);vertical
 td.n{font-variant-numeric:tabular-nums;white-space:nowrap}
 details summary{cursor:pointer;font-weight:600}
 .tablewrap{overflow-x:auto}
+.hear{display:grid;gap:16px}
+.hr{border-top:1px solid var(--border);padding-top:16px}.hr:first-child{border-top:0;padding-top:0}
+.hr h3{font-size:1rem;margin:0 0 4px}.hr .m{font-size:.875rem;color:var(--muted);margin:0 0 4px}
+.hr .d{font-family:"Source Serif 4",Georgia,serif;margin:0 0 4px}
+.badge{display:inline-block;font-size:.75rem;font-weight:600;border:1px solid var(--border);border-radius:12px;padding:2px 8px;margin-right:8px;color:var(--text)}
+.badge.hot{border-color:var(--accent);color:var(--accent)}
+.wl{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;font-size:.875rem}
+.wl ul{margin:8px 0 0;padding-left:20px}.wl li{margin:0 0 4px}
 @media (max-width:600px){.card{padding:16px}}
 </style>
 </head>
@@ -111,6 +119,10 @@ details summary{cursor:pointer;font-weight:600}
 <section class="card"><ul class="list" id="eco"></ul></section>
 <h2 class="sec">Risks and open questions</h2>
 <section class="card"><ul class="list" id="risks"></ul></section>
+<h2 class="sec">Congressional hearings</h2>
+<section class="card" id="hearings"><h2>Who Congress wants to hear from next</h2><p class="sub" id="hearSub"></p><div class="hear" id="hearUp"></div>
+<details style="margin-top:24px"><summary>Already held</summary><div class="tablewrap"><table id="hearHeld"></table></div></details>
+<details style="margin-top:16px"><summary>Committees we check before each update</summary><div class="wl" id="hearWL"></div></details></section>
 <h2 class="sec">What to watch</h2>
 <section class="card"><ul class="list" id="watch"></ul></section>
 <h2 class="sec">What the data doesn't show</h2>
@@ -20552,6 +20564,135 @@ const TXT = {
     ]
   }
 };
+const HEAR = {
+  "as_of": "2026-12-18",
+  "note": "Congressional hearings, interviews and testimony requests about NVIDIA, Jensen Huang's reinstatement, or AI chip exports to China. Added Dec 18 at David's request. Each scheduled update checks the committee calendars below and the news, then edits this file. status: requested | agreed | scheduled | held | written | declined | subpoenaed.",
+  "upcoming": [
+    {
+      "who": "Harvey Jones (board chair), Suzanne Nora Johnson, John Dabiri, Stephen Neal (export-controls oversight committee)",
+      "org": "NVIDIA board",
+      "committee": "Senate Banking",
+      "format": "Public hearing",
+      "status": "requested",
+      "when": "January, before Jan 29",
+      "deadline": "Reply due Dec 31",
+      "detail": "Scott and Warren say they will use subpoenas if the directors decline. Warren chairs the committee from January.",
+      "sources": [
+        {"name": "TechCrunch, Dec 17", "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/"},
+        {"name": "Roll Call, Dec 17", "url": "http://www.rollcall.com/2026/12/17/additional-nvidia-commerce-officials-summoned-for-hearings"},
+        {"name": "Tom's Hardware, Dec 18", "url": "https://www.tomshardware.com/tech-industry/policy/senate-summons-nvidia-board-members-and-general-counsel-in-chip-smuggling-probe-bis-boss-jeffrey-kessler-also-called-to-give-testimony"}
+      ]
+    },
+    {
+      "who": "Tim Teter (general counsel)",
+      "org": "NVIDIA",
+      "committee": "Senate Banking",
+      "format": "Hearing (public or closed not stated)",
+      "status": "requested",
+      "when": "January, before Jan 29",
+      "deadline": "Reply due Dec 31",
+      "detail": "Teter already sat for a closed House interview on Dec 2; his account was read as contradicting Huang's.",
+      "sources": [
+        {"name": "Roll Call, Dec 17", "url": "http://www.rollcall.com/2026/12/17/additional-nvidia-commerce-officials-summoned-for-hearings"}
+      ]
+    },
+    {
+      "who": "Tench Coxe, Dawn Hudson, Melissa Lora, Brooke Seawell, Aarti Shah, Mark Stevens (other directors)",
+      "org": "NVIDIA board",
+      "committee": "Senate Banking",
+      "format": "Transcribed interviews with staff (closed)",
+      "status": "requested",
+      "when": "January, before Jan 29",
+      "deadline": "Reply due Dec 31",
+      "detail": "Letter sent to NVIDIA's outside counsel.",
+      "sources": [
+        {"name": "TechCrunch, Dec 17", "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/"}
+      ]
+    },
+    {
+      "who": "Jeffrey Kessler (Under Secretary for Industry and Security)",
+      "org": "Commerce Department (BIS)",
+      "committee": "Senate Banking",
+      "format": "Testimony",
+      "status": "agreed",
+      "when": "January, before Jan 29",
+      "deadline": "",
+      "detail": "Reported to have agreed to appear voluntarily; senators warned him not to change his mind.",
+      "sources": [
+        {"name": "Roll Call, Dec 17", "url": "http://www.rollcall.com/2026/12/17/additional-nvidia-commerce-officials-summoned-for-hearings"}
+      ]
+    },
+    {
+      "who": "Howard Lutnick (Commerce Secretary)",
+      "org": "Commerce Department",
+      "committee": "Senate Banking",
+      "format": "Written answers to follow-up questions",
+      "status": "written",
+      "when": "Noon, Dec 24",
+      "deadline": "Noon, Dec 24",
+      "detail": "Follow-up to his Dec 17 public testimony.",
+      "sources": [
+        {"name": "Tom's Hardware, Dec 18", "url": "https://www.tomshardware.com/tech-industry/policy/senate-summons-nvidia-board-members-and-general-counsel-in-chip-smuggling-probe-bis-boss-jeffrey-kessler-also-called-to-give-testimony"}
+      ]
+    },
+    {
+      "who": "Marco Rubio (State), Scott Bessent (Treasury), Jamieson Greer (USTR)",
+      "org": "Trump administration",
+      "committee": "Senate Banking, Foreign Relations, Intelligence (talked about, no request yet)",
+      "format": "Testimony",
+      "status": "talked about",
+      "when": "Not set",
+      "deadline": "",
+      "detail": "Coons (incoming Foreign Relations chair) wants Rubio under oath; Warner (incoming Intelligence chair) says Congress must hear from Rubio and Greer; Scott wants Bessent and Greer at Banking. Rubio said he expects to testify.",
+      "sources": [
+        {"name": "Bloomberg Government, Dec 17", "url": "https://news.bgov.com/bloomberg-government-news/senators-target-rubio-bessent-greer-as-nvidia-scandal-grows"}
+      ]
+    },
+    {
+      "who": "More NVIDIA hearings, people not named",
+      "org": "NVIDIA",
+      "committee": "House (Meeks; Foreign Affairs and China Select ran the earlier interviews)",
+      "format": "Public hearing wanted after the closed interviews",
+      "status": "talked about",
+      "when": "2027, not set",
+      "deadline": "",
+      "detail": "Meeks says the new Congress will hold more NVIDIA hearings and compare Teter's and Huang's testimony.",
+      "sources": [
+        {"name": "Seeking Alpha, Dec 2", "url": "https://seekingalpha.com/news/4678700-meeks-says-congress-to-hold-more-nvidia-hearings-in-2027?feed_item_type=news"}
+      ]
+    }
+  ],
+  "held": [
+    {"date": "2026-12-01", "who": "Jensen Huang", "committee": "House Foreign Affairs + Select Committee on the CCP", "format": "Closed transcribed interview, under oath (nearly 12 hours)", "sources": [{"name": "NPR, Dec 4", "url": "https://www.npr.org/2026/12/04/nx-s1-6066030/jensen-huang-nvidia-house-testimony"}]},
+    {"date": "2026-12-02", "who": "Tim Teter (NVIDIA general counsel)", "committee": "House Foreign Affairs + Select Committee on the CCP", "format": "Closed transcribed interview; transcript released Dec 7", "sources": [{"name": "House China Committee", "url": "https://chinaselectcommittee.house.gov/media/press-releases/chairmen-moolenaar-and-mast-release-complete-transcript-of-nvidia-general-counsel-tim-teter-s-transcribed-interview"}]},
+    {"date": "2026-12-03", "who": "Jensen Huang", "committee": "Senate Banking", "format": "Public hearing", "sources": [{"name": "Motley Fool, Dec 18", "url": "https://www.fool.com/investing/2026/12/18/nvidia-ceo-jensen-huang-congressional-hearings-december-what-investors-should-know/"}]},
+    {"date": "2026-12-10", "who": "Jensen Huang", "committee": "House Intelligence", "format": "Closed classified session", "sources": [{"name": "ABC News", "url": "https://abcnews.com/Politics/nvidia-ceo-jensen-huang-returning-house-classified-hearing/story?id=138757435"}]},
+    {"date": "2026-12-17", "who": "Howard Lutnick (Commerce Secretary)", "committee": "Senate Banking", "format": "Public hearing, after a Dec 3 subpoena vote", "sources": [{"name": "PBS NewsHour", "url": "https://www.pbs.org/newshour/politics/watch-live-lutnick-faces-senate-questioning-on-oversight-of-nvidia-chip-exports-to-china"}]}
+  ],
+  "watchlist": {
+    "senate": [
+      {"committee": "Banking, Housing and Urban Affairs", "why": "Leads the NVIDIA probe; oversees BIS export controls", "url": "https://www.banking.senate.gov/hearings"},
+      {"committee": "Foreign Relations", "why": "Coons wants Rubio under oath", "url": "https://www.foreign.senate.gov/hearings"},
+      {"committee": "Intelligence", "why": "Warner wants Rubio and Greer", "url": "https://www.intelligence.senate.gov/hearings"},
+      {"committee": "Commerce, Science and Transportation", "why": "Chips and tech policy", "url": "https://www.commerce.senate.gov/hearings"},
+      {"committee": "Judiciary", "why": "DOJ side of the chip-smuggling case", "url": "https://www.judiciary.senate.gov/committee-activity/hearings"}
+    ],
+    "house": [
+      {"committee": "Foreign Affairs", "why": "Export controls; ran the Huang and Teter interviews", "url": "https://foreignaffairs.house.gov/hearings"},
+      {"committee": "Select Committee on the CCP", "why": "Co-ran the interviews; released the Teter transcript", "url": "https://chinaselectcommittee.house.gov/"},
+      {"committee": "Intelligence", "why": "Held Huang's classified session", "url": "https://intelligence.house.gov/"},
+      {"committee": "Energy and Commerce", "why": "Chips and AI policy", "url": "https://energycommerce.house.gov/"},
+      {"committee": "Oversight", "why": "Administration conduct", "url": "https://oversight.house.gov/"}
+    ],
+    "calendars": [
+      {"name": "Congress.gov committee schedule", "url": "https://www.congress.gov/committee-schedule"},
+      {"name": "House committee repository", "url": "https://docs.house.gov/Committee/Calendar/ByWeek.aspx"},
+      {"name": "Senate hearings and meetings", "url": "https://www.senate.gov/committees/hearings_meetings.htm"}
+    ],
+    "search_terms": ["Nvidia testify", "Nvidia subpoena", "Nvidia hearing", "chip export hearing", "export controls hearing", "Bureau of Industry and Security hearing", "Kessler testify", "Teter testify", "Harvey Jones Nvidia Senate"]
+  }
+}
+;
 const R = DATA.reactions;
 const GL = {news_media:"News media",tech_media:"Tech media",tech_industry:"Tech industry",administration:"Trump administration",congress:"Congress",governor:"Governors",political_media:"Political media",political_org:"Political orgs",market_analyst:"Market analysts",investor:"Investors",ecosystem_commentary:"AI ecosystem commentary",governance_expert:"Governance experts",natsec_expert:"National security experts",civil_society:"Civil society",anti_ai_activist:"Anti-AI activists",social_public:"Public social posts",world_leader:"World leaders",foreign_state_media:"Foreign state media"};
 const label = g => GL[g] || g;
@@ -20868,7 +21009,18 @@ function fund(){
   document.getElementById("fundBody").innerHTML=h;
 }
 
-function render(){text();tilesFin();chartG();chartH();preCrisis();fund();chartA();chartB();chartC();chartD();chartE();chartF();table();}
+function hearings(){
+  if(!HEAR||!HEAR.upcoming){document.getElementById("hearings").style.display="none";return;}
+  const fd=s=>new Date(s+"T12:00:00").toLocaleDateString("en-US",{month:"short",day:"numeric"});
+  const hot={requested:1,scheduled:1,subpoenaed:1,agreed:1,written:1};
+  const src=a=>(a||[]).map(s=>`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a>`).join(" · ");
+  document.getElementById("hearSub").textContent=`Requests, invitations and talk of testimony about NVIDIA or AI chip exports. Checked ${fd(HEAR.as_of)}.`;
+  document.getElementById("hearUp").innerHTML=HEAR.upcoming.map(h=>`<div class="hr"><p class="m"><span class="badge${hot[h.status]?" hot":""}">${esc(h.status)}</span>${esc(h.committee)}</p><h3>${esc(h.who)}</h3><p class="m">${esc(h.format)} · ${esc(h.when)}${h.deadline&&h.deadline!==h.when?" · "+esc(h.deadline):""}</p><p class="d">${esc(h.detail)}</p><p class="m">${src(h.sources)}</p></div>`).join("");
+  document.getElementById("hearHeld").innerHTML=`<thead><tr><th>Date</th><th>Who</th><th>Committee and format</th></tr></thead><tbody>`+[...HEAR.held].reverse().map(h=>`<tr><td class="n">${fd(h.date)}</td><td>${esc(h.who)}</td><td>${esc(h.committee)}. ${esc(h.format)}. ${src(h.sources)}</td></tr>`).join("")+`</tbody>`;
+  const w=HEAR.watchlist||{},li=a=>(a||[]).map(c=>`<li><a href="${esc(c.url)}" target="_blank" rel="noopener">${esc(c.committee||c.name)}</a>${c.why?": "+esc(c.why):""}</li>`).join("");
+  document.getElementById("hearWL").innerHTML=`<div><b>Senate</b><ul>${li(w.senate)}</ul></div><div><b>House</b><ul>${li(w.house)}</ul></div><div><b>Calendars</b><ul>${li(w.calendars)}</ul></div>`;
+}
+function render(){text();hearings();tilesFin();chartG();chartH();preCrisis();fund();chartA();chartB();chartC();chartD();chartE();chartF();table();}
 // theme
 const btn=document.getElementById("themeBtn"),lbl=document.getElementById("themeLbl");
 function isDark(){const t=document.documentElement.dataset.theme;return t?t==="dark":matchMedia("(prefers-color-scheme: dark)").matches;}

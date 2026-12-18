@@ -12,7 +12,7 @@ Live site: https://dmgerbino.github.io/nvidia-jensen-huang-is-back/ (GitHub Page
 - `updates.json` is the update log shown on the page, oldest first.
 - `og.png` is the 1200x630 share card (Open Graph and Twitter), drawn by `scripts/og.py` in the Bank Earnings Reports design. The `?v=` on `og:image` changes with each update, so social sites fetch the new card.
 - `media/` holds the infographic (PNG, SVG).
-- `data/` holds the machine-readable files: `reactions.json` (all quotes), `NVDA-huang-return-data.json` (snapshot for infographic-to-video-v2), `finance.json`, `price_points.json`, and `prices/NVDA.csv` (daily closes for the card; sources in `prices/SOURCES.md`).
+- `data/` holds the machine-readable files: `reactions.json` (all quotes), `NVDA-huang-return-data.json` (snapshot for infographic-to-video-v2), `finance.json`, `price_points.json`, `hearings.json` (congressional hearings tracker), and `prices/NVDA.csv` (daily closes for the card; sources in `prices/SOURCES.md`).
 
 ## Updating
 

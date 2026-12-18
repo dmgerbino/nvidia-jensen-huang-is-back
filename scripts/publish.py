@@ -39,6 +39,7 @@ COPY = [
     ("NVDA-huang-return-data.json", "data/NVDA-huang-return-data.json"),
     ("finance.json", "data/finance.json"),
     ("price_points.json", "data/price_points.json"),
+    ("hearings.json", "data/hearings.json"),
 ]
 
 
