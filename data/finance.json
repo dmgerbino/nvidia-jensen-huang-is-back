@@ -1409,28 +1409,110 @@
         "Lutnick's Senate Banking testimony was read as no smoking gun: he said he knew of no way Huang put national security at risk, while calling his conduct worthy of investigation",
         "A broad tech rally ahead of Micron's results; Nasdaq +4.1%"
       ]
+    },
+    {
+      "date": "2026-12-18",
+      "label": "Friday, Dec 18 close",
+      "text": "$141.22, +$3.45 (+2.50%); open $137.69, range $134.57–$141.72; 381.0M shares (Gotrade, vlsi.kr). A third straight gain, on quad-witching day.",
+      "close": {
+        "price": 141.22,
+        "change_abs": 3.45,
+        "change_pct": 2.5,
+        "open": 137.69,
+        "low": 134.57,
+        "high": 141.72,
+        "volume_m": 381.0
+      },
+      "indices": {
+        "Nasdaq": 1.92,
+        "Philadelphia Semiconductor": 0.14
+      },
+      "indices_note": "Nasdaq 24,888.18; SOX 10,194.41 (vlsi.kr).",
+      "why": [
+        "Chips held up even as Micron fell 6.2% after record results (vlsi.kr)"
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "label": "Monday, Dec 21 close",
+      "text": "$141.44, +$0.22 (+0.16%) (Gotrade, FinanceFeeds). The House passed the Export Controls Modernization Act 331-0; it goes to Trump, who has until Jan 1. Open, range and volume not found.",
+      "close": {
+        "price": 141.44,
+        "change_abs": 0.22,
+        "change_pct": 0.16
+      },
+      "indices": {},
+      "indices_note": "Index closes not found.",
+      "why": [
+        "Chip stocks slipped ahead of the House vote on export curbs while NVDA edged up"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "label": "Tuesday, Dec 22 close",
+      "text": "$134.93, −$6.51 (−4.60%); open $134.90, range $133.89–$136.45; about 200M shares (Gotrade 206.1M, Motley Fool 199M). The same day, S&P cut NVIDIA's credit rating to AA- and The New York Times reported NVIDIA Jetson modules in Iranian drones.",
+      "close": {
+        "price": 134.93,
+        "change_abs": -6.51,
+        "change_pct": -4.6,
+        "open": 134.9,
+        "low": 133.89,
+        "high": 136.45,
+        "volume_m": 206.1
+      },
+      "indices": {
+        "Nasdaq": -1.1,
+        "S&P 500": -0.4
+      },
+      "indices_note": "Nasdaq about 24,746 (Motley Fool, rounded). SOX not found.",
+      "why": [
+        "Congress's passage of tighter AI-chip export rules (Motley Fool)",
+        "S&P's downgrade to AA- with a negative outlook, citing \"deficiencies in executive oversight\" (FinanceFeeds)"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "label": "Wednesday, Dec 23 close",
+      "text": "$140.81, +$5.88 (+4.36%); range $133.61–$141.33; about 195M shares (Motley Fool, GuruFocus, The Company Chronicle). 14.7% below Nov 23, 12.2% above Nov 20, 41.1% below the Oct 6 peak.",
+      "close": {
+        "price": 140.81,
+        "change_abs": 5.88,
+        "change_pct": 4.36,
+        "low": 133.61,
+        "high": 141.33,
+        "volume_m": 194.5
+      },
+      "indices": {
+        "Nasdaq": 1.14,
+        "S&P 500": 0.82
+      },
+      "indices_note": "Nasdaq 25,028.96 (The Company Chronicle); S&P 500 about 7,378 (Motley Fool). SOX not found.",
+      "why": [
+        "Reports of a $250 billion SpaceX chip order",
+        "Trump signaled reluctance to sign the export bill (Motley Fool)"
+      ]
     }
   ],
-  "later_days_note": "Targets (Yahoo/IBT, Dec 11–15): BofA $180 (from $280), Citi $190, UBS $170, Baird $154, StoneX $200, Argus $175; HSBC Hold. Credit: S&P CreditWatch Negative (Nov 25), no new action found. 10-Q filed Dec 9: material weaknesses, prior internal-control conclusions (including PwC's) withdrawn, no restatement.",
+  "later_days_note": "Credit: S&P cut NVIDIA to AA- from AA with a negative outlook on Dec 22, citing \"deficiencies in executive oversight\" and \"tone at the top\" (FinanceFeeds); it had put the rating on CreditWatch Negative on Nov 25. Targets (Yahoo/IBT, Dec 11–15): BofA $180, Citi $190, UBS $170, Baird $154, StoneX $200, Argus $175; HSBC Hold.",
   "latest": {
-    "date": "2026-12-17",
-    "label": "Dec 17",
-    "close": 137.77,
-    "prior_close": 123.28,
-    "change_abs": 14.49,
-    "change_pct": 11.75,
-    "vs_event_pct": -16.53,
-    "vs_prior_event_pct": 9.75,
+    "date": "2026-12-23",
+    "label": "Dec 23",
+    "close": 140.81,
+    "prior_close": 134.93,
+    "change_abs": 5.88,
+    "change_pct": 4.36,
+    "vs_event_pct": -14.69,
+    "vs_prior_event_pct": 12.17,
     "open": null,
-    "low": null,
-    "high": null,
-    "volume_m": null,
-    "market_cap_b": 3327.1,
-    "pe_forward": 9.493431848960409,
-    "pe_trailing": 14.794388592368358,
-    "sma_50": 175.92,
-    "rsi_14": 43.9,
-    "sources": "Motley Fool; Reuters via Investing.com",
+    "low": 133.61,
+    "high": 141.33,
+    "volume_m": 194.5,
+    "market_cap_b": 3400.6,
+    "pe_forward": 9.702911654584563,
+    "pe_trailing": 15.120838046682069,
+    "sma_50": 168.8,
+    "rsi_14": 46.7,
+    "sources": "Motley Fool; GuruFocus; The Company Chronicle",
     "provisional": false
   },
   "closes": [
@@ -1737,6 +1819,22 @@
     [
       "2026-12-17",
       137.77
+    ],
+    [
+      "2026-12-18",
+      141.22
+    ],
+    [
+      "2026-12-21",
+      141.44
+    ],
+    [
+      "2026-12-22",
+      134.93
+    ],
+    [
+      "2026-12-23",
+      140.81
     ]
   ],
   "precrisis": {

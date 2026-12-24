@@ -71,7 +71,24 @@ details summary{cursor:pointer;font-weight:600}
 .badge.hot{border-color:var(--accent);color:var(--accent)}
 .wl{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;font-size:.875rem}
 .wl ul{margin:8px 0 0;padding-left:20px}.wl li{margin:0 0 4px}
-@media (max-width:600px){.card{padding:16px}}
+.brk{border:1px solid var(--border);border-left:4px solid var(--accent);background:var(--surface);border-radius:8px;padding:16px 24px;margin:0 0 24px}
+.brk .k{font-size:.75rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);margin:0 0 4px}
+.brk h2{font-size:1.25rem;line-height:1.3;margin:0 0 8px}
+.brk p{margin:0 0 8px;font-family:"Source Serif 4",Georgia,serif;color:var(--text)}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:8px 16px;margin:8px 0 16px;padding:0;list-style:none}
+.facts li{font-size:.875rem;color:var(--text);border-top:1px solid var(--border);padding-top:8px}
+.facts b{display:block;font-size:.75rem;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);font-weight:600}
+.blinks{display:flex;flex-wrap:wrap;gap:8px}
+.btn{display:inline-block;font-size:.875rem;font-weight:600;text-decoration:none;border:1px solid var(--border);border-radius:16px;padding:8px 16px;background:var(--surface);color:var(--text)}
+.btn.primary{border-color:var(--accent);color:var(--accent)}
+.tl{list-style:none;margin:0;padding:0 0 0 16px;border-left:2px solid var(--border)}
+.tl li{position:relative;margin:0 0 16px;padding-left:16px}
+.tl li::before{content:"";position:absolute;left:-25px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--surface);border:2px solid var(--axis)}
+.tl li.now::before{background:var(--accent);border-color:var(--accent)}
+.tl .d{font-size:.75rem;font-weight:600;color:var(--muted);text-transform:uppercase;letter-spacing:.04em}
+.tl .t{font-family:"Source Serif 4",Georgia,serif;color:var(--text);margin:0}
+.tl a{font-size:.875rem}
+@media (max-width:600px){.card{padding:16px}.brk{padding:16px}}
 </style>
 <!-- pub:og -->
 <meta name="description" content="Wall Street and the White House cheered; Congress, from Warren to Bacon, lined up against the board. Every verified reaction, sentiment charts, NVDA price targets and technicals, refreshed through the day.">
@@ -81,14 +98,14 @@ details summary{cursor:pointer;font-weight:600}
 <meta property="og:title" content="NVIDIA reinstates Jensen Huang: market and political reaction">
 <meta property="og:description" content="Wall Street and the White House cheered; Congress, from Warren to Bacon, lined up against the board. Every verified reaction, sentiment charts, NVDA price targets and technicals, refreshed through the day.">
 <meta property="og:url" content="https://dmgerbino.github.io/nvidia-jensen-huang-is-back/">
-<meta property="og:image" content="https://dmgerbino.github.io/nvidia-jensen-huang-is-back/og.png?v=202612181549">
+<meta property="og:image" content="https://dmgerbino.github.io/nvidia-jensen-huang-is-back/og.png?v=202612231936">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="NVIDIA share card: 90-day price line to the reinstatement, net income and EPS">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="NVIDIA reinstates Jensen Huang: market and political reaction">
 <meta name="twitter:description" content="Wall Street and the White House cheered; Congress, from Warren to Bacon, lined up against the board. Every verified reaction, sentiment charts, NVDA price targets and technicals, refreshed through the day.">
-<meta name="twitter:image" content="https://dmgerbino.github.io/nvidia-jensen-huang-is-back/og.png?v=202612181549">
+<meta name="twitter:image" content="https://dmgerbino.github.io/nvidia-jensen-huang-is-back/og.png?v=202612231936">
 <meta name="twitter:image:alt" content="NVIDIA share card: 90-day price line to the reinstatement, net income and EPS">
 <!-- /pub:og -->
 <style>
@@ -109,6 +126,7 @@ header .pub-media a{color:var(--accent,#2A6DB0)}
 </head>
 <body>
 <main>
+<section class="brk" id="breakout" aria-label="Breaking" hidden></section>
 <header>
   <div>
     <p class="kicker" id="kicker"></p>
@@ -118,12 +136,14 @@ header .pub-media a{color:var(--accent,#2A6DB0)}
     <p class="note" id="asof"></p>
   </div>
   <div class="toggle"><button id="themeBtn" type="button" aria-pressed="false">Dark mode</button><span id="themeLbl" aria-live="polite"></span></div>
-<div class="pub-stamp"><b>Last updated 3:49 PM ET, Dec 18</b> (Hearings tracker added (Dec 18)). Next: 6 PM ET, Dec 23. <a href="#updates">What changed</a></div><section class="pub-media" aria-label="Infographic"><h2 class="sec">Infographic</h2><a href="media/nvda-huang-return.png"><img src="media/nvda-huang-return.png" alt="NVIDIA reinstates Jensen Huang: stock move, analyst targets and reaction sentiment" loading="lazy"></a><p class="pub-dl">Downloads: <a href="media/nvda-huang-return.svg" download>Infographic (SVG)</a> · <a href="data/reactions.json" download>All quotes (reactions.json)</a> · <a href="data/NVDA-huang-return-data.json" download>Snapshot (JSON)</a> · <a href="data/finance.json" download>Market data (JSON)</a></p></section>
+<div class="pub-stamp"><b>Last updated 7:36 PM ET, Dec 23</b> (Update, Dec 23). Next: Thu Dec 31, 6 PM ET. <a href="#updates">What changed</a></div><section class="pub-media" aria-label="Infographic"><h2 class="sec">Infographic</h2><a href="media/nvda-huang-return.png"><img src="media/nvda-huang-return.png" alt="NVIDIA reinstates Jensen Huang: stock move, analyst targets and reaction sentiment" loading="lazy"></a><p class="pub-dl">Downloads: <a href="media/nvda-huang-return.svg" download>Infographic (SVG)</a> · <a href="data/reactions.json" download>All quotes (reactions.json)</a> · <a href="data/NVDA-huang-return-data.json" download>Snapshot (JSON)</a> · <a href="data/finance.json" download>Market data (JSON)</a></p></section>
 </header>
 
 <section class="tiles" id="tiles" aria-label="Key numbers"></section>
 <h2 class="sec">Key takeaways</h2>
 <section class="tiles" id="takeaways" aria-label="Takeaways"></section>
+<section id="storyWrap" hidden><h2 class="sec">The story so far</h2>
+<section class="card" id="story"><p class="sub">From the first report to today. Each step opens the matching part of this page.</p><ol class="tl" id="storyList"></ol></section></section>
 
 <h2 class="sec">Market reaction</h2>
 <section class="card" id="chartE"><h2>E. NVDA closes and each day's reactions</h2><p class="sub" id="subE"></p><div class="legend"><span><i style="background:var(--text);border-radius:50%"></i>NVDA close</span><span><i style="background:var(--support)"></i>Quote in support</span><span><i style="background:var(--oppose)"></i>Opposed</span><span><i style="background:var(--mixed)"></i>Mixed or neutral</span></div><div class="plot"></div><p class="note" id="noteE"></p></section>
@@ -166,17 +186,17 @@ header .pub-media a{color:var(--accent,#2A6DB0)}
 <section class="card"><details><summary>All quotes (table view)</summary><div class="tablewrap"><table id="tbl"></table></div></details></section>
 <div id="tip" role="tooltip"></div>
 </main>
-<div class="pub"><section class="pub-log" id="updates"><h2 class="sec">Update log</h2><ol><li><time datetime="2026-12-18T15:49:51-05:00">3:49 PM ET, Dec 18 · Hearings tracker added (Dec 18)</time>New &quot;Congressional hearings&quot; section: who Congress wants to hear from next about NVIDIA and chip exports (Senate Banking asked board chair Harvey Jones, three directors, general counsel Tim Teter and BIS chief Jeffrey Kessler to appear in January; replies due Dec 31), hearings already held, and the committees checked before each update. No price change.</li><li><time datetime="2026-12-17T18:06:14-05:00">6:06 PM ET, Dec 17 · Final recap, Dec 17 (after the Lutnick hearing)</time>Final recap after Commerce Secretary Lutnick&#x27;s Senate Banking hearing. NVDA closed at $119.22 on Dec 15, its lowest close since May 2025, then rose 11.75% to $137.77 on Dec 17. Senate Banking asked NVIDIA&#x27;s board chair and three directors to testify in January. 665 quotes from 353 voices. Dec 11 close confirmed at $127.53. This is the last scheduled update.</li><li><time datetime="2026-12-11T18:07:58-05:00">6:07 PM ET, Dec 11 · Dec 11 weekly roundup (final scheduled run)</time>Final weekly roundup: NVDA closed Thu Dec 10 at $125.57, four cents above its Nov 20 close, after the 10-Q (material weaknesses, federal and state investigations) and Huang&#x27;s closed House Intelligence session; Fri close $127.53 (provisional), week −8.1%. 8 new quotes (658 total, 350 voices), incl. Crenshaw, Warren, Khanna and Gov. Wes Moore. Weekly roundup with three trend charts added (data/weekly-roundup-dec11.md).</li><li><time datetime="2026-12-11T10:45:30-05:00">10:45 AM ET, Dec 11 · Phone chart fixes, Dec 11</time>Chart E redesigned for phones: daily NVDA closes since the Nov 20 low, each day&#x27;s quotes by stance, and a Nov 23 intraday inset. Charts A, B, F and the price-target chart now fit phone screens (labels above each row) instead of scrolling sideways. No data changed.</li><li><time datetime="2026-12-11T10:17:02-05:00">10:17 AM ET, Dec 11 · Pre-crisis tracking charts, Dec 11</time>Added &quot;Against the pre-crisis high&quot;: NVDA vs its Oct 6 peak ($239.24) and Oct 28 close ($215.38), the share of the crash regained (3.8% and 4.8% at the Dec 8 close, vs 35% and 44% on Nov 23), and where $2.64T of market value went. Updates with each close.</li><li><time datetime="2026-12-11T09:52:40-05:00">9:52 AM ET, Dec 11 · Price and chart fixes, Dec 11</time>Fixes: the NVDA price tile, market cap, P/E, 50-day average and RSI now use the latest close ($129.86, Dec 8) instead of Nov 23; corrected two update-log entries that showed 29.86 and 44.21 instead of $129.86 and $144.21; added Dec 8&#x27;s range and volume; Chart D redrawn by day so it reads on phones; a price check now blocks publishing on any mismatch.</li><li><time datetime="2026-12-08T18:08:24-05:00">6:08 PM ET, Dec 8 · Dec 8 end of day</time>NVDA $129.86 (−0.8%), fifth straight loss as the Nasdaq rebounds; 650 quotes from 347 voices. Last daily run.</li><li><time datetime="2026-12-07T18:06:53-05:00">6:06 PM ET, Dec 7 · Dec 7 end of day</time>NVDA $130.87 (−5.7%), 20.7% below Nov 23, in the first session after the control-weakness disclosure; Citi cuts target to $190; a shareholder derivative suit challenges the reinstatement. 20 new quotes (634 total, 337 voices), incl. Vance, Blanche, Warner and Fitzpatrick.</li><li><time datetime="2026-12-04T18:08:43-05:00">6:08 PM ET, Dec 4 · Dec 4 end of day + weekly roundup</time>NVDA $138.81 (−7.8%) as NVIDIA missed its 10-Q deadline; after the close it disclosed material weaknesses in financial controls tied to the Huang investigation. 38 new quotes (614 total, 332 voices). Weekly roundup with three trend charts added (data/weekly-roundup-dec04.md).</li><li><time datetime="2026-12-03T18:08:07-05:00">6:08 PM ET, Dec 3 · Dec 3 hearing day</time>Senate Banking hearing: Huang said Trump called him twice and Vance assured the board; senators of both parties attacked his credibility (Hagerty: board gets &#x27;an F&#x27;; Warnock: resign). NVDA $150.57 (−0.8%) as chips rallied. 28 new quotes (576 total, 317 voices).</li><li><time datetime="2026-12-02T18:09:16-05:00">6:09 PM ET, Dec 2 · Dec 2 end of day</time>Wed close $151.72 (−3.2%) after lawmakers of both parties panned Huang&#x27;s closed House interview; 39 new quotes (548 total, 305 voices), incl. Mast (&#x27;willful blindness&#x27;), Moolenaar, Meeks, Khanna on Vance&#x27;s reported call to the board, and Trump. Senate Banking hearing Thu 10 AM ET.</li><li><time datetime="2026-12-01T18:07:06-05:00">6:07 PM ET, Dec 1 · Dec 1 end of day</time>Tue close $156.67 (+2.7%) on Huang&#x27;s closed House interview day; 16 new quotes (509 total, 295 voices), incl. Trump (&#x27;stopped a market collapse&#x27;), GOP Reps. Norman and Moolenaar, and Jeffries.</li><li><time datetime="2026-11-30T18:08:24-05:00">6:08 PM ET, Nov 30 · Nov 30 end of day</time>Mon close $152.55 (+1.4%) on a new export-compliance program; Morgan Stanley drops NVDA as top pick; 36 new quotes (493 total, 291 voices), incl. Sunday-show criticism from Republicans McCaul, Fitzpatrick, Ricketts and Nikki Haley, and Hassett and Trump defending the move.</li><li><time datetime="2026-11-27T14:37:13-05:00">2:37 PM ET, Nov 27 · Nov 27 week-one recap</time>Fri half-day close $150.49 (+0.8%), week +19.9%; S&amp;P CreditWatch Negative; 22 new quotes (457 total, 279 voices), incl. a Korea Times editorial and missed Nov 23-24 statements from House and Senate Democrats.</li><li><time datetime="2026-11-26T18:05:26-05:00">6:05 PM ET, Nov 26 · Nov 26 Thanksgiving sweep</time>Markets closed. 16 new quotes (435 total, 268 voices): Sens. Cantwell and Gillibrand, California AG Bonta, governance experts incl. Scott Galloway, Boston Globe letters, and a Denny&#x27;s post welcoming Huang back.</li><li><time datetime="2026-11-25T18:08:06-05:00">6:08 PM ET, Nov 25 · Nov 25 end of day</time>Wed close $149.30 (−3.9%, after −9.1% at the low); 29 new quotes (419 total, 255 voices), incl. VP Vance (&#x27;I don&#x27;t think he needs a pardon at all&#x27;), civil-society and governance critics, and more Taiwan voices.</li><li><time datetime="2026-11-25T13:08:54-05:00">1:08 PM ET, Nov 25 · Nov 25 midday</time>Wed 1 PM ET refresh: 33 new quotes (390 total, 237 voices), incl. Sen. Booker&#x27;s letter to the board and Taiwan street reaction; NVDA $144.21 (−7.2%) at 12:36 PM ET after −5.9% Tuesday.</li><li><time datetime="2026-11-24T20:37:59-05:00">8:37 PM ET, Nov 24 · Nov 24 end of day</time>NVDA closed Tuesday at $155.38, down 5.9%, and the chip index fell 7.9%; after hours it was $151.86. 357 verified quotes from 216 voices. None of the 36 members of Congress on record supports the reinstatement, now including Sanders, Rick Scott and Katie Britt. Trump said a pardon is &quot;always an option&quot;; the FT&#x27;s Lex called the return &quot;a triumph of money over morals.&quot;</li><li><time datetime="2026-11-24T11:11:30-05:00">11:11 AM ET, Nov 24 · Nov 24 recap</time>Final recap: 283 verified quotes from 171 voices; opposition outnumbers support about two to one. None of the 31 members of Congress on record supports the move; the WSJ editorial board called it &quot;a political bailout.&quot; China&#x27;s foreign ministry had no comment and Singapore&#x27;s PM Wong said &quot;So be it.&quot; Asia rallied Tuesday (TAIEX +9%), but NVDA gave back about 7% by 10:21 AM ET. Ives raised his target to $250.</li><li><time datetime="2026-11-23T21:11:11-05:00">9:11 PM ET, Nov 23 · 9 PM refresh</time>222 verified quotes from 133 voices. 27 of the 29 members of Congress on record oppose or question the reinstatement, now including Van Hollen, Schiff, Wyden and Republican Tom Cotton; Gov. Josh Shapiro and far-right commentator Laura Loomer joined the critics. Israel&#x27;s Netanyahu is the first world leader on record, and he welcomed it. In Asia on Tuesday, TSMC and Hon Hai opened limit-up. No after-hours NVDA quote was published.</li><li><time datetime="2026-11-23T19:09:28-05:00">7:09 PM ET, Nov 23 · 7 PM refresh</time>Official close added: NVDA closed at $165.05, up 31.5%, adding about $950 billion; peers and indexes now show closing moves. 180 verified quotes from 105 voices, including The Atlantic&#x27;s Tom Nichols and Fox Business&#x27;s Charles Gasparino. Still no foreign government reaction.</li><li><time datetime="2026-11-23T16:12:05-05:00">4:12 PM ET, Nov 23 · 4 PM refresh</time>155 verified quotes from 92 voices. 15 of 17 members of Congress on record oppose or question the move, now including Jeffries, Cramer, Curtis and Ricketts; none support it. Oppenheimer, StoneX and Melius upgraded. Yale&#x27;s Sonnenfeld: &quot;we have seen no weaker board.&quot; NVDA +30.9% at 1:42 PM ET; the official close was not yet published and will be added at 7 PM.</li><li><time datetime="2026-11-23T15:23:48-05:00">3:23 PM ET, Nov 23 · Chart fixes</time>Fixed the NVDA price chart and the peer-moves chart for phones: hourly time labels, even gridlines, a legend for quote stance, the end price label inside the plot, the peer axis extended to 35% with NVDA labeled, full ticker labels, and a dashed Nasdaq line. No data changed.</li><li><time datetime="2026-11-23T13:06:00-05:00">1:06 PM ET, Nov 23 · 1 PM refresh</time>First version on this site: 99 verified quotes from 60 voices. Congress is now on record (9 of 10 members opposed, from both parties), Gov. Pritzker is the first governor, Trump said his intervention &quot;was very important,&quot; Bernstein upgraded and Citi raised its target to $240. NVDA up 32.5% at 12:33 PM ET.</li></ol><p class="pub-dl">This page is refreshed through the story. Earlier versions are in the <a href="https://github.com/dmgerbino/nvidia-jensen-huang-is-back/commits/main">commit history</a>.</p></section></div>
+<div class="pub"><section class="pub-log" id="updates"><h2 class="sec">Update log</h2><ol><li><time datetime="2026-12-23T19:36:16-05:00">7:36 PM ET, Dec 23 · Update, Dec 23</time>NVDA closed at $140.81 on Dec 23, up 18.1% from the Dec 15 low and 14.7% below Nov 23. S&amp;P cut NVIDIA to AA- on Dec 22, citing executive oversight. The board&#x27;s letter to Sen. Cory Booker named DNI Jay Clayton and Treasury Secretary Scott Bessent among officials it spoke with; Booker said it &quot;sheds no light&quot; on the reversal. Hearings tracker updated. 667 quotes from 353 voices.</li><li><time datetime="2026-12-23T19:00:00-05:00">7:00 PM ET, Dec 23 · New layout: breaking lead and story so far</time>New layout: a breaking strip now sits at the top of the page when news breaks, with what is reported, what is not, what it rests on and the main pushback. It links to a page on that story and to a new &quot;story so far&quot; timeline that runs from the Oct 6 peak to today, with each step opening the matching part of this page. First use: the Dec 22 report of NVIDIA Jetson modules in Iranian drones.</li><li><time datetime="2026-12-18T15:49:51-05:00">3:49 PM ET, Dec 18 · Hearings tracker added (Dec 18)</time>New &quot;Congressional hearings&quot; section: who Congress wants to hear from next about NVIDIA and chip exports (Senate Banking asked board chair Harvey Jones, three directors, general counsel Tim Teter and BIS chief Jeffrey Kessler to appear in January; replies due Dec 31), hearings already held, and the committees checked before each update. No price change.</li><li><time datetime="2026-12-17T18:06:14-05:00">6:06 PM ET, Dec 17 · Final recap, Dec 17 (after the Lutnick hearing)</time>Final recap after Commerce Secretary Lutnick&#x27;s Senate Banking hearing. NVDA closed at $119.22 on Dec 15, its lowest close since May 2025, then rose 11.75% to $137.77 on Dec 17. Senate Banking asked NVIDIA&#x27;s board chair and three directors to testify in January. 665 quotes from 353 voices. Dec 11 close confirmed at $127.53. This is the last scheduled update.</li><li><time datetime="2026-12-11T18:07:58-05:00">6:07 PM ET, Dec 11 · Dec 11 weekly roundup (final scheduled run)</time>Final weekly roundup: NVDA closed Thu Dec 10 at $125.57, four cents above its Nov 20 close, after the 10-Q (material weaknesses, federal and state investigations) and Huang&#x27;s closed House Intelligence session; Fri close $127.53 (provisional), week −8.1%. 8 new quotes (658 total, 350 voices), incl. Crenshaw, Warren, Khanna and Gov. Wes Moore. Weekly roundup with three trend charts added (data/weekly-roundup-dec11.md).</li><li><time datetime="2026-12-11T10:45:30-05:00">10:45 AM ET, Dec 11 · Phone chart fixes, Dec 11</time>Chart E redesigned for phones: daily NVDA closes since the Nov 20 low, each day&#x27;s quotes by stance, and a Nov 23 intraday inset. Charts A, B, F and the price-target chart now fit phone screens (labels above each row) instead of scrolling sideways. No data changed.</li><li><time datetime="2026-12-11T10:17:02-05:00">10:17 AM ET, Dec 11 · Pre-crisis tracking charts, Dec 11</time>Added &quot;Against the pre-crisis high&quot;: NVDA vs its Oct 6 peak ($239.24) and Oct 28 close ($215.38), the share of the crash regained (3.8% and 4.8% at the Dec 8 close, vs 35% and 44% on Nov 23), and where $2.64T of market value went. Updates with each close.</li><li><time datetime="2026-12-11T09:52:40-05:00">9:52 AM ET, Dec 11 · Price and chart fixes, Dec 11</time>Fixes: the NVDA price tile, market cap, P/E, 50-day average and RSI now use the latest close ($129.86, Dec 8) instead of Nov 23; corrected two update-log entries that showed 29.86 and 44.21 instead of $129.86 and $144.21; added Dec 8&#x27;s range and volume; Chart D redrawn by day so it reads on phones; a price check now blocks publishing on any mismatch.</li><li><time datetime="2026-12-08T18:08:24-05:00">6:08 PM ET, Dec 8 · Dec 8 end of day</time>NVDA $129.86 (−0.8%), fifth straight loss as the Nasdaq rebounds; 650 quotes from 347 voices. Last daily run.</li><li><time datetime="2026-12-07T18:06:53-05:00">6:06 PM ET, Dec 7 · Dec 7 end of day</time>NVDA $130.87 (−5.7%), 20.7% below Nov 23, in the first session after the control-weakness disclosure; Citi cuts target to $190; a shareholder derivative suit challenges the reinstatement. 20 new quotes (634 total, 337 voices), incl. Vance, Blanche, Warner and Fitzpatrick.</li><li><time datetime="2026-12-04T18:08:43-05:00">6:08 PM ET, Dec 4 · Dec 4 end of day + weekly roundup</time>NVDA $138.81 (−7.8%) as NVIDIA missed its 10-Q deadline; after the close it disclosed material weaknesses in financial controls tied to the Huang investigation. 38 new quotes (614 total, 332 voices). Weekly roundup with three trend charts added (data/weekly-roundup-dec04.md).</li><li><time datetime="2026-12-03T18:08:07-05:00">6:08 PM ET, Dec 3 · Dec 3 hearing day</time>Senate Banking hearing: Huang said Trump called him twice and Vance assured the board; senators of both parties attacked his credibility (Hagerty: board gets &#x27;an F&#x27;; Warnock: resign). NVDA $150.57 (−0.8%) as chips rallied. 28 new quotes (576 total, 317 voices).</li><li><time datetime="2026-12-02T18:09:16-05:00">6:09 PM ET, Dec 2 · Dec 2 end of day</time>Wed close $151.72 (−3.2%) after lawmakers of both parties panned Huang&#x27;s closed House interview; 39 new quotes (548 total, 305 voices), incl. Mast (&#x27;willful blindness&#x27;), Moolenaar, Meeks, Khanna on Vance&#x27;s reported call to the board, and Trump. Senate Banking hearing Thu 10 AM ET.</li><li><time datetime="2026-12-01T18:07:06-05:00">6:07 PM ET, Dec 1 · Dec 1 end of day</time>Tue close $156.67 (+2.7%) on Huang&#x27;s closed House interview day; 16 new quotes (509 total, 295 voices), incl. Trump (&#x27;stopped a market collapse&#x27;), GOP Reps. Norman and Moolenaar, and Jeffries.</li><li><time datetime="2026-11-30T18:08:24-05:00">6:08 PM ET, Nov 30 · Nov 30 end of day</time>Mon close $152.55 (+1.4%) on a new export-compliance program; Morgan Stanley drops NVDA as top pick; 36 new quotes (493 total, 291 voices), incl. Sunday-show criticism from Republicans McCaul, Fitzpatrick, Ricketts and Nikki Haley, and Hassett and Trump defending the move.</li><li><time datetime="2026-11-27T14:37:13-05:00">2:37 PM ET, Nov 27 · Nov 27 week-one recap</time>Fri half-day close $150.49 (+0.8%), week +19.9%; S&amp;P CreditWatch Negative; 22 new quotes (457 total, 279 voices), incl. a Korea Times editorial and missed Nov 23-24 statements from House and Senate Democrats.</li><li><time datetime="2026-11-26T18:05:26-05:00">6:05 PM ET, Nov 26 · Nov 26 Thanksgiving sweep</time>Markets closed. 16 new quotes (435 total, 268 voices): Sens. Cantwell and Gillibrand, California AG Bonta, governance experts incl. Scott Galloway, Boston Globe letters, and a Denny&#x27;s post welcoming Huang back.</li><li><time datetime="2026-11-25T18:08:06-05:00">6:08 PM ET, Nov 25 · Nov 25 end of day</time>Wed close $149.30 (−3.9%, after −9.1% at the low); 29 new quotes (419 total, 255 voices), incl. VP Vance (&#x27;I don&#x27;t think he needs a pardon at all&#x27;), civil-society and governance critics, and more Taiwan voices.</li><li><time datetime="2026-11-25T13:08:54-05:00">1:08 PM ET, Nov 25 · Nov 25 midday</time>Wed 1 PM ET refresh: 33 new quotes (390 total, 237 voices), incl. Sen. Booker&#x27;s letter to the board and Taiwan street reaction; NVDA $144.21 (−7.2%) at 12:36 PM ET after −5.9% Tuesday.</li><li><time datetime="2026-11-24T20:37:59-05:00">8:37 PM ET, Nov 24 · Nov 24 end of day</time>NVDA closed Tuesday at $155.38, down 5.9%, and the chip index fell 7.9%; after hours it was $151.86. 357 verified quotes from 216 voices. None of the 36 members of Congress on record supports the reinstatement, now including Sanders, Rick Scott and Katie Britt. Trump said a pardon is &quot;always an option&quot;; the FT&#x27;s Lex called the return &quot;a triumph of money over morals.&quot;</li><li><time datetime="2026-11-24T11:11:30-05:00">11:11 AM ET, Nov 24 · Nov 24 recap</time>Final recap: 283 verified quotes from 171 voices; opposition outnumbers support about two to one. None of the 31 members of Congress on record supports the move; the WSJ editorial board called it &quot;a political bailout.&quot; China&#x27;s foreign ministry had no comment and Singapore&#x27;s PM Wong said &quot;So be it.&quot; Asia rallied Tuesday (TAIEX +9%), but NVDA gave back about 7% by 10:21 AM ET. Ives raised his target to $250.</li><li><time datetime="2026-11-23T21:11:11-05:00">9:11 PM ET, Nov 23 · 9 PM refresh</time>222 verified quotes from 133 voices. 27 of the 29 members of Congress on record oppose or question the reinstatement, now including Van Hollen, Schiff, Wyden and Republican Tom Cotton; Gov. Josh Shapiro and far-right commentator Laura Loomer joined the critics. Israel&#x27;s Netanyahu is the first world leader on record, and he welcomed it. In Asia on Tuesday, TSMC and Hon Hai opened limit-up. No after-hours NVDA quote was published.</li><li><time datetime="2026-11-23T19:09:28-05:00">7:09 PM ET, Nov 23 · 7 PM refresh</time>Official close added: NVDA closed at $165.05, up 31.5%, adding about $950 billion; peers and indexes now show closing moves. 180 verified quotes from 105 voices, including The Atlantic&#x27;s Tom Nichols and Fox Business&#x27;s Charles Gasparino. Still no foreign government reaction.</li><li><time datetime="2026-11-23T16:12:05-05:00">4:12 PM ET, Nov 23 · 4 PM refresh</time>155 verified quotes from 92 voices. 15 of 17 members of Congress on record oppose or question the move, now including Jeffries, Cramer, Curtis and Ricketts; none support it. Oppenheimer, StoneX and Melius upgraded. Yale&#x27;s Sonnenfeld: &quot;we have seen no weaker board.&quot; NVDA +30.9% at 1:42 PM ET; the official close was not yet published and will be added at 7 PM.</li><li><time datetime="2026-11-23T15:23:48-05:00">3:23 PM ET, Nov 23 · Chart fixes</time>Fixed the NVDA price chart and the peer-moves chart for phones: hourly time labels, even gridlines, a legend for quote stance, the end price label inside the plot, the peer axis extended to 35% with NVDA labeled, full ticker labels, and a dashed Nasdaq line. No data changed.</li><li><time datetime="2026-11-23T13:06:00-05:00">1:06 PM ET, Nov 23 · 1 PM refresh</time>First version on this site: 99 verified quotes from 60 voices. Congress is now on record (9 of 10 members opposed, from both parties), Gov. Pritzker is the first governor, Trump said his intervention &quot;was very important,&quot; Bernstein upgraded and Citi raised its target to $240. NVDA up 32.5% at 12:33 PM ET.</li></ol><p class="pub-dl">This page is refreshed through the story. Earlier versions are in the <a href="https://github.com/dmgerbino/nvidia-jensen-huang-is-back/commits/main">commit history</a>.</p></section></div>
 <script>
 const DATA = {
   "meta": {
     "topic": "Reactions to NVIDIA reinstating Jensen Huang as President, CEO and director",
     "announcement_url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
     "announcement_date": "2026-11-23",
-    "updated_at": "2026-12-17T23:04:47+00:00",
-    "last_batch": "recap-dec17",
-    "total_reactions": 665,
-    "new_in_last_batch": 39,
+    "updated_at": "2026-12-23T23:31:50+00:00",
+    "last_batch": "recap-dec23",
+    "total_reactions": 667,
+    "new_in_last_batch": 34,
     "sentiment_scale": "-1.0 (strongly against the reinstatement) to +1.0 (strongly for)",
     "by_group": {
       "tech_media": {
@@ -252,11 +272,11 @@ const DATA = {
       },
       "congress": {
         "family": "US politics",
-        "count": 173,
+        "count": 175,
         "unique_speakers": 65,
-        "mean_sentiment": -0.644,
+        "mean_sentiment": -0.643,
         "stance_counts": {
-          "oppose": 157,
+          "oppose": 159,
           "mixed": 10,
           "neutral": 4,
           "support": 2
@@ -380,8 +400,8 @@ const DATA = {
       }
     },
     "unique_speakers": 353,
-    "overall_mean_sentiment": -0.217,
-    "curated_at": "2026-12-17T23:04:47+00:00",
+    "overall_mean_sentiment": -0.218,
+    "curated_at": "2026-12-23T23:31:50+00:00",
     "fields": [
       "id",
       "speaker",
@@ -18233,7 +18253,7 @@ const DATA = {
       "id": "b33df90259ca",
       "source_file": "recap_dec17_reactions.md",
       "batch": "recap-dec17",
-      "is_new": true,
+      "is_new": false,
       "group_family": "US politics"
     },
     {
@@ -18259,7 +18279,7 @@ const DATA = {
       "id": "b253379e3a1c",
       "source_file": "recap_dec17_reactions.md",
       "batch": "recap-dec17",
-      "is_new": true,
+      "is_new": false,
       "group_family": "US politics"
     },
     {
@@ -18287,7 +18307,7 @@ const DATA = {
       "id": "cee732e9b215",
       "source_file": "recap_dec17_reactions.md",
       "batch": "recap-dec17",
-      "is_new": true,
+      "is_new": false,
       "group_family": "US politics"
     },
     {
@@ -18314,7 +18334,7 @@ const DATA = {
       "id": "def9607ecae8",
       "source_file": "recap_dec17_reactions.md",
       "batch": "recap-dec17",
-      "is_new": true,
+      "is_new": false,
       "group_family": "US politics"
     },
     {
@@ -18341,7 +18361,7 @@ const DATA = {
       "id": "c903bc80b03b",
       "source_file": "recap_dec17_reactions.md",
       "batch": "recap-dec17",
-      "is_new": true,
+      "is_new": false,
       "group_family": "US politics"
     },
     {
@@ -18368,7 +18388,7 @@ const DATA = {
       "id": "00c5dc391312",
       "source_file": "recap_dec17_reactions.md",
       "batch": "recap-dec17",
-      "is_new": true,
+      "is_new": false,
       "group_family": "Markets"
     },
     {
@@ -18394,8 +18414,61 @@ const DATA = {
       "id": "7c252c988157",
       "source_file": "recap_dec17_reactions.md",
       "batch": "recap-dec17",
-      "is_new": true,
+      "is_new": false,
       "group_family": "Markets"
+    },
+    {
+      "speaker": "Cory Booker",
+      "role": "U.S. Senator (NJ), ranking member, Senate antitrust subcommittee",
+      "affiliation": "Democratic Party",
+      "party_faction": "D-mainstream",
+      "group": "congress",
+      "subgroup": "senate",
+      "outlet": "Associated Press (Barbara Ortutay) via KSAT",
+      "url": "https://www.ksat.com/business/2026/12/18/nvidia-shares-some-details-and-faces-more-questions-on-jensen-huangs-reinstatement-as-ceo/",
+      "published_at": "2026-12-18T15:33:00-05:00",
+      "quote": "sheds no light on what was significant enough to reverse the board's stated position",
+      "context": "On the NVIDIA board's letter answering his questions about why it reinstated Huang six days after saying it would not. He also said the letter left out any assurances Trump gave, 'including any representations that Mr. Huang would not face criminal investigation or liability.'",
+      "sentiment_score": -0.6,
+      "sentiment_label": "negative",
+      "stance": "oppose",
+      "themes": [
+        "corporate_governance",
+        "administration_role",
+        "board_accountability"
+      ],
+      "verification": "secondary_report",
+      "id": "3de144615408",
+      "source_file": "recap_dec23_reactions.md",
+      "batch": "recap-dec23",
+      "is_new": true,
+      "group_family": "US politics"
+    },
+    {
+      "speaker": "Pete Ricketts",
+      "role": "U.S. Senator (NE)",
+      "affiliation": "Republican Party",
+      "party_faction": "R-mainstream",
+      "group": "congress",
+      "subgroup": "senate_republican",
+      "outlet": "Yahoo Finance (Jake Conley)",
+      "url": "https://finance.yahoo.com/technology/article/nvidias-board-faces-growing-scrutiny-over-the-decision-to-reinstate-jensen-huang-193641996.html",
+      "published_at": "2026-12-16T11:36:00-08:00",
+      "quote": "subpoena the board members and bring them in to find out exactly what they said with regard to this whole deal",
+      "context": "On the board's reversal that reinstated Huang. Yahoo does not give the date or venue of the remark.",
+      "sentiment_score": -0.5,
+      "sentiment_label": "negative",
+      "stance": "oppose",
+      "themes": [
+        "board_accountability",
+        "congressional_oversight"
+      ],
+      "verification": "secondary_report",
+      "id": "774a90c82a94",
+      "source_file": "recap_dec23_reactions.md",
+      "batch": "recap-dec23",
+      "is_new": true,
+      "group_family": "US politics"
     }
   ],
   "excluded": [
@@ -20113,28 +20186,110 @@ const FIN = {
         "Lutnick's Senate Banking testimony was read as no smoking gun: he said he knew of no way Huang put national security at risk, while calling his conduct worthy of investigation",
         "A broad tech rally ahead of Micron's results; Nasdaq +4.1%"
       ]
+    },
+    {
+      "date": "2026-12-18",
+      "label": "Friday, Dec 18 close",
+      "text": "$141.22, +$3.45 (+2.50%); open $137.69, range $134.57–$141.72; 381.0M shares (Gotrade, vlsi.kr). A third straight gain, on quad-witching day.",
+      "close": {
+        "price": 141.22,
+        "change_abs": 3.45,
+        "change_pct": 2.5,
+        "open": 137.69,
+        "low": 134.57,
+        "high": 141.72,
+        "volume_m": 381.0
+      },
+      "indices": {
+        "Nasdaq": 1.92,
+        "Philadelphia Semiconductor": 0.14
+      },
+      "indices_note": "Nasdaq 24,888.18; SOX 10,194.41 (vlsi.kr).",
+      "why": [
+        "Chips held up even as Micron fell 6.2% after record results (vlsi.kr)"
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "label": "Monday, Dec 21 close",
+      "text": "$141.44, +$0.22 (+0.16%) (Gotrade, FinanceFeeds). The House passed the Export Controls Modernization Act 331-0; it goes to Trump, who has until Jan 1. Open, range and volume not found.",
+      "close": {
+        "price": 141.44,
+        "change_abs": 0.22,
+        "change_pct": 0.16
+      },
+      "indices": {},
+      "indices_note": "Index closes not found.",
+      "why": [
+        "Chip stocks slipped ahead of the House vote on export curbs while NVDA edged up"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "label": "Tuesday, Dec 22 close",
+      "text": "$134.93, −$6.51 (−4.60%); open $134.90, range $133.89–$136.45; about 200M shares (Gotrade 206.1M, Motley Fool 199M). The same day, S&P cut NVIDIA's credit rating to AA- and The New York Times reported NVIDIA Jetson modules in Iranian drones.",
+      "close": {
+        "price": 134.93,
+        "change_abs": -6.51,
+        "change_pct": -4.6,
+        "open": 134.9,
+        "low": 133.89,
+        "high": 136.45,
+        "volume_m": 206.1
+      },
+      "indices": {
+        "Nasdaq": -1.1,
+        "S&P 500": -0.4
+      },
+      "indices_note": "Nasdaq about 24,746 (Motley Fool, rounded). SOX not found.",
+      "why": [
+        "Congress's passage of tighter AI-chip export rules (Motley Fool)",
+        "S&P's downgrade to AA- with a negative outlook, citing \"deficiencies in executive oversight\" (FinanceFeeds)"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "label": "Wednesday, Dec 23 close",
+      "text": "$140.81, +$5.88 (+4.36%); range $133.61–$141.33; about 195M shares (Motley Fool, GuruFocus, The Company Chronicle). 14.7% below Nov 23, 12.2% above Nov 20, 41.1% below the Oct 6 peak.",
+      "close": {
+        "price": 140.81,
+        "change_abs": 5.88,
+        "change_pct": 4.36,
+        "low": 133.61,
+        "high": 141.33,
+        "volume_m": 194.5
+      },
+      "indices": {
+        "Nasdaq": 1.14,
+        "S&P 500": 0.82
+      },
+      "indices_note": "Nasdaq 25,028.96 (The Company Chronicle); S&P 500 about 7,378 (Motley Fool). SOX not found.",
+      "why": [
+        "Reports of a $250 billion SpaceX chip order",
+        "Trump signaled reluctance to sign the export bill (Motley Fool)"
+      ]
     }
   ],
-  "later_days_note": "Targets (Yahoo/IBT, Dec 11–15): BofA $180 (from $280), Citi $190, UBS $170, Baird $154, StoneX $200, Argus $175; HSBC Hold. Credit: S&P CreditWatch Negative (Nov 25), no new action found. 10-Q filed Dec 9: material weaknesses, prior internal-control conclusions (including PwC's) withdrawn, no restatement.",
+  "later_days_note": "Credit: S&P cut NVIDIA to AA- from AA with a negative outlook on Dec 22, citing \"deficiencies in executive oversight\" and \"tone at the top\" (FinanceFeeds); it had put the rating on CreditWatch Negative on Nov 25. Targets (Yahoo/IBT, Dec 11–15): BofA $180, Citi $190, UBS $170, Baird $154, StoneX $200, Argus $175; HSBC Hold.",
   "latest": {
-    "date": "2026-12-17",
-    "label": "Dec 17",
-    "close": 137.77,
-    "prior_close": 123.28,
-    "change_abs": 14.49,
-    "change_pct": 11.75,
-    "vs_event_pct": -16.53,
-    "vs_prior_event_pct": 9.75,
+    "date": "2026-12-23",
+    "label": "Dec 23",
+    "close": 140.81,
+    "prior_close": 134.93,
+    "change_abs": 5.88,
+    "change_pct": 4.36,
+    "vs_event_pct": -14.69,
+    "vs_prior_event_pct": 12.17,
     "open": null,
-    "low": null,
-    "high": null,
-    "volume_m": null,
-    "market_cap_b": 3327.1,
-    "pe_forward": 9.493431848960409,
-    "pe_trailing": 14.794388592368358,
-    "sma_50": 175.92,
-    "rsi_14": 43.9,
-    "sources": "Motley Fool; Reuters via Investing.com",
+    "low": 133.61,
+    "high": 141.33,
+    "volume_m": 194.5,
+    "market_cap_b": 3400.6,
+    "pe_forward": 9.702911654584563,
+    "pe_trailing": 15.120838046682069,
+    "sma_50": 168.8,
+    "rsi_14": 46.7,
+    "sources": "Motley Fool; GuruFocus; The Company Chronicle",
     "provisional": false
   },
   "closes": [
@@ -20441,6 +20596,22 @@ const FIN = {
     [
       "2026-12-17",
       137.77
+    ],
+    [
+      "2026-12-18",
+      141.22
+    ],
+    [
+      "2026-12-21",
+      141.44
+    ],
+    [
+      "2026-12-22",
+      134.93
+    ],
+    [
+      "2026-12-23",
+      140.81
     ]
   ],
   "precrisis": {
@@ -20475,10 +20646,10 @@ const FIN = {
   }
 };
 const TXT = {
-  "title": "Lutnick's hearing lifts NVDA; the Senate turns to the board that reinstated Huang",
+  "title": "A drones report and a credit downgrade test NVDA's rebound",
   "kicker": "NVIDIA (NASDAQ: NVDA) · CEO reinstatement · Nov 23, 2026",
-  "thesis": "NVDA fell to its lowest close since May 2025 on Dec 15, then jumped 11.75% on Dec 17 as Lutnick's testimony brought no smoking gun; senators now want the directors who reinstated Huang to testify.",
-  "lede": "NVIDIA's board unanimously reinstated Jensen Huang as President, CEO and director on Nov 23, citing input from senior levels of the US government. On Dec 17, Commerce Secretary Howard Lutnick told the Senate Banking Committee he knew of no way Huang put national security at risk, but said his conduct \"sounds suspicious and worthy of investigation.\" Chair Tim Scott and ranking member Elizabeth Warren asked board chair Harvey Jones and three other directors, plus the general counsel, to testify publicly in January; New York's attorney general is also probing what the board knew. NVDA closed Dec 15 at $119.22, its lowest close since May 2025 and 5.0% below Nov 20, then rose 11.75% on Dec 17 to $137.77, still 16.5% below Nov 23. In 665 verified quotes from 353 voices, opposition outnumbers support about two to one; Sen. Ted Cruz remains the only one of 65 congressional voices on record in support.",
+  "thesis": "NVDA is up 18% from its Dec 15 low but still 14.7% below Nov 23, as S&P cut NVIDIA's rating over executive oversight and a Times report tied its robot chips to Iranian drones.",
+  "lede": "NVIDIA's board unanimously reinstated Jensen Huang as President, CEO and director on Nov 23, citing input from senior levels of the US government. In a letter to Sen. Cory Booker, the board said it spoke with DNI Jay Clayton and Treasury Secretary Scott Bessent before bringing him back; Booker said it \"sheds no light on what was significant enough to reverse the board's stated position.\" On Dec 22, S&P cut NVIDIA to AA- citing \"deficiencies in executive oversight,\" and The New York Times reported, citing anonymous officials, that NVIDIA Jetson modules were found in Iranian drones; no sale by NVIDIA is reported. NVDA closed at $140.81 on Dec 23, up 18.1% from the Dec 15 low and 14.7% below Nov 23. In 667 verified quotes from 353 voices, opposition outnumbers support about two to one; Sen. Ted Cruz remains the only one of 65 congressional voices on record in support.",
   "takeaways": [
     {
       "big": "+31.5%",
@@ -20486,14 +20657,14 @@ const TXT = {
       "note": "$165.05; about $950B added"
     },
     {
-      "big": "$119.22",
-      "label": "NVDA close, Tue Dec 15",
-      "note": "Lowest since May 2025; 5.0% below Nov 20"
+      "big": "$140.81",
+      "label": "NVDA close, Wed Dec 23",
+      "note": "14.7% below Nov 23"
     },
     {
-      "big": "+11.75%",
-      "label": "NVDA close, Thu Dec 17",
-      "note": "$137.77 on Lutnick's testimony; about $350B added"
+      "big": "AA-",
+      "label": "S&P credit rating, Dec 22",
+      "note": "Cut from AA over executive oversight"
     },
     {
       "big": "1 of 65",
@@ -20501,9 +20672,9 @@ const TXT = {
       "note": "Sen. Ted Cruz; members, committees, letters"
     },
     {
-      "big": "333 / 157",
+      "big": "335 / 157",
       "label": "Oppose vs support quotes",
-      "note": "Plus 102 mixed, 73 neutral; 665 quotes, 353 voices"
+      "note": "Plus 102 mixed, 73 neutral; 667 quotes, 353 voices"
     }
   ],
   "voices": [
@@ -20513,7 +20684,7 @@ const TXT = {
     },
     {
       "head": "Congress: bipartisan pushback",
-      "body": "Sen. Chris Van Hollen: \"This is what a rigged system looks like.\" Sen. Bernie Sanders: \"The fate of one man caused the stock market to lose and then regain trillions of dollars in value.\" Republican Sen. Rick Scott: \"This looks terrible on its face.\" Sen. Katie Britt said Huang's actions \"raised national security concerns.\" Sen. Kevin Cramer: \"The worst part of this is what we may never know.\" On Wednesday Sen. Cory Booker, in a letter to board chair Harvey Jones, asked for records of the administration's talks with the board and whether NVIDIA is \"too big to hold accountable\" (Reuters). Sen. Kirsten Gillibrand: \"A boardroom vote does not resolve a national security risk.\" California Attorney General Rob Bonta said it \"does not bode well for enforcement of the law by the federal government without fear, without favor.\" Rep. Kathy Castor: \"Reinstatement is no substitute for accountability.\" On the Sunday shows, Republican Rep. Michael McCaul: \"I think what he did was a national security risk.\" Rep. Brian Fitzpatrick: \"This is really a counterintelligence embarrassment.\" Sen. Pete Ricketts: \"He has no credibility.\" Rep. James Comer was conditional: \"If he did, then the board was wrong.\" On the day of the closed session, Republican Rep. Ralph Norman: \"What's changed? Why is he still in charge?\" China committee chair John Moolenaar: \"He has credibility issues on many fronts.\" Hakeem Jeffries pledged to \"investigate aggressively the Nvidia scandal.\" After the closed House interview, Mast: \"There is absolutely a willful blindness to national security, military applications, and Nvidia chips\" and \"The most frequent phrase that we heard over and over and over again was either 'I don't recall,' or 'I don't know.'\" Moolenaar: \"His national security credibility has taken a serious hit.\" Rep. Ro Khanna: \"It was a total kiss-up.\" Senate Majority Leader John Thune: \"I think he's going to get some pretty intense questions from a lot of folks and we need answers.\" At the Dec 3 Senate Banking hearing, chair Tim Scott: \"I don't care how rich you are or how indispensable you or others think you are.\" Sen. Bill Hagerty: \"I would give the board of directors of Nvidia an F on corporate governance in this regard.\" Sen. Pete Ricketts: \"I don't believe a single word that you say.\" Sen. Raphael Warnock: \"I think that leadership for you in this moment would look like resigning for good.\" Sen. Ruben Gallego: \"I think you sold out your country.\" On Sunday's shows, Sen. Mark Warner said \"it was outrageous that President Trump somehow could give Jensen Huang a clean bill of health,\" and Republican Brian Fitzpatrick: \"Anytime a government official plays that kind of role in the operations of a private entity, it's a problem.\" The exception: Sen. Ted Cruz said on his podcast, \"I don't get why so many elected officials are eager to try to just destroy Jensen Huang and destroy Nvidia,\" and on Dec 7 that those \"beating up on Jensen Huang are doing a lot of harm.\" After Huang's closed House Intelligence session on Dec 10, Rep. Dan Crenshaw: \"I was hoping to come out of this and be less concerned, and I'm not less concerned.\" Sen. Elizabeth Warren on Dec 9: \"he is now Exhibit A for what happens when we let billionaire Big Tech CEOs set the rules and police themselves.\" At Lutnick's Dec 17 hearing, Warren called Huang \"a man who seemed to think that his corporation's profits were more important than America's national security,\" and Sen. Jim Banks (R-Ind.) said of the Megaspeed affair, \"You realize how crazy this is.\" Sen. Dave McCormick (R-Pa.): \"I don't think we want public officials weighing in. The board needs to make that decision.\""
+      "body": "Sen. Chris Van Hollen: \"This is what a rigged system looks like.\" Sen. Bernie Sanders: \"The fate of one man caused the stock market to lose and then regain trillions of dollars in value.\" Republican Sen. Rick Scott: \"This looks terrible on its face.\" Sen. Katie Britt said Huang's actions \"raised national security concerns.\" Sen. Kevin Cramer: \"The worst part of this is what we may never know.\" On Wednesday Sen. Cory Booker, in a letter to board chair Harvey Jones, asked for records of the administration's talks with the board and whether NVIDIA is \"too big to hold accountable\" (Reuters). Sen. Kirsten Gillibrand: \"A boardroom vote does not resolve a national security risk.\" California Attorney General Rob Bonta said it \"does not bode well for enforcement of the law by the federal government without fear, without favor.\" Rep. Kathy Castor: \"Reinstatement is no substitute for accountability.\" On the Sunday shows, Republican Rep. Michael McCaul: \"I think what he did was a national security risk.\" Rep. Brian Fitzpatrick: \"This is really a counterintelligence embarrassment.\" Sen. Pete Ricketts: \"He has no credibility.\" Rep. James Comer was conditional: \"If he did, then the board was wrong.\" On the day of the closed session, Republican Rep. Ralph Norman: \"What's changed? Why is he still in charge?\" China committee chair John Moolenaar: \"He has credibility issues on many fronts.\" Hakeem Jeffries pledged to \"investigate aggressively the Nvidia scandal.\" After the closed House interview, Mast: \"There is absolutely a willful blindness to national security, military applications, and Nvidia chips\" and \"The most frequent phrase that we heard over and over and over again was either 'I don't recall,' or 'I don't know.'\" Moolenaar: \"His national security credibility has taken a serious hit.\" Rep. Ro Khanna: \"It was a total kiss-up.\" Senate Majority Leader John Thune: \"I think he's going to get some pretty intense questions from a lot of folks and we need answers.\" At the Dec 3 Senate Banking hearing, chair Tim Scott: \"I don't care how rich you are or how indispensable you or others think you are.\" Sen. Bill Hagerty: \"I would give the board of directors of Nvidia an F on corporate governance in this regard.\" Sen. Pete Ricketts: \"I don't believe a single word that you say.\" Sen. Raphael Warnock: \"I think that leadership for you in this moment would look like resigning for good.\" Sen. Ruben Gallego: \"I think you sold out your country.\" On Sunday's shows, Sen. Mark Warner said \"it was outrageous that President Trump somehow could give Jensen Huang a clean bill of health,\" and Republican Brian Fitzpatrick: \"Anytime a government official plays that kind of role in the operations of a private entity, it's a problem.\" The exception: Sen. Ted Cruz said on his podcast, \"I don't get why so many elected officials are eager to try to just destroy Jensen Huang and destroy Nvidia,\" and on Dec 7 that those \"beating up on Jensen Huang are doing a lot of harm.\" After Huang's closed House Intelligence session on Dec 10, Rep. Dan Crenshaw: \"I was hoping to come out of this and be less concerned, and I'm not less concerned.\" Sen. Elizabeth Warren on Dec 9: \"he is now Exhibit A for what happens when we let billionaire Big Tech CEOs set the rules and police themselves.\" At Lutnick's Dec 17 hearing, Warren called Huang \"a man who seemed to think that his corporation's profits were more important than America's national security,\" and Sen. Jim Banks (R-Ind.) said of the Megaspeed affair, \"You realize how crazy this is.\" Sen. Dave McCormick (R-Pa.): \"I don't think we want public officials weighing in. The board needs to make that decision.\" After the board answered his questions, Sen. Cory Booker said its letter \"sheds no light on what was significant enough to reverse the board's stated position.\""
     },
     {
       "head": "Governors",
@@ -20560,18 +20731,18 @@ const TXT = {
     "Export controls: Ives says \"the export question has not been resolved\"; Trump's own post asks NVIDIA to keep reviewing compliance.",
     "Governance credibility: the board reversed itself within days of saying it would not reinstate him; proxy advisers have not weighed in yet.",
     "Political exposure: Democrats promise investigations; Republicans Cotton, Cornyn, Cramer, Curtis, Ricketts, Bacon and the House China, Intelligence and Foreign Affairs chairs want answers; Huang testifies Dec 3.",
-    "Credit: S&P Global put NVIDIA's AA rating on CreditWatch Negative on Nov 25, citing governance; a decision is due within 90 days.",
     "Financial controls: NVIDIA disclosed material weaknesses tied to the Huang investigation and withdrew reliance on prior control conclusions and PwC's controls opinion; the 10-Q is due by Dec 9.",
     "Litigation: a shareholder derivative suit (Jennis v. Huang, Delaware Chancery, filed Dec 4) challenges the reinstatement.",
     "10-Q: material weaknesses, withdrawn internal-control conclusions, SEC, Justice Department, Commerce and state investigations, and export-control fines NVIDIA calls reasonably possible and potentially material.",
-    "Board accountability: Senate Banking asked chair Harvey Jones, directors Suzanne Johnson, John Dabiri and Stephen Neal, and general counsel Tim Teter to testify publicly in January, with subpoenas if they decline; New York's attorney general is probing what the board knew."
+    "Board accountability: Senate Banking asked chair Harvey Jones, directors Suzanne Johnson, John Dabiri and Stephen Neal, and general counsel Tim Teter to testify publicly in January, with subpoenas if they decline; New York's attorney general is probing what the board knew.",
+    "Credit: S&P cut NVIDIA to AA- from AA with a negative outlook on Dec 22, citing deficiencies in executive oversight and tone at the top."
   ],
   "watch": [
-    "Public testimony from NVIDIA's board chair and directors before Senate Banking in January.",
-    "The New York attorney general's probe of what the board knew; the SEC request from Rep. Maxine Waters.",
-    "Outcomes of the SEC, Justice Department and Commerce investigations named in the 10-Q; the derivative suit and class actions.",
-    "Whether NVDA holds above the Dec 15 low ($119.22 close); S&P's CreditWatch decision, due by late February.",
-    "This is the final scheduled update of this page."
+    "Lutnick's written answers to Senate Banking, due noon Dec 24.",
+    "Replies from NVIDIA's board, general counsel and BIS chief Jeffrey Kessler, due Dec 31; public testimony requested before Jan 29.",
+    "Whether Trump signs the Export Controls Modernization Act by Jan 1.",
+    "Any on-the-record confirmation of the Times's Iranian-drone finding.",
+    "Whether NVDA holds above the Dec 15 low ($119.22 close)."
   ],
   "gaps": [
     "World: Israel, China (no comment) and Singapore are the only governments on record; nothing from Taiwan, Japan, Korea, India, the EU or the UK.",
@@ -20579,8 +20750,8 @@ const TXT = {
     "CNN, NBC, CNBC, Bloomberg, Mediaite, The Atlantic and X block automated reading, so many posts are known only through other outlets' reporting (marked secondary). See blocked-sources.md for fixes.",
     "Quotes are counted, not people: Trump accounts for 36 rows, and Taiwan street interviews add about a dozen. No weighting is applied, by design. Sentiment scores are analyst judgments on a −1 to +1 scale. Most Dec 3 senator lines come from an auto-generated hearing transcript and live blogs (secondary_report)."
   ],
-  "recap_label": "Final recap, Thu Dec 17, 2026, evening ET (after Lutnick's Senate Banking hearing)",
-  "recap_file": "NVDA Huang reinstatement recap Dec 17.md",
+  "recap_label": "Update, Wed Dec 23, 2026, evening ET",
+  "recap_file": "NVDA Huang reinstatement recap Dec 23.md",
   "week_review": {
     "dec04": [
       "NVDA ended the two weeks at $138.81: +31.5% on reinstatement day, then down five of the next eight sessions. It is 10.6% above the Nov 20 close but 15.9% below Nov 23, and over the week it lagged the chip index (−7.8% vs +1.9%).",
@@ -20597,10 +20768,86 @@ const TXT = {
       "Wall Street kept Buy ratings but cut targets (Citi $190, UBS $170, Baird $154, StoneX $200); HSBC moved to Hold.",
       "Next checkpoint: Lutnick's Senate Banking appearance on Dec 17. Daily and weekly scheduled runs end with this roundup."
     ]
-  }
+  },
+  "breakout": {
+    "kicker": "New · Dec 22, 2026",
+    "headline": "Times: NVIDIA robot chips found in Iranian drones fired at U.S. forces",
+    "summary": "U.S. officials told The New York Times that NVIDIA Jetson modules were inside Iranian-made drones that failed to explode in attacks on U.S. forces, routed through Malaysia, other Southeast Asian countries and China. No outlet reports a sale by NVIDIA.",
+    "facts": [
+      {
+        "k": "Reported",
+        "v": "Jetson Orin and Thor modules found in recovered Iranian drones (U.S. intelligence, August)"
+      },
+      {
+        "k": "Not reported",
+        "v": "Any sale by NVIDIA to Iran. U.S. chip embargo since 1995"
+      },
+      {
+        "k": "Rests on",
+        "v": "Anonymous U.S. and allied officials. No photos or serial numbers are public"
+      },
+      {
+        "k": "Pushback",
+        "v": "David Sacks: retail parts, a sanctions case, not an export-control failure"
+      }
+    ],
+    "detail_url": "breaking/2026-12-22-drones.html",
+    "detail_label": "What's claimed vs. verified"
+  },
+  "story": [
+    {
+      "date": "Oct 6",
+      "text": "NVDA closes at its record, $239.24.",
+      "href": "#chartI",
+      "link": "Against the pre-crisis high"
+    },
+    {
+      "date": "Oct 29",
+      "text": "A New York Times report on Huang starts the crisis.",
+      "href": "#chartI",
+      "link": "Price since the report"
+    },
+    {
+      "date": "Nov 12",
+      "text": "Huang resigns as CEO.",
+      "href": "#chartE",
+      "link": "Closes and each day's reactions"
+    },
+    {
+      "date": "Nov 23",
+      "text": "NVIDIA's board reinstates him, citing input from senior levels of the U.S. government. NVDA +31.5%.",
+      "href": "#voices",
+      "link": "Who said what"
+    },
+    {
+      "date": "Dec 3",
+      "text": "Huang testifies to Senate Banking; Sen. Jim Banks presses him on a separate Iran chip link.",
+      "href": "#hearings",
+      "link": "Hearings tracker"
+    },
+    {
+      "date": "Dec 9-10",
+      "text": "A late 10-Q reports material weaknesses; Huang's closed House Intelligence session.",
+      "href": "#risks",
+      "link": "Risks"
+    },
+    {
+      "date": "Dec 17",
+      "text": "Lutnick testifies; Senate Banking asks the board chair and three directors to testify in January.",
+      "href": "#hearings",
+      "link": "Hearings tracker"
+    },
+    {
+      "date": "Dec 22",
+      "text": "S&P cuts NVIDIA to AA-; the Times reports NVIDIA Jetson modules in Iranian drones, citing anonymous officials.",
+      "href": "breaking/2026-12-22-drones.html",
+      "link": "Read the drones page",
+      "now": true
+    }
+  ]
 };
 const HEAR = {
-  "as_of": "2026-12-18",
+  "as_of": "2026-12-23",
   "note": "Congressional hearings, interviews and testimony requests about NVIDIA, Jensen Huang's reinstatement, or AI chip exports to China. Added Dec 18 at David's request. Each scheduled update checks the committee calendars below and the news, then edits this file. status: requested | agreed | scheduled | held | written | declined | subpoenaed.",
   "upcoming": [
     {
@@ -20613,9 +20860,18 @@ const HEAR = {
       "deadline": "Reply due Dec 31",
       "detail": "Scott and Warren say they will use subpoenas if the directors decline. Warren chairs the committee from January.",
       "sources": [
-        {"name": "TechCrunch, Dec 17", "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/"},
-        {"name": "Roll Call, Dec 17", "url": "http://www.rollcall.com/2026/12/17/additional-nvidia-commerce-officials-summoned-for-hearings"},
-        {"name": "Tom's Hardware, Dec 18", "url": "https://www.tomshardware.com/tech-industry/policy/senate-summons-nvidia-board-members-and-general-counsel-in-chip-smuggling-probe-bis-boss-jeffrey-kessler-also-called-to-give-testimony"}
+        {
+          "name": "TechCrunch, Dec 17",
+          "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/"
+        },
+        {
+          "name": "Roll Call, Dec 17",
+          "url": "http://www.rollcall.com/2026/12/17/additional-nvidia-commerce-officials-summoned-for-hearings"
+        },
+        {
+          "name": "Tom's Hardware, Dec 18",
+          "url": "https://www.tomshardware.com/tech-industry/policy/senate-summons-nvidia-board-members-and-general-counsel-in-chip-smuggling-probe-bis-boss-jeffrey-kessler-also-called-to-give-testimony"
+        }
       ]
     },
     {
@@ -20628,7 +20884,10 @@ const HEAR = {
       "deadline": "Reply due Dec 31",
       "detail": "Teter already sat for a closed House interview on Dec 2; his account was read as contradicting Huang's.",
       "sources": [
-        {"name": "Roll Call, Dec 17", "url": "http://www.rollcall.com/2026/12/17/additional-nvidia-commerce-officials-summoned-for-hearings"}
+        {
+          "name": "Roll Call, Dec 17",
+          "url": "http://www.rollcall.com/2026/12/17/additional-nvidia-commerce-officials-summoned-for-hearings"
+        }
       ]
     },
     {
@@ -20641,7 +20900,10 @@ const HEAR = {
       "deadline": "Reply due Dec 31",
       "detail": "Letter sent to NVIDIA's outside counsel.",
       "sources": [
-        {"name": "TechCrunch, Dec 17", "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/"}
+        {
+          "name": "TechCrunch, Dec 17",
+          "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/"
+        }
       ]
     },
     {
@@ -20654,7 +20916,10 @@ const HEAR = {
       "deadline": "",
       "detail": "Reported to have agreed to appear voluntarily; senators warned him not to change his mind.",
       "sources": [
-        {"name": "Roll Call, Dec 17", "url": "http://www.rollcall.com/2026/12/17/additional-nvidia-commerce-officials-summoned-for-hearings"}
+        {
+          "name": "Roll Call, Dec 17",
+          "url": "http://www.rollcall.com/2026/12/17/additional-nvidia-commerce-officials-summoned-for-hearings"
+        }
       ]
     },
     {
@@ -20667,7 +20932,10 @@ const HEAR = {
       "deadline": "Noon, Dec 24",
       "detail": "Follow-up to his Dec 17 public testimony.",
       "sources": [
-        {"name": "Tom's Hardware, Dec 18", "url": "https://www.tomshardware.com/tech-industry/policy/senate-summons-nvidia-board-members-and-general-counsel-in-chip-smuggling-probe-bis-boss-jeffrey-kessler-also-called-to-give-testimony"}
+        {
+          "name": "Tom's Hardware, Dec 18",
+          "url": "https://www.tomshardware.com/tech-industry/policy/senate-summons-nvidia-board-members-and-general-counsel-in-chip-smuggling-probe-bis-boss-jeffrey-kessler-also-called-to-give-testimony"
+        }
       ]
     },
     {
@@ -20680,7 +20948,10 @@ const HEAR = {
       "deadline": "",
       "detail": "Coons (incoming Foreign Relations chair) wants Rubio under oath; Warner (incoming Intelligence chair) says Congress must hear from Rubio and Greer; Scott wants Bessent and Greer at Banking. Rubio said he expects to testify.",
       "sources": [
-        {"name": "Bloomberg Government, Dec 17", "url": "https://news.bgov.com/bloomberg-government-news/senators-target-rubio-bessent-greer-as-nvidia-scandal-grows"}
+        {
+          "name": "Bloomberg Government, Dec 17",
+          "url": "https://news.bgov.com/bloomberg-government-news/senators-target-rubio-bessent-greer-as-nvidia-scandal-grows"
+        }
       ]
     },
     {
@@ -20693,41 +20964,170 @@ const HEAR = {
       "deadline": "",
       "detail": "Meeks says the new Congress will hold more NVIDIA hearings and compare Teter's and Huang's testimony.",
       "sources": [
-        {"name": "Seeking Alpha, Dec 2", "url": "https://seekingalpha.com/news/4678700-meeks-says-congress-to-hold-more-nvidia-hearings-in-2027?feed_item_type=news"}
+        {
+          "name": "Seeking Alpha, Dec 2",
+          "url": "https://seekingalpha.com/news/4678700-meeks-says-congress-to-hold-more-nvidia-hearings-in-2027?feed_item_type=news"
+        }
       ]
     }
   ],
   "held": [
-    {"date": "2026-12-01", "who": "Jensen Huang", "committee": "House Foreign Affairs + Select Committee on the CCP", "format": "Closed transcribed interview, under oath (nearly 12 hours)", "sources": [{"name": "NPR, Dec 4", "url": "https://www.npr.org/2026/12/04/nx-s1-6066030/jensen-huang-nvidia-house-testimony"}]},
-    {"date": "2026-12-02", "who": "Tim Teter (NVIDIA general counsel)", "committee": "House Foreign Affairs + Select Committee on the CCP", "format": "Closed transcribed interview; transcript released Dec 7", "sources": [{"name": "House China Committee", "url": "https://chinaselectcommittee.house.gov/media/press-releases/chairmen-moolenaar-and-mast-release-complete-transcript-of-nvidia-general-counsel-tim-teter-s-transcribed-interview"}]},
-    {"date": "2026-12-03", "who": "Jensen Huang", "committee": "Senate Banking", "format": "Public hearing", "sources": [{"name": "Motley Fool, Dec 18", "url": "https://www.fool.com/investing/2026/12/18/nvidia-ceo-jensen-huang-congressional-hearings-december-what-investors-should-know/"}]},
-    {"date": "2026-12-10", "who": "Jensen Huang", "committee": "House Intelligence", "format": "Closed classified session", "sources": [{"name": "ABC News", "url": "https://abcnews.com/Politics/nvidia-ceo-jensen-huang-returning-house-classified-hearing/story?id=138757435"}]},
-    {"date": "2026-12-17", "who": "Howard Lutnick (Commerce Secretary)", "committee": "Senate Banking", "format": "Public hearing, after a Dec 3 subpoena vote", "sources": [{"name": "PBS NewsHour", "url": "https://www.pbs.org/newshour/politics/watch-live-lutnick-faces-senate-questioning-on-oversight-of-nvidia-chip-exports-to-china"}]}
+    {
+      "date": "2026-12-01",
+      "who": "Jensen Huang",
+      "committee": "House Foreign Affairs + Select Committee on the CCP",
+      "format": "Closed transcribed interview, under oath (nearly 12 hours)",
+      "sources": [
+        {
+          "name": "NPR, Dec 4",
+          "url": "https://www.npr.org/2026/12/04/nx-s1-6066030/jensen-huang-nvidia-house-testimony"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "who": "Tim Teter (NVIDIA general counsel)",
+      "committee": "House Foreign Affairs + Select Committee on the CCP",
+      "format": "Closed transcribed interview; transcript released Dec 7",
+      "sources": [
+        {
+          "name": "House China Committee",
+          "url": "https://chinaselectcommittee.house.gov/media/press-releases/chairmen-moolenaar-and-mast-release-complete-transcript-of-nvidia-general-counsel-tim-teter-s-transcribed-interview"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "who": "Jensen Huang",
+      "committee": "Senate Banking",
+      "format": "Public hearing",
+      "sources": [
+        {
+          "name": "Motley Fool, Dec 18",
+          "url": "https://www.fool.com/investing/2026/12/18/nvidia-ceo-jensen-huang-congressional-hearings-december-what-investors-should-know/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "who": "Jensen Huang",
+      "committee": "House Intelligence",
+      "format": "Closed classified session",
+      "sources": [
+        {
+          "name": "ABC News",
+          "url": "https://abcnews.com/Politics/nvidia-ceo-jensen-huang-returning-house-classified-hearing/story?id=138757435"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "who": "Howard Lutnick (Commerce Secretary)",
+      "committee": "Senate Banking",
+      "format": "Public hearing, after a Dec 3 subpoena vote",
+      "sources": [
+        {
+          "name": "PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/politics/watch-live-lutnick-faces-senate-questioning-on-oversight-of-nvidia-chip-exports-to-china"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "who": "NVIDIA board (written answers to Sen. Cory Booker)",
+      "committee": "Senate Judiciary antitrust subcommittee (ranking member)",
+      "format": "Letter answering questions on the reinstatement",
+      "detail": "The board said it spoke with DNI Jay Clayton and Treasury Secretary Scott Bessent before reinstating Huang and got assurance from Cliff Sims that Huang \"did not pose a national security risk.\" Booker: it \"sheds no light\" on why the board reversed itself.",
+      "sources": [
+        {
+          "name": "AP via KSAT, Dec 18",
+          "url": "https://www.ksat.com/business/2026/12/18/nvidia-shares-some-details-and-faces-more-questions-on-jensen-huangs-reinstatement-as-ceo/"
+        }
+      ]
+    }
   ],
   "watchlist": {
     "senate": [
-      {"committee": "Banking, Housing and Urban Affairs", "why": "Leads the NVIDIA probe; oversees BIS export controls", "url": "https://www.banking.senate.gov/hearings"},
-      {"committee": "Foreign Relations", "why": "Coons wants Rubio under oath", "url": "https://www.foreign.senate.gov/hearings"},
-      {"committee": "Intelligence", "why": "Warner wants Rubio and Greer", "url": "https://www.intelligence.senate.gov/hearings"},
-      {"committee": "Commerce, Science and Transportation", "why": "Chips and tech policy", "url": "https://www.commerce.senate.gov/hearings"},
-      {"committee": "Judiciary", "why": "DOJ side of the chip-smuggling case", "url": "https://www.judiciary.senate.gov/committee-activity/hearings"}
+      {
+        "committee": "Banking, Housing and Urban Affairs",
+        "why": "Leads the NVIDIA probe; oversees BIS export controls",
+        "url": "https://www.banking.senate.gov/hearings"
+      },
+      {
+        "committee": "Foreign Relations",
+        "why": "Coons wants Rubio under oath",
+        "url": "https://www.foreign.senate.gov/hearings"
+      },
+      {
+        "committee": "Intelligence",
+        "why": "Warner wants Rubio and Greer",
+        "url": "https://www.intelligence.senate.gov/hearings"
+      },
+      {
+        "committee": "Commerce, Science and Transportation",
+        "why": "Chips and tech policy",
+        "url": "https://www.commerce.senate.gov/hearings"
+      },
+      {
+        "committee": "Judiciary",
+        "why": "DOJ side of the chip-smuggling case",
+        "url": "https://www.judiciary.senate.gov/committee-activity/hearings"
+      }
     ],
     "house": [
-      {"committee": "Foreign Affairs", "why": "Export controls; ran the Huang and Teter interviews", "url": "https://foreignaffairs.house.gov/hearings"},
-      {"committee": "Select Committee on the CCP", "why": "Co-ran the interviews; released the Teter transcript", "url": "https://chinaselectcommittee.house.gov/"},
-      {"committee": "Intelligence", "why": "Held Huang's classified session", "url": "https://intelligence.house.gov/"},
-      {"committee": "Energy and Commerce", "why": "Chips and AI policy", "url": "https://energycommerce.house.gov/"},
-      {"committee": "Oversight", "why": "Administration conduct", "url": "https://oversight.house.gov/"}
+      {
+        "committee": "Foreign Affairs",
+        "why": "Export controls; ran the Huang and Teter interviews",
+        "url": "https://foreignaffairs.house.gov/hearings"
+      },
+      {
+        "committee": "Select Committee on the CCP",
+        "why": "Co-ran the interviews; released the Teter transcript",
+        "url": "https://chinaselectcommittee.house.gov/"
+      },
+      {
+        "committee": "Intelligence",
+        "why": "Held Huang's classified session",
+        "url": "https://intelligence.house.gov/"
+      },
+      {
+        "committee": "Energy and Commerce",
+        "why": "Chips and AI policy",
+        "url": "https://energycommerce.house.gov/"
+      },
+      {
+        "committee": "Oversight",
+        "why": "Administration conduct",
+        "url": "https://oversight.house.gov/"
+      }
     ],
     "calendars": [
-      {"name": "Congress.gov committee schedule", "url": "https://www.congress.gov/committee-schedule"},
-      {"name": "House committee repository", "url": "https://docs.house.gov/Committee/Calendar/ByWeek.aspx"},
-      {"name": "Senate hearings and meetings", "url": "https://www.senate.gov/committees/hearings_meetings.htm"}
+      {
+        "name": "Congress.gov committee schedule",
+        "url": "https://www.congress.gov/committee-schedule"
+      },
+      {
+        "name": "House committee repository",
+        "url": "https://docs.house.gov/Committee/Calendar/ByWeek.aspx"
+      },
+      {
+        "name": "Senate hearings and meetings",
+        "url": "https://www.senate.gov/committees/hearings_meetings.htm"
+      }
     ],
-    "search_terms": ["Nvidia testify", "Nvidia subpoena", "Nvidia hearing", "chip export hearing", "export controls hearing", "Bureau of Industry and Security hearing", "Kessler testify", "Teter testify", "Harvey Jones Nvidia Senate"]
+    "search_terms": [
+      "Nvidia testify",
+      "Nvidia subpoena",
+      "Nvidia hearing",
+      "chip export hearing",
+      "export controls hearing",
+      "Bureau of Industry and Security hearing",
+      "Kessler testify",
+      "Teter testify",
+      "Harvey Jones Nvidia Senate"
+    ]
   }
-}
-;
+};
 const R = DATA.reactions;
 const GL = {news_media:"News media",tech_media:"Tech media",tech_industry:"Tech industry",administration:"Trump administration",congress:"Congress",governor:"Governors",political_media:"Political media",political_org:"Political orgs",market_analyst:"Market analysts",investor:"Investors",ecosystem_commentary:"AI ecosystem commentary",governance_expert:"Governance experts",natsec_expert:"National security experts",civil_society:"Civil society",anti_ai_activist:"Anti-AI activists",social_public:"Public social posts",world_leader:"World leaders",foreign_state_media:"Foreign state media"};
 const label = g => GL[g] || g;
@@ -21044,6 +21444,15 @@ function fund(){
   document.getElementById("fundBody").innerHTML=h;
 }
 
+function breakout(){
+  const B=TXT.breakout, S=TXT.story;
+  if(B&&B.headline){const el=document.getElementById("breakout");el.hidden=false;
+    el.innerHTML=`<div class="k">${esc(B.kicker)}</div><h2>${esc(B.headline)}</h2><p>${esc(B.summary)}</p>`
+      +`<ul class="facts">${(B.facts||[]).map(f=>`<li><b>${esc(f.k)}</b>${esc(f.v)}</li>`).join("")}</ul>`
+      +`<div class="blinks"><a class="btn primary" href="${esc(B.detail_url)}">${esc(B.detail_label)}</a>`+(S&&S.length?`<a class="btn" href="#story">How this fits the story so far</a>`:"")+`</div>`;}
+  if(S&&S.length){document.getElementById("storyWrap").hidden=false;
+    document.getElementById("storyList").innerHTML=S.map(x=>`<li class="${x.now?"now":""}"><div class="d">${esc(x.date)}${x.now?" · new":""}</div><p class="t">${esc(x.text)}</p>${x.href?`<a href="${esc(x.href)}">${esc(x.link)}</a>`:""}</li>`).join("");}
+}
 function hearings(){
   if(!HEAR||!HEAR.upcoming){document.getElementById("hearings").style.display="none";return;}
   const fd=s=>new Date(s+"T12:00:00").toLocaleDateString("en-US",{month:"short",day:"numeric"});
@@ -21055,7 +21464,7 @@ function hearings(){
   const w=HEAR.watchlist||{},li=a=>(a||[]).map(c=>`<li><a href="${esc(c.url)}" target="_blank" rel="noopener">${esc(c.committee||c.name)}</a>${c.why?": "+esc(c.why):""}</li>`).join("");
   document.getElementById("hearWL").innerHTML=`<div><b>Senate</b><ul>${li(w.senate)}</ul></div><div><b>House</b><ul>${li(w.house)}</ul></div><div><b>Calendars</b><ul>${li(w.calendars)}</ul></div>`;
 }
-function render(){text();hearings();tilesFin();chartG();chartH();preCrisis();fund();chartA();chartB();chartC();chartD();chartE();chartF();table();}
+function render(){text();breakout();hearings();tilesFin();chartG();chartH();preCrisis();fund();chartA();chartB();chartC();chartD();chartE();chartF();table();}
 // theme
 const btn=document.getElementById("themeBtn"),lbl=document.getElementById("themeLbl");
 function isDark(){const t=document.documentElement.dataset.theme;return t?t==="dark":matchMedia("(prefers-color-scheme: dark)").matches;}

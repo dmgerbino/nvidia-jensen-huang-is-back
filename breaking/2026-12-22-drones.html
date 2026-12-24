@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NVIDIA robot chips reported in Iranian drones</title>
+<meta name="claude:search" content="A preview of a breaking-news lead for an ongoing report on NVIDIA and Jensen Huang's reinstatement. It shows how a new development is presented on top and links back into the full report through a story-so-far timeline. Styled like a newspaper explainer, with a timeline and fact list.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+<style>:root{font-size:16px;color-scheme:light;
+  --base:#F7F6F3;--surface:#FFFFFF;--border:#E2DFD8;--text:#1A1918;--muted:#5C5750;--faint:#898781;
+  --grid:#e1e0d9;--axis:#c3c2b7;--accent:#C8412D;
+  --support:#2a78d6;--oppose:#e34948;--mixed:#8f8d86;--neutral:#c9c7bf;--line:#2a78d6;--band1:#ecebe6;--band2:#e1e0d9;--band3:#d3d1c9}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;
+  --base:#000000;--surface:#0D0D0D;--border:#1F1F1F;--text:#F0EDEA;--muted:#A8A49E;--faint:#888580;
+  --grid:#2c2c2a;--axis:#383835;--accent:#FF6B52;
+  --support:#3987e5;--oppose:#e66767;--mixed:#8f8d86;--neutral:#5a5955;--line:#3987e5;--band1:#1a1a19;--band2:#242422;--band3:#30302d}}
+:root[data-theme="dark"]{color-scheme:dark;
+  --base:#000000;--surface:#0D0D0D;--border:#1F1F1F;--text:#F0EDEA;--muted:#A8A49E;--faint:#888580;
+  --grid:#2c2c2a;--axis:#383835;--accent:#FF6B52;
+  --support:#3987e5;--oppose:#e66767;--mixed:#8f8d86;--neutral:#5a5955;--line:#3987e5;--band1:#1a1a19;--band2:#242422;--band3:#30302d}
+*{box-sizing:border-box}
+body{margin:0;background:var(--base);color:var(--text);font:1rem/1.5 "IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif}
+.prose,.lede,.voices p,.list li{font-family:"Source Serif 4",Georgia,serif}
+.kicker{font-size:.875rem;color:var(--muted);margin:0 0 8px;text-transform:uppercase;letter-spacing:.04em}
+.lede{font-size:1.25rem;line-height:1.5;color:var(--text);margin:16px 0 0}
+.sec{font-size:1.563rem;margin:48px 0 16px}
+.voices{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+.voices h3{font-size:1rem;margin:0 0 8px}.voices p{margin:0;color:var(--text)}
+.list{margin:0;padding-left:24px}.list li{margin:0 0 8px}
+.kv td:first-child{color:var(--muted)}.kv td.n{white-space:normal}
+.tile .d{font-size:.875rem;color:var(--muted)}
+.pending{font-size:.875rem;color:var(--muted);border:1px dashed var(--border);border-radius:8px;padding:16px}
+main{max-width:1040px;margin:0 auto;padding:24px 16px 64px}
+h1{font-size:1.953rem;line-height:1.2;margin:0 0 8px}
+h2{font-size:1.25rem;margin:0 0 8px}
+p,small,.note{color:var(--muted)}
+.note{font-size:.875rem;margin:8px 0 0}
+header{display:flex;justify-content:space-between;gap:16px;align-items:flex-start;flex-wrap:wrap;margin-bottom:24px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:16px;margin:0 0 24px}
+.tile,.card{background:var(--surface);border:1px solid var(--border);border-radius:8px}
+.tile{padding:16px}
+.tile .l{font-size:.875rem;color:var(--muted)} .tile .v{font-size:1.563rem;font-weight:600}
+.card{padding:24px;margin:0 0 24px}
+.card .sub{font-size:.875rem;color:var(--muted);margin:0 0 16px}
+.legend{display:flex;gap:16px;flex-wrap:wrap;font-size:.875rem;color:var(--muted);margin:0 0 8px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:8px;vertical-align:-1px}
+svg{display:block;width:100%;height:auto;overflow:visible}
+svg text{fill:var(--muted);font-size:14px;font-family:inherit}
+svg text.ink{fill:var(--text)}
+.grid{stroke:var(--grid);stroke-width:1}
+.axis{stroke:var(--axis);stroke-width:1}
+.hit{fill:transparent;cursor:pointer}
+.plot{overflow-x:auto;-webkit-overflow-scrolling:touch}
+#tip{position:fixed;pointer-events:none;max-width:320px;background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:8px 16px;font-size:.875rem;color:var(--text);box-shadow:0 4px 16px rgba(0,0,0,.12);display:none;z-index:9}
+#tip b{display:block} #tip span{color:var(--muted)}
+.toggle{display:flex;align-items:center;gap:8px;font-size:.875rem;color:var(--muted)}
+.toggle button{font:inherit;background:var(--surface);color:var(--text);border:1px solid var(--border);border-radius:16px;padding:8px 16px;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+a{color:inherit}
+table{width:100%;border-collapse:collapse;font-size:.875rem}
+th,td{text-align:left;padding:8px;border-bottom:1px solid var(--border);vertical-align:top}
+td.n{font-variant-numeric:tabular-nums;white-space:nowrap}
+details summary{cursor:pointer;font-weight:600}
+.tablewrap{overflow-x:auto}
+.hear{display:grid;gap:16px}
+.hr{border-top:1px solid var(--border);padding-top:16px}.hr:first-child{border-top:0;padding-top:0}
+.hr h3{font-size:1rem;margin:0 0 4px}.hr .m{font-size:.875rem;color:var(--muted);margin:0 0 4px}
+.hr .d{font-family:"Source Serif 4",Georgia,serif;margin:0 0 4px}
+.badge{display:inline-block;font-size:.75rem;font-weight:600;border:1px solid var(--border);border-radius:12px;padding:2px 8px;margin-right:8px;color:var(--text)}
+.badge.hot{border-color:var(--accent);color:var(--accent)}
+.wl{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;font-size:.875rem}
+.wl ul{margin:8px 0 0;padding-left:20px}.wl li{margin:0 0 4px}
+@media (max-width:600px){.card{padding:16px}}
+
+.preview{font-size:.75rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--muted);
+  border:1px dashed var(--border);border-radius:8px;padding:8px 16px;margin:0 0 16px}
+.brk{border-left:4px solid var(--accent);background:var(--surface);border-radius:8px;border-top:1px solid var(--border);
+  border-right:1px solid var(--border);border-bottom:1px solid var(--border);padding:16px 24px;margin:0 0 24px}
+.brk .k{font-size:.75rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);margin:0 0 4px}
+.brk h2{font-size:1.25rem;line-height:1.3;margin:0 0 8px}
+.brk p{margin:0 0 8px;font-family:"Source Serif 4",Georgia,serif;color:var(--text)}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:8px 16px;margin:8px 0 16px;padding:0;list-style:none}
+.facts li{font-size:.875rem;color:var(--text);border-top:1px solid var(--border);padding-top:8px}
+.facts b{display:block;font-size:.75rem;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);font-weight:600}
+.links{display:flex;flex-wrap:wrap;gap:8px}
+.btn{display:inline-block;font-size:.875rem;font-weight:600;text-decoration:none;border:1px solid var(--border);
+  border-radius:16px;padding:8px 16px;background:var(--surface);color:var(--text)}
+.btn.primary{border-color:var(--accent);color:var(--accent)}
+.ghost{opacity:.55}
+.tl{list-style:none;margin:0;padding:0 0 0 16px;border-left:2px solid var(--border)}
+.tl li{position:relative;margin:0 0 16px;padding-left:16px}
+.tl li::before{content:"";position:absolute;left:-25px;top:6px;width:12px;height:12px;border-radius:50%;
+  background:var(--surface);border:2px solid var(--axis)}
+.tl li.now::before{background:var(--accent);border-color:var(--accent)}
+.tl .d{font-size:.75rem;font-weight:600;color:var(--muted);text-transform:uppercase;letter-spacing:.04em}
+.tl .t{font-family:"Source Serif 4",Georgia,serif;color:var(--text);margin:0}
+.tl a{font-size:.875rem}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin:0 0 24px}
+.fact{background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:16px}
+.fact .v{font-size:1.563rem;font-weight:600;color:var(--text)}
+.fact p{font-size:.875rem;margin:4px 0 8px}
+.fact a{font-size:.875rem}
+.bar{position:sticky;bottom:0;background:var(--surface);border-top:1px solid var(--border);padding:12px 16px;
+  display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;font-size:.875rem}
+.bar a{font-weight:600;color:var(--accent);text-decoration:none}
+.st{font-weight:600}.st.c{color:var(--accent)}.st.v{color:var(--support)}
+</style></head><body><main>
+<p class="kicker">Breaking · Dec 22, 2026 · part of the NVIDIA and Jensen Huang story</p>
+<h1>NVIDIA robot chips reported in Iranian drones</h1>
+<p class="lede">On Dec 22, The New York Times reported that U.S. intelligence found NVIDIA Jetson Orin and Thor modules in Iranian-made drones that failed to explode in attacks on U.S. forces. Officials said middlemen moved them this year through Malaysia, other Southeast Asian countries and China. No outlet reports a sale by NVIDIA.</p>
+<section class="card" style="margin-top:24px"><h2>Claimed vs. verified</h2>
+<div class="tablewrap"><table>
+<tr><th>Point</th><th>Status</th></tr>
+<tr><td>Jetson parts found in Iranian drones</td><td><span class="st c">Claimed.</span> Anonymous officials only; no public photos, serial numbers or teardown.</td></tr>
+<tr><td>Route through Southeast Asia and China</td><td><span class="st c">Claimed.</span> Same sources. Malaysia denies helping smugglers (Breitbart).</td></tr>
+<tr><td>Jetson modules end up in enemy drones</td><td><span class="st v">Backed elsewhere.</span> Ukraine documented Jetson Orin in Russian drones (Tom's Hardware).</td></tr>
+<tr><td>Jetson is sold off the shelf</td><td><span class="st v">Verified.</span> $399 and $5,499 retail kits (DroneXL).</td></tr>
+<tr><td>Selling chips to Iran is illegal</td><td><span class="st v">Verified.</span> U.S. embargo since 1995.</td></tr>
+</table></div><p class="note">The Times article itself could not be opened here; its details come from outlets that quoted it.</p></section>
+<section class="card"><h2>Responses</h2><ul class="list">
+<li>NVIDIA (spokesman John Rizzo): "We oppose use of our products by any adverse military, and support efforts to combat diversion and misuse."</li>
+<li>Sen. Tom Cotton: "A revolting example of why the Export Controls Modernization Act is so badly needed."</li>
+<li>David Sacks: "Another misleading NYT hit piece." He says the parts are mass-market and this is a sanctions case.</li>
+<li>Trump, asked whether he'll sign the act: "We'll see." He has until Jan 1.</li>
+</ul></section>
+<section class="card"><h2>How this fits the larger story</h2><p class="sub">The same diversion question Huang faced in the House and Senate after his reinstatement.</p><ol class="tl"><li class=""><div class="d">Oct 6</div><p class="t">NVDA closes at its record, $239.24.</p><a href="../index.html#chartI">Against the pre-crisis high in the full report</a></li><li class=""><div class="d">Oct 29</div><p class="t">A New York Times report on Huang starts the crisis.</p><a href="../index.html#chartI">Price since the report in the full report</a></li><li class=""><div class="d">Nov 12</div><p class="t">Huang resigns as CEO.</p><a href="../index.html#chartE">Closes and each day's reactions in the full report</a></li><li class=""><div class="d">Nov 23</div><p class="t">NVIDIA's board reinstates him, citing input from senior levels of the U.S. government. NVDA +31.5%.</p><a href="../index.html#voices">Who said what in the full report</a></li><li class=""><div class="d">Dec 3</div><p class="t">Huang testifies to Senate Banking; Sen. Jim Banks presses him on a separate Iran chip link.</p><a href="../index.html#hearings">Hearings tracker in the full report</a></li><li class=""><div class="d">Dec 9-10</div><p class="t">A late 10-Q reports material weaknesses; Huang's closed House Intelligence session.</p><a href="../index.html#risks">Risks in the full report</a></li><li class=""><div class="d">Dec 17</div><p class="t">Lutnick testifies; Senate Banking asks the board chair and three directors to testify in January.</p><a href="../index.html#hearings">Hearings tracker in the full report</a></li><li class="now"><div class="d">Dec 22 · you are here</div><p class="t">S&P cuts NVIDIA to AA-; the Times reports NVIDIA Jetson modules in Iranian drones, citing anonymous officials.</p></li></ol></section>
+<section class="card"><h2>Sources</h2><ul class="list"><li><a href="https://thenextweb.com/news/nvidia-chips-iranian-drones-us-forces-nyt" rel="noopener">The Next Web</a></li><li><a href="https://dronexl.co/2026/12/23/nvidia-jetson-chips-iranian-drones-us-forces/" rel="noopener">DroneXL</a></li><li><a href="https://www.israelhayom.com/2026/12/23/nvidia-chips-found-in-iranian-drones/" rel="noopener">Israel Hayom</a></li><li><a href="https://www.timesofisrael.com/nvidia-chips-found-in-iranian-drones-used-to-attack-us-troops-in-middle-east-nyt" rel="noopener">Times of Israel</a></li><li><a href="https://www.ibtimes.co.uk/nvidia-chips-iranian-drones-us-forces-1840702" rel="noopener">IBTimes UK</a></li><li><a href="https://www.benzinga.com/markets/tech/26/12/64397692/david-sacks-slams-misleading-nvidia-iran-drone-report-says-mass-market-jetson-chips-are-available-on-amazon-ebay-this-is-not-an-export-control-failure" rel="noopener">Benzinga (David Sacks)</a></li><li><a href="https://www.breitbart.com/middle-east/2026/12/23/anonymous-report-claims-nvidia-chips-found-in-iranian-drones/" rel="noopener">Breitbart</a></li><li><a href="https://www.tomshardware.com/tech-industry/drones/nvidia-jetson-orin-guided-the-russian-ai-drone-that-killed-three-civilians-in-ukraine-forensic-teams-say" rel="noopener">Tom's Hardware (Russian drone teardown)</a></li><li><a href="https://dailycaller.com/2026/12/23/iran-drones-american-chips-nvidia-middle-east-trump-lutnick-china/" rel="noopener">Daily Caller</a></li></ul></section>
+</main>
+<div class="bar"><span>Part of: NVIDIA reinstates Jensen Huang, from the start</span><a href="../index.html">Open the full report →</a></div></body></html>

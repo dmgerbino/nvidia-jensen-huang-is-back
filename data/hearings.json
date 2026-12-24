@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-18",
+  "as_of": "2026-12-23",
   "note": "Congressional hearings, interviews and testimony requests about NVIDIA, Jensen Huang's reinstatement, or AI chip exports to China. Added Dec 18 at David's request. Each scheduled update checks the committee calendars below and the news, then edits this file. status: requested | agreed | scheduled | held | written | declined | subpoenaed.",
   "upcoming": [
     {
@@ -12,9 +12,18 @@
       "deadline": "Reply due Dec 31",
       "detail": "Scott and Warren say they will use subpoenas if the directors decline. Warren chairs the committee from January.",
       "sources": [
-        {"name": "TechCrunch, Dec 17", "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/"},
-        {"name": "Roll Call, Dec 17", "url": "http://www.rollcall.com/2026/12/17/additional-nvidia-commerce-officials-summoned-for-hearings"},
-        {"name": "Tom's Hardware, Dec 18", "url": "https://www.tomshardware.com/tech-industry/policy/senate-summons-nvidia-board-members-and-general-counsel-in-chip-smuggling-probe-bis-boss-jeffrey-kessler-also-called-to-give-testimony"}
+        {
+          "name": "TechCrunch, Dec 17",
+          "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/"
+        },
+        {
+          "name": "Roll Call, Dec 17",
+          "url": "http://www.rollcall.com/2026/12/17/additional-nvidia-commerce-officials-summoned-for-hearings"
+        },
+        {
+          "name": "Tom's Hardware, Dec 18",
+          "url": "https://www.tomshardware.com/tech-industry/policy/senate-summons-nvidia-board-members-and-general-counsel-in-chip-smuggling-probe-bis-boss-jeffrey-kessler-also-called-to-give-testimony"
+        }
       ]
     },
     {
@@ -27,7 +36,10 @@
       "deadline": "Reply due Dec 31",
       "detail": "Teter already sat for a closed House interview on Dec 2; his account was read as contradicting Huang's.",
       "sources": [
-        {"name": "Roll Call, Dec 17", "url": "http://www.rollcall.com/2026/12/17/additional-nvidia-commerce-officials-summoned-for-hearings"}
+        {
+          "name": "Roll Call, Dec 17",
+          "url": "http://www.rollcall.com/2026/12/17/additional-nvidia-commerce-officials-summoned-for-hearings"
+        }
       ]
     },
     {
@@ -40,7 +52,10 @@
       "deadline": "Reply due Dec 31",
       "detail": "Letter sent to NVIDIA's outside counsel.",
       "sources": [
-        {"name": "TechCrunch, Dec 17", "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/"}
+        {
+          "name": "TechCrunch, Dec 17",
+          "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/"
+        }
       ]
     },
     {
@@ -53,7 +68,10 @@
       "deadline": "",
       "detail": "Reported to have agreed to appear voluntarily; senators warned him not to change his mind.",
       "sources": [
-        {"name": "Roll Call, Dec 17", "url": "http://www.rollcall.com/2026/12/17/additional-nvidia-commerce-officials-summoned-for-hearings"}
+        {
+          "name": "Roll Call, Dec 17",
+          "url": "http://www.rollcall.com/2026/12/17/additional-nvidia-commerce-officials-summoned-for-hearings"
+        }
       ]
     },
     {
@@ -66,7 +84,10 @@
       "deadline": "Noon, Dec 24",
       "detail": "Follow-up to his Dec 17 public testimony.",
       "sources": [
-        {"name": "Tom's Hardware, Dec 18", "url": "https://www.tomshardware.com/tech-industry/policy/senate-summons-nvidia-board-members-and-general-counsel-in-chip-smuggling-probe-bis-boss-jeffrey-kessler-also-called-to-give-testimony"}
+        {
+          "name": "Tom's Hardware, Dec 18",
+          "url": "https://www.tomshardware.com/tech-industry/policy/senate-summons-nvidia-board-members-and-general-counsel-in-chip-smuggling-probe-bis-boss-jeffrey-kessler-also-called-to-give-testimony"
+        }
       ]
     },
     {
@@ -79,7 +100,10 @@
       "deadline": "",
       "detail": "Coons (incoming Foreign Relations chair) wants Rubio under oath; Warner (incoming Intelligence chair) says Congress must hear from Rubio and Greer; Scott wants Bessent and Greer at Banking. Rubio said he expects to testify.",
       "sources": [
-        {"name": "Bloomberg Government, Dec 17", "url": "https://news.bgov.com/bloomberg-government-news/senators-target-rubio-bessent-greer-as-nvidia-scandal-grows"}
+        {
+          "name": "Bloomberg Government, Dec 17",
+          "url": "https://news.bgov.com/bloomberg-government-news/senators-target-rubio-bessent-greer-as-nvidia-scandal-grows"
+        }
       ]
     },
     {
@@ -92,37 +116,167 @@
       "deadline": "",
       "detail": "Meeks says the new Congress will hold more NVIDIA hearings and compare Teter's and Huang's testimony.",
       "sources": [
-        {"name": "Seeking Alpha, Dec 2", "url": "https://seekingalpha.com/news/4678700-meeks-says-congress-to-hold-more-nvidia-hearings-in-2027?feed_item_type=news"}
+        {
+          "name": "Seeking Alpha, Dec 2",
+          "url": "https://seekingalpha.com/news/4678700-meeks-says-congress-to-hold-more-nvidia-hearings-in-2027?feed_item_type=news"
+        }
       ]
     }
   ],
   "held": [
-    {"date": "2026-12-01", "who": "Jensen Huang", "committee": "House Foreign Affairs + Select Committee on the CCP", "format": "Closed transcribed interview, under oath (nearly 12 hours)", "sources": [{"name": "NPR, Dec 4", "url": "https://www.npr.org/2026/12/04/nx-s1-6066030/jensen-huang-nvidia-house-testimony"}]},
-    {"date": "2026-12-02", "who": "Tim Teter (NVIDIA general counsel)", "committee": "House Foreign Affairs + Select Committee on the CCP", "format": "Closed transcribed interview; transcript released Dec 7", "sources": [{"name": "House China Committee", "url": "https://chinaselectcommittee.house.gov/media/press-releases/chairmen-moolenaar-and-mast-release-complete-transcript-of-nvidia-general-counsel-tim-teter-s-transcribed-interview"}]},
-    {"date": "2026-12-03", "who": "Jensen Huang", "committee": "Senate Banking", "format": "Public hearing", "sources": [{"name": "Motley Fool, Dec 18", "url": "https://www.fool.com/investing/2026/12/18/nvidia-ceo-jensen-huang-congressional-hearings-december-what-investors-should-know/"}]},
-    {"date": "2026-12-10", "who": "Jensen Huang", "committee": "House Intelligence", "format": "Closed classified session", "sources": [{"name": "ABC News", "url": "https://abcnews.com/Politics/nvidia-ceo-jensen-huang-returning-house-classified-hearing/story?id=138757435"}]},
-    {"date": "2026-12-17", "who": "Howard Lutnick (Commerce Secretary)", "committee": "Senate Banking", "format": "Public hearing, after a Dec 3 subpoena vote", "sources": [{"name": "PBS NewsHour", "url": "https://www.pbs.org/newshour/politics/watch-live-lutnick-faces-senate-questioning-on-oversight-of-nvidia-chip-exports-to-china"}]}
+    {
+      "date": "2026-12-01",
+      "who": "Jensen Huang",
+      "committee": "House Foreign Affairs + Select Committee on the CCP",
+      "format": "Closed transcribed interview, under oath (nearly 12 hours)",
+      "sources": [
+        {
+          "name": "NPR, Dec 4",
+          "url": "https://www.npr.org/2026/12/04/nx-s1-6066030/jensen-huang-nvidia-house-testimony"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "who": "Tim Teter (NVIDIA general counsel)",
+      "committee": "House Foreign Affairs + Select Committee on the CCP",
+      "format": "Closed transcribed interview; transcript released Dec 7",
+      "sources": [
+        {
+          "name": "House China Committee",
+          "url": "https://chinaselectcommittee.house.gov/media/press-releases/chairmen-moolenaar-and-mast-release-complete-transcript-of-nvidia-general-counsel-tim-teter-s-transcribed-interview"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "who": "Jensen Huang",
+      "committee": "Senate Banking",
+      "format": "Public hearing",
+      "sources": [
+        {
+          "name": "Motley Fool, Dec 18",
+          "url": "https://www.fool.com/investing/2026/12/18/nvidia-ceo-jensen-huang-congressional-hearings-december-what-investors-should-know/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "who": "Jensen Huang",
+      "committee": "House Intelligence",
+      "format": "Closed classified session",
+      "sources": [
+        {
+          "name": "ABC News",
+          "url": "https://abcnews.com/Politics/nvidia-ceo-jensen-huang-returning-house-classified-hearing/story?id=138757435"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "who": "Howard Lutnick (Commerce Secretary)",
+      "committee": "Senate Banking",
+      "format": "Public hearing, after a Dec 3 subpoena vote",
+      "sources": [
+        {
+          "name": "PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/politics/watch-live-lutnick-faces-senate-questioning-on-oversight-of-nvidia-chip-exports-to-china"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "who": "NVIDIA board (written answers to Sen. Cory Booker)",
+      "committee": "Senate Judiciary antitrust subcommittee (ranking member)",
+      "format": "Letter answering questions on the reinstatement",
+      "detail": "The board said it spoke with DNI Jay Clayton and Treasury Secretary Scott Bessent before reinstating Huang and got assurance from Cliff Sims that Huang \"did not pose a national security risk.\" Booker: it \"sheds no light\" on why the board reversed itself.",
+      "sources": [
+        {
+          "name": "AP via KSAT, Dec 18",
+          "url": "https://www.ksat.com/business/2026/12/18/nvidia-shares-some-details-and-faces-more-questions-on-jensen-huangs-reinstatement-as-ceo/"
+        }
+      ]
+    }
   ],
   "watchlist": {
     "senate": [
-      {"committee": "Banking, Housing and Urban Affairs", "why": "Leads the NVIDIA probe; oversees BIS export controls", "url": "https://www.banking.senate.gov/hearings"},
-      {"committee": "Foreign Relations", "why": "Coons wants Rubio under oath", "url": "https://www.foreign.senate.gov/hearings"},
-      {"committee": "Intelligence", "why": "Warner wants Rubio and Greer", "url": "https://www.intelligence.senate.gov/hearings"},
-      {"committee": "Commerce, Science and Transportation", "why": "Chips and tech policy", "url": "https://www.commerce.senate.gov/hearings"},
-      {"committee": "Judiciary", "why": "DOJ side of the chip-smuggling case", "url": "https://www.judiciary.senate.gov/committee-activity/hearings"}
+      {
+        "committee": "Banking, Housing and Urban Affairs",
+        "why": "Leads the NVIDIA probe; oversees BIS export controls",
+        "url": "https://www.banking.senate.gov/hearings"
+      },
+      {
+        "committee": "Foreign Relations",
+        "why": "Coons wants Rubio under oath",
+        "url": "https://www.foreign.senate.gov/hearings"
+      },
+      {
+        "committee": "Intelligence",
+        "why": "Warner wants Rubio and Greer",
+        "url": "https://www.intelligence.senate.gov/hearings"
+      },
+      {
+        "committee": "Commerce, Science and Transportation",
+        "why": "Chips and tech policy",
+        "url": "https://www.commerce.senate.gov/hearings"
+      },
+      {
+        "committee": "Judiciary",
+        "why": "DOJ side of the chip-smuggling case",
+        "url": "https://www.judiciary.senate.gov/committee-activity/hearings"
+      }
     ],
     "house": [
-      {"committee": "Foreign Affairs", "why": "Export controls; ran the Huang and Teter interviews", "url": "https://foreignaffairs.house.gov/hearings"},
-      {"committee": "Select Committee on the CCP", "why": "Co-ran the interviews; released the Teter transcript", "url": "https://chinaselectcommittee.house.gov/"},
-      {"committee": "Intelligence", "why": "Held Huang's classified session", "url": "https://intelligence.house.gov/"},
-      {"committee": "Energy and Commerce", "why": "Chips and AI policy", "url": "https://energycommerce.house.gov/"},
-      {"committee": "Oversight", "why": "Administration conduct", "url": "https://oversight.house.gov/"}
+      {
+        "committee": "Foreign Affairs",
+        "why": "Export controls; ran the Huang and Teter interviews",
+        "url": "https://foreignaffairs.house.gov/hearings"
+      },
+      {
+        "committee": "Select Committee on the CCP",
+        "why": "Co-ran the interviews; released the Teter transcript",
+        "url": "https://chinaselectcommittee.house.gov/"
+      },
+      {
+        "committee": "Intelligence",
+        "why": "Held Huang's classified session",
+        "url": "https://intelligence.house.gov/"
+      },
+      {
+        "committee": "Energy and Commerce",
+        "why": "Chips and AI policy",
+        "url": "https://energycommerce.house.gov/"
+      },
+      {
+        "committee": "Oversight",
+        "why": "Administration conduct",
+        "url": "https://oversight.house.gov/"
+      }
     ],
     "calendars": [
-      {"name": "Congress.gov committee schedule", "url": "https://www.congress.gov/committee-schedule"},
-      {"name": "House committee repository", "url": "https://docs.house.gov/Committee/Calendar/ByWeek.aspx"},
-      {"name": "Senate hearings and meetings", "url": "https://www.senate.gov/committees/hearings_meetings.htm"}
+      {
+        "name": "Congress.gov committee schedule",
+        "url": "https://www.congress.gov/committee-schedule"
+      },
+      {
+        "name": "House committee repository",
+        "url": "https://docs.house.gov/Committee/Calendar/ByWeek.aspx"
+      },
+      {
+        "name": "Senate hearings and meetings",
+        "url": "https://www.senate.gov/committees/hearings_meetings.htm"
+      }
     ],
-    "search_terms": ["Nvidia testify", "Nvidia subpoena", "Nvidia hearing", "chip export hearing", "export controls hearing", "Bureau of Industry and Security hearing", "Kessler testify", "Teter testify", "Harvey Jones Nvidia Senate"]
+    "search_terms": [
+      "Nvidia testify",
+      "Nvidia subpoena",
+      "Nvidia hearing",
+      "chip export hearing",
+      "export controls hearing",
+      "Bureau of Industry and Security hearing",
+      "Kessler testify",
+      "Teter testify",
+      "Harvey Jones Nvidia Senate"
+    ]
   }
 }

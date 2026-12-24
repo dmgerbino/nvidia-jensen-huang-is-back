@@ -118,5 +118,15 @@
     "at": "2026-12-18T15:49:51-05:00",
     "label": "Hearings tracker added (Dec 18)",
     "note": "New \"Congressional hearings\" section: who Congress wants to hear from next about NVIDIA and chip exports (Senate Banking asked board chair Harvey Jones, three directors, general counsel Tim Teter and BIS chief Jeffrey Kessler to appear in January; replies due Dec 31), hearings already held, and the committees checked before each update. No price change."
+  },
+  {
+    "at": "2026-12-23T19:00:00-05:00",
+    "label": "New layout: breaking lead and story so far",
+    "note": "New layout: a breaking strip now sits at the top of the page when news breaks, with what is reported, what is not, what it rests on and the main pushback. It links to a page on that story and to a new \"story so far\" timeline that runs from the Oct 6 peak to today, with each step opening the matching part of this page. First use: the Dec 22 report of NVIDIA Jetson modules in Iranian drones."
+  },
+  {
+    "at": "2026-12-23T19:36:16-05:00",
+    "label": "Update, Dec 23",
+    "note": "NVDA closed at $140.81 on Dec 23, up 18.1% from the Dec 15 low and 14.7% below Nov 23. S&P cut NVIDIA to AA- on Dec 22, citing executive oversight. The board's letter to Sen. Cory Booker named DNI Jay Clayton and Treasury Secretary Scott Bessent among officials it spoke with; Booker said it \"sheds no light\" on the reversal. Hearings tracker updated. 667 quotes from 353 voices."
   }
 ]
